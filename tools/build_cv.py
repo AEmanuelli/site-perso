@@ -98,7 +98,6 @@ def build(data, lang, out, phone=None, photo=None):
         H(sec_title[sid])
         if sid == "comp":
             entry("Techniques" if lang == "fr" else "Technical", " · ".join(s[0] for s in data["skills"][lang]).replace("&", "&amp;"))
-            entry(L["open"], data["openLine"][lang])
             entry("Langues" if lang == "fr" else "Languages", data["languages"][lang])
             continue
         for it in items.get(sid, []):

@@ -414,6 +414,22 @@
    "core": true
   },
   {
+   "id": "synesthesia",
+   "sec": "pub",
+   "date": {
+    "fr": "2026",
+    "en": "2026"
+   },
+   "fr": "<b>Emergence of synesthesia in a multimodal representation learning model inspired by Global Workspace Theory.</b> Chaigne L., <b>Emanuelli A.</b>, VanRullen R. Soumis à <i>Neural Networks</i>.",
+   "en": "<b>Emergence of synesthesia in a multimodal representation learning model inspired by Global Workspace Theory.</b> Chaigne L., <b>Emanuelli A.</b>, VanRullen R. Submitted to <i>Neural Networks</i>.",
+   "tags": "global workspace synesthesia synesthésie multimodal representation learning deep learning cognitive consciousness",
+   "prof": {
+    "ia": 1,
+    "cog": 1
+   },
+   "core": true
+  },
+  {
    "id": "cerco",
    "sec": "rech",
    "date": {
@@ -424,12 +440,10 @@
    "en": "<b>CERCO, CNRS, Toulouse</b> · Research intern (Master's thesis) · Artificial synesthesia in a Global Workspace model (supervisor: Rufin VanRullen)",
    "bul": {
     "fr": [
-     "Critères quantitatifs pour mesurer une synesthésie artificielle dans une IA multimodale.",
-     "Test de la théorie du Global Workspace de l'intégration multisensorielle."
+     "Critères quantitatifs pour mesurer une synesthésie artificielle dans une IA multimodale, et test de la théorie du Global Workspace."
     ],
     "en": [
-     "Proposed novel criteria to quantitatively measure artificial synesthesia in multimodal AI.",
-     "Used its emergence to test the Global Workspace account of multisensory integration."
+     "Proposed quantitative criteria for artificial synesthesia in multimodal AI and used it to test the Global Workspace account."
     ]
    },
    "tags": "global workspace multimodal multimodale deep learning conscience consciousness synesthesia synesthésie PyTorch neuroscience cognitive cognitive multisensory multisensorielle vision",
