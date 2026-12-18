@@ -34,9 +34,3 @@ On colle une annonce, la page choisit le profil et les lignes du CV, puis produi
 - Lignes : similarité TF-IDF entre l'annonce et chaque ligne, plus un bonus selon le profil (`prof` de chaque ligne).
 - Langue : détectée par les mots outils, ou choisie à la main.
 - PDF : jsPDF, chargé depuis cdnjs au premier clic.
-
-Tout tourne dans le navigateur. Le bouton « Affiner avec Claude » n'apparaît que lorsque la page est ouverte comme artefact dans Claude.
-
-## Publier
-
-GitHub Pages : Settings → Pages → Deploy from a branch → `main`, dossier `/ (root)`. Le site est alors à https://aemanuelli.github.io/site-perso/.
