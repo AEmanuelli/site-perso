@@ -4,297 +4,358 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alexis Emanuelli</title>
-<meta name="claude:search" content="Site personnel sobre d'un chercheur en sciences cognitives qui enseigne les mathématiques et fait du théâtre : articles avec liens et PDF, projets GitHub, page théâtre avec photos, CV téléchargeable et générateur de CV adapté à une annonce. Fond blanc, barre de navigation sombre, accents corail. Portfolio, CV en ligne.">
-<meta name="description" content="Alexis Emanuelli : sciences cognitives, apprentissage automatique appliqué au son, théâtre. Articles, projets, CV.">
+<meta name="claude:search" content="Site personnel sobre et bilingue d'un chercheur en sciences cognitives qui enseigne les mathématiques et fait du théâtre : articles avec résumé, contribution, PDF et BibTeX, spectrogrammes de sifflements de dauphins, projets GitHub, page théâtre avec photos, CV téléchargeable et générateur de CV adapté à une annonce. Fond blanc, titres à empattements, bleu océan. Portfolio, CV en ligne.">
+<meta name="description" content="Alexis Emanuelli : sciences cognitives, bioacoustique, enseignement des mathématiques et théâtre, à Paris. Articles, projets, CV.">
+<meta property="og:title" content="Alexis Emanuelli">
+<meta property="og:description" content="Sciences cognitives, bioacoustique, enseignement des mathématiques et théâtre, à Paris.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://aemanuelli.github.io/site-perso/">
+<meta property="og:image" content="https://aemanuelli.github.io/site-perso/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b5d7b'/%3E%3Cpath d='M5 22c5 0 6-10 11-10s6 7 11 4' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Alexis Emanuelli","url":"https://aemanuelli.github.io/site-perso/","email":"mailto:alexis.emanuelli@psl.eu","sameAs":["https://github.com/AEmanuelli"],"alumniOf":"Université PSL","knowsLanguage":["fr","it","en","es"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1519);--ink:light-dark(#11191d,#e6edef);--mute:light-dark(#5a6a71,#97a9b1);--line:light-dark(#e2e7e9,#21313a);--soft:light-dark(#f3f6f7,#131f25);--deep:#06090b;--acc:light-dark(#c9431f,#ff7d5c);--teal:light-dark(#1f5f7a,#7cc0dc)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1316);--ink:light-dark(#141a1d,#e7ecee);--mute:light-dark(#5b686e,#9aa9af);--faint:light-dark(#8c989d,#6f7e84);--line:light-dark(#e3e8ea,#232e34);--soft:light-dark(#f4f7f8,#141c20);--acc:light-dark(#1b5d7b,#80c1dd);--accs:light-dark(#e7f0f4,#17303b);--warm:light-dark(#b94f2c,#f08a66);--serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.08;margin:0;font-weight:600}
-h2{font-size:clamp(30px,4vw,44px);margin-bottom:8px}
-h3{font-size:19px}
-a{color:inherit}
-.wrap{max-width:1180px;margin:0 auto;padding-inline:max(16px,4vw)}
-.band{padding-block:clamp(36px,5vw,72px)}
-.lede{color:var(--mute);max-width:64ch;margin:0 0 28px}
-.k{font-size:14px;color:var(--mute);margin:0 0 6px}
-.pill{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:8px;font-size:15px;font-weight:600;text-decoration:none;color:var(--teal);background:var(--bg)}
-.pill:hover,.pill:focus-visible{border-color:var(--teal);outline:none}
-.pill.go{background:var(--acc);border-color:var(--acc);color:light-dark(#fff,#06090b)}
-.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+html{scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip;font-variant-numeric:lining-nums}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0;letter-spacing:-.005em}
+h2{font-size:clamp(34px,4.2vw,46px)}
+h3{font-size:20px;line-height:1.25}
+a{color:var(--acc);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:max(18px,4.5vw)}
+.band{padding-block:clamp(40px,6vw,80px)}
+.lede{color:var(--mute);max-width:62ch;margin:12px 0 0;font-size:18px}
+.lbl{font-size:14px;font-weight:600;color:var(--mute);margin:0 0 10px}
+.pill{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 13px;border:1px solid var(--line);border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:var(--ink);background:var(--bg);cursor:pointer;font-family:var(--sans);transition:border-color .15s,background .15s}
+.pill:hover{border-color:var(--acc);background:var(--accs);text-decoration:none}
+.pill.go{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.pill.go:hover{filter:brightness(1.08);background:var(--acc)}
+.links{display:flex;flex-wrap:wrap;gap:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:8px 12px;border-radius:6px;z-index:20}
+.skip:focus{left:8px}
 [hidden]{display:none!important}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+main{view-transition-name:main}
+::view-transition-old(main){animation:vt-out .16s ease both}
+::view-transition-new(main){animation:vt-in .28s cubic-bezier(.2,.7,.2,1) both}
+@keyframes vt-out{to{opacity:0}}
+@keyframes vt-in{from{opacity:0;transform:translateY(8px)}}
+.enter{animation:vt-in .28s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}::view-transition-old(main),::view-transition-new(main){animation:none!important}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main" data-t="skip">Aller au contenu</a>
 
 <style>
-nav{position:sticky;top:0;z-index:9;background:var(--deep);color:#e6edef;border-bottom:1px solid #1a2328}
-nav .wrap{display:flex;align-items:center;gap:8px;min-height:60px;flex-wrap:wrap}
-nav .home{font-family:Sora,sans-serif;font-weight:600;font-size:17px;text-decoration:none;margin-right:auto;padding:10px 0}
-nav .scroll{display:flex;gap:2px;overflow-x:auto}
-nav .scroll a{flex:none;text-decoration:none;padding:10px 12px;font-size:15px;font-weight:600;color:#b9c8ce;border-bottom:2px solid transparent}
-nav .scroll a:hover,nav .scroll a:focus-visible{color:#fff;outline:none}
-nav .scroll a[aria-current=page]{color:#fff;border-bottom-color:#ff7d5c}
-@media(max-width:640px){nav .home{width:100%;padding-bottom:0}nav .scroll{margin-inline:-12px}}
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 86%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:6px 16px;min-height:62px;flex-wrap:wrap}
+nav .home{font-family:var(--serif);font-size:20px;font-weight:500;color:var(--ink);text-decoration:none;margin-right:auto;padding:10px 0}
+nav .scroll{position:relative;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+nav .scroll::-webkit-scrollbar{display:none}
+nav .scroll a{flex:none;text-decoration:none;color:var(--mute);font-weight:600;font-size:15px;padding:12px 11px}
+nav .scroll a:hover{color:var(--ink)}
+nav .scroll a[aria-current=page]{color:var(--ink)}
+nav .ind{position:absolute;left:0;bottom:6px;height:2px;width:0;background:var(--acc);border-radius:2px;transition:transform .3s cubic-bezier(.2,.7,.2,1),width .3s cubic-bezier(.2,.7,.2,1)}
+.lg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:2px}
+.lg button{font:600 13px/1 var(--sans);border:0;background:none;color:var(--mute);min-width:40px;min-height:32px;border-radius:999px;cursor:pointer}
+.lg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:700px){nav .wrap{gap:0 12px}nav .home{order:1}.lg{order:2}nav .scroll{order:3;width:100%;margin-inline:-11px}}
 </style>
-<nav><div class="wrap">
+<nav aria-label="Navigation"><div class="wrap">
 <a class="home" href="#">Alexis Emanuelli</a>
-<div class="scroll">
-<a href="#recherche">Recherche</a><a href="#projets">Projets</a><a href="#theatre">Théâtre</a><a href="#cv">CV</a><a href="#chantiers">Chantiers</a>
+<div class="scroll" id="nav">
+<a href="#recherche" data-t="n_rech">Recherche</a><a href="#projets" data-t="n_proj">Projets</a><a href="#theatre" data-t="n_th">Théâtre</a><a href="#cv">CV</a><a href="#chantiers" data-t="n_ch">Chantiers</a>
+<span class="ind" aria-hidden="true"></span>
 </div>
+<div class="lg" role="group" aria-label="Langue / Language"><button type="button" data-l="fr" aria-pressed="true">FR</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
 </div></nav>
 
-<main>
+<main id="main">
 
 <section data-view="accueil">
 <style>
-.intro{padding-block:clamp(40px,6vw,76px) 18px}
-.intro h1{font-size:clamp(34px,4.6vw,48px)}
-.intro .sub{font-size:clamp(18px,2vw,21px);margin:14px 0 12px;max-width:52ch}
-.intro .bio{color:var(--mute);max-width:66ch;margin:0 0 20px}
-.sites{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:4px 0 18px}
-.sites a{display:flex;flex-direction:column;gap:4px;min-height:44px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none;background:var(--soft)}
-.sites a:hover,.sites a:focus-visible{border-color:var(--acc);outline:none}
-.sites b{font-family:Sora,sans-serif;font-weight:600;font-size:17px}
+.intro{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"t f" "s s";column-gap:clamp(28px,5vw,72px);row-gap:clamp(30px,3.6vw,46px);align-items:center;padding-top:clamp(32px,5vw,64px)}
+.intro>.txt{grid-area:t}.sitebox{grid-area:s}
+.lbl .dom{color:var(--faint);font-weight:500}
+.intro h1{font-size:clamp(42px,5.6vw,64px)}
+.intro .sub{font-family:var(--serif);font-size:clamp(20px,2.2vw,24px);line-height:1.35;margin:16px 0 14px;max-width:34ch}
+.intro .bio{color:var(--mute);margin:0 0 22px;max-width:58ch}
+.open{display:flex;gap:10px;align-items:baseline;font-size:15px;color:var(--mute);margin:18px 0 0;max-width:56ch}
+.open::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px var(--accs);transform:translateY(-1px)}
+.mail{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding-left:13px;min-height:40px;font-size:15px;font-weight:600}
+.mail a{color:var(--ink);text-decoration:none}
+.mail button{font:600 13px/1 var(--sans);border:0;border-left:1px solid var(--line);background:none;color:var(--acc);min-height:38px;padding:0 12px;margin-left:10px;cursor:pointer;border-radius:0 999px 999px 0}
+.mail button:hover{background:var(--accs)}
+.sig{margin:0;grid-area:f}
+.sig .tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.sig .t{position:relative;margin:0}
+.sig .t img{display:block;width:100%;height:auto;aspect-ratio:132/131;border-radius:4px;filter:contrast(1.08)}
+.sig .t span{display:block;font-size:12.5px;color:var(--mute);margin-top:4px}
+.sig .t.no span{color:var(--faint)}
+.sig .t.fa span{color:var(--warm)}
+@media(prefers-color-scheme:dark){.sig .t img{filter:contrast(1.05) brightness(.8)}}
+.sig figcaption{font-size:14px;color:var(--mute);margin-top:12px;line-height:1.45}
+@media(max-width:860px){.intro{grid-template-columns:1fr;grid-template-areas:"t" "s" "f"}}
+.sites{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.sites a{display:flex;flex-direction:column;gap:4px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink);background:var(--bg);transition:border-color .2s,transform .2s,box-shadow .2s}
+.sites a:hover{border-color:var(--acc);transform:translateY(-2px);box-shadow:0 10px 24px -18px var(--acc)}
+.sites b{font-family:var(--serif);font-weight:500;font-size:19px}
 .sites span{font-size:15px;color:var(--mute)}
-.sites small{font-size:13px;color:var(--teal);margin-top:auto;padding-top:6px}
+.sites small{font-size:13px;color:var(--acc);margin-top:auto;padding-top:8px}
 @media(max-width:900px){.sites{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:460px){.sites{grid-template-columns:1fr}}
-.trace{height:46px;margin:8px 0 0}
-.trace svg{width:100%;height:100%;display:block}
-.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding-block:26px 6px}
-.figs b{display:block;font-family:Sora,sans-serif;font-weight:600;font-size:clamp(28px,3.4vw,40px);color:var(--acc);line-height:1}
-.figs span{display:block;font-size:15px;color:var(--mute);margin-top:6px;max-width:24ch}
+@media(max-width:600px){.sites{gap:8px}.sites a{padding:12px 14px;border-radius:12px}.sites b{font-size:17px;line-height:1.2}.sites span{font-size:14px}.sites small{display:none}}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:clamp(36px,5vw,56px);padding-top:28px;border-top:1px solid var(--line)}
+.figs b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(34px,4vw,46px);line-height:1;color:var(--acc)}
+.figs span{display:block;font-size:15px;color:var(--mute);margin-top:8px;max-width:24ch}
 @media(max-width:720px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .brief{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
-.brief a{text-decoration:none;display:block;padding-top:14px;border-top:2px solid var(--ink)}
-.brief a:hover h3,.brief a:focus-visible h3{color:var(--acc)}
+.brief a{display:block;text-decoration:none;color:var(--ink);padding-top:14px;border-top:1px solid var(--ink)}
+.brief h3{display:flex;justify-content:space-between;gap:8px}
+.brief h3::after{content:"→";font-family:var(--sans);color:var(--faint);transition:transform .2s,color .2s}
+.brief a:hover h3::after{transform:translateX(3px);color:var(--acc)}
 .brief p{margin:8px 0 0;color:var(--mute);font-size:16px}
 @media(max-width:900px){.brief{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.brief{grid-template-columns:1fr}}
 </style>
 <div class="wrap">
 <div class="intro">
+<div class="txt">
 <h1>Alexis Emanuelli</h1>
-<p class="sub">Sciences cognitives, bioacoustique, enseignement des mathématiques et théâtre, à Paris.</p>
-<p class="bio">Après une licence de mathématiques (CPES, PSL) et le CogMaster (ENS-PSL), j'ai travaillé sur les vocalisations de dauphins à l'IBENS et en Argentine, puis sur un modèle Global Workspace au CERCO. J'enseigne les mathématiques et je me forme au théâtre au conservatoire W. A. Mozart.</p>
+<p class="sub" data-t="sub">Sciences cognitives, bioacoustique, enseignement des mathématiques et théâtre, à Paris.</p>
+<p class="bio" data-t="bio">Après une licence de mathématiques (CPES, PSL) et le CogMaster (ENS-PSL), j'ai travaillé sur les vocalisations de dauphins à l'IBENS et en Argentine, puis sur un modèle Global Workspace au CERCO. J'enseigne les mathématiques et je me forme au théâtre au conservatoire W. A. Mozart.</p>
 <div class="links">
-<a class="pill" href="#cv">CV</a>
-<a class="pill" href="#recherche">Articles</a>
+<a class="pill go" href="#cv">CV</a>
+<a class="pill" href="#recherche" data-t="b_papers">Articles</a>
 <a class="pill" href="https://github.com/AEmanuelli">GitHub</a>
-<a class="pill" href="mailto:alexis.emanuelli@psl.eu">alexis.emanuelli@psl.eu</a>
+<span class="mail"><a href="mailto:alexis.emanuelli@psl.eu">alexis.emanuelli@psl.eu</a><button type="button" class="cpy" data-t="copy">Copier</button></span>
+</div>
+<p class="open" data-t="open">Ouvert à des missions en analyse de données et en bioacoustique, à la recherche en communication animale, et aux cours de mathématiques.</p>
+</div>
+<figure class="sig">
+<div class="tiles" id="tiles"></div>
+<figcaption data-t="sigcap">Spectrogrammes du jeu de test de DolphinWhistleExtractor, mon détecteur de sifflements (grands dauphins, IBENS) : six sifflements détectés, un bruit écarté, une fausse alerte.</figcaption>
+</figure>
+<div class="sitebox">
+<p class="lbl"><span data-t="sites">Sites</span><span class="dom"> · aemanuelli.github.io</span></p>
+<div class="sites" id="sites"></div>
 </div>
 </div>
-<p class="sub2" style="margin:8px 0 8px">Sites</p>
-<div class="sites">
-<a href="https://aemanuelli.github.io/fiches-de-calcul/"><b>Fiches de calcul</b><span>Fiches de maths à imprimer, entraînement en ligne</span><small>aemanuelli.github.io/fiches-de-calcul</small></a>
-<a href="https://aemanuelli.github.io/prosto/"><b>Processus stochastiques</b><span>Révisions du cours de M1 de l'ENS</span><small>aemanuelli.github.io/prosto</small></a>
-<a href="https://aemanuelli.github.io/revisions-russe-a2/"><b>Russe A2</b><span>Révisions de russe</span><small>aemanuelli.github.io/revisions-russe-a2</small></a>
-<a href="https://aemanuelli.github.io/ateliers-science/"><b>Ateliers scientifiques</b><span>Ateliers de sciences pour collégiens</span><small>aemanuelli.github.io/ateliers-science</small></a>
-</div>
-<div class="trace" aria-hidden="true"><svg viewBox="0 0 1200 46" preserveAspectRatio="none">
-<path d="M0 40 C120 40 160 32 230 27 S330 10 380 17 S470 40 540 30 S640 4 720 8 S830 32 900 25 S1010 12 1080 16 S1160 26 1200 25" fill="none" stroke="var(--acc)" stroke-width="2" stroke-linecap="round"/>
-<path d="M0 44 C140 44 200 40 260 37 S360 29 420 33 S520 43 600 39 S700 25 780 28 S880 39 960 35 S1080 29 1200 32" fill="none" stroke="var(--teal)" stroke-opacity=".45" stroke-width="1.5"/>
-</svg></div>
-<div class="figs">
-<div><b>180 000</b><span>sifflements de dauphins dans le jeu de données OpenWhistle</span></div>
-<div><b>6</b><span>stages de recherche, de 2021 à 2025</span></div>
-<div><b>3</b><span>articles co-signés, dont deux sur les vocalisations de dauphins</span></div>
-<div><b>4</b><span>spectacles en 2026</span></div>
-</div>
-<div class="band brief">
-<a href="#recherche"><h3>Recherche</h3><p>Vocalisations de dauphins (IBENS, CESIMAR) et synesthésie artificielle dans un modèle Global Workspace (CERCO).</p></a>
-<a href="#projets"><h3>Code</h3><p>Détection de sifflements, code de mémoire reproductible, outils d'entraînement en mathématiques.</p></a>
-<a href="#theatre"><h3>Théâtre</h3><p>Conservatoire W. A. Mozart, chant, danse. Quatre spectacles en 2026.</p></a>
-<a href="#cv"><h3>Enseignement</h3><p>Mathématiques du collège à la prépa, ateliers scientifiques à l'Institut Montsouris.</p></a>
-</div>
+<div class="figs" id="figs"></div>
+<div class="band brief" id="brief"></div>
 </div>
 </section>
 
 <section data-view="recherche" hidden>
 <style>
-.pub{display:grid;grid-template-columns:90px minmax(0,1fr);gap:18px;padding:22px 0;border-top:1px solid var(--line)}
-.pub .y{font-family:Sora,sans-serif;font-weight:600;color:var(--acc)}
-.pub h3{font-size:18px;line-height:1.3}
-.pub p{margin:6px 0 0;color:var(--mute);font-size:16px}
-.pub .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--bg);background:var(--acc);border-radius:5px;padding:1px 7px;margin-left:6px;vertical-align:2px}
-@media(max-width:560px){.pub{grid-template-columns:1fr;gap:4px}}
-.tl{margin-top:8px}
-.tl .ax{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:16px;font-size:13px;color:var(--mute)}
+.sub2{font-size:14px;font-weight:600;color:var(--mute);margin:clamp(44px,5vw,64px) 0 4px}
+.pub{display:grid;grid-template-columns:88px minmax(0,1fr);gap:20px;padding:26px 0;border-top:1px solid var(--line)}
+.pub .y{font-family:var(--serif);font-size:20px;color:var(--faint)}
+.pub h3{font-size:22px;max-width:44ch}
+.pub .au{margin:8px 0 0;color:var(--mute);font-size:15.5px}
+.pub .au b{color:var(--ink);font-weight:600}
+.pub .ve{margin:4px 0 0;font-size:15px;color:var(--mute)}
+.pub .ve em{font-style:normal;color:var(--acc);font-weight:600}
+.pub .ab{margin:12px 0 0;max-width:68ch}
+.pub .me{margin:8px 0 0;font-size:15px;color:var(--mute)}
+.pub .me b{color:var(--ink);font-weight:600}
+.pub .links{margin-top:14px}
+@media(max-width:600px){.pub{grid-template-columns:1fr;gap:4px}}
+.syn{margin:18px 0 0;display:grid;gap:10px;max-width:620px}
+.syn .r{display:grid;grid-template-columns:92px 54px 16px repeat(4,54px);gap:6px;align-items:center}
+.syn .r b{font-weight:600;font-size:14px}
+.syn .r b small{display:block;font-weight:400;color:var(--mute);font-size:12.5px}
+.syn img{width:54px;height:54px;image-rendering:pixelated;border-radius:3px;display:block}
+.syn .ar{color:var(--faint);text-align:center}
+.syn figcaption{font-size:14px;color:var(--mute)}
+@media(max-width:520px){.syn .r{grid-template-columns:72px 40px 12px repeat(4,40px);gap:4px}.syn img{width:40px;height:40px}}
+.tl .ax{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:18px;font-size:13px;color:var(--faint);padding-bottom:6px}
 .tl .ax div{display:flex;justify-content:space-between}
-.tl .r{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:16px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
-.tl .r b{display:block;font-size:16px}.tl .r span{font-size:14px;color:var(--mute)}
-.tl .track{position:relative;height:12px;background:var(--soft);border-radius:6px}
+.tl .r{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:18px;align-items:center;padding:10px 0;border-top:1px solid var(--line);transition:background .15s}
+.tl .r:hover{background:var(--soft)}
+.tl .r b{display:block;font-size:16px;font-weight:600}
+.tl .r span{font-size:14px;color:var(--mute)}
+.tl .track{position:relative;height:10px;background:var(--soft);border-radius:6px}
+.tl .r:hover .track{background:var(--bg)}
 .tl .bar{position:absolute;top:0;bottom:0;border-radius:6px;min-width:8px}
-@media(max-width:620px){.tl .ax{display:none}.tl .r{grid-template-columns:1fr;gap:6px}}
-h2+.k{margin-top:-2px}
-.sub2{font-family:Sora,sans-serif;font-size:15px;font-weight:600;color:var(--mute);margin:44px 0 6px}
+@media(max-width:640px){.tl .ax{display:none}.tl .r{grid-template-columns:1fr;gap:6px}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:30}
+.toast.on{opacity:1;transform:translateX(-50%)}
 </style>
 <div class="wrap band">
-<h2>Recherche</h2>
-<p class="lede">Bioacoustique computationnelle, modèles multimodaux, apprentissage par renforcement. Liens vers les articles, les PDF et le code.</p>
-<p class="sub2">Articles</p>
+<h2 data-t="n_rech">Recherche</h2>
+<p class="lede" data-t="rlede">Bioacoustique computationnelle, modèles multimodaux, apprentissage par renforcement. Chaque article avec son PDF, son code quand il existe et sa référence BibTeX.</p>
+<p class="sub2" data-t="papers">Articles</p>
 <div id="pubs"></div>
-<p class="sub2">Mémoires et rapports</p>
+<p class="sub2" data-t="reports">Mémoires et rapports</p>
 <div id="reports"></div>
-<p class="sub2">Stages de recherche</p>
+<p class="sub2" data-t="intern">Stages de recherche</p>
 <div class="tl" id="tl"></div>
 </div>
 </section>
 
 <section data-view="projets" hidden>
 <style>
-.grp{margin-top:36px}
-.grp h3{font-size:15px;color:var(--mute);font-weight:600;margin-bottom:4px}
-.prj{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr) auto;gap:8px 22px;align-items:start;padding:16px 0;border-top:1px solid var(--line)}
-.prj b{font-family:Sora,sans-serif;font-weight:600;font-size:17px}
-.prj .lg{display:block;font-size:13px;color:var(--mute);margin-top:2px}
+.grp{margin-top:clamp(32px,4vw,48px)}
+.grp h3{font-family:var(--sans);font-size:14px;color:var(--mute);font-weight:600;margin-bottom:2px}
+.prj{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr) auto;gap:8px 24px;align-items:start;padding:18px 0;border-top:1px solid var(--line)}
+.prj b{font-family:var(--serif);font-weight:500;font-size:19px}
+.prj .tc{display:block;font-size:13px;color:var(--faint);margin-top:2px}
 .prj p{margin:0;font-size:16px}
-.prj .links{margin:0;justify-content:flex-end}
+.prj .links{justify-content:flex-end}
 @media(max-width:820px){.prj{grid-template-columns:minmax(0,1fr)}.prj .links{justify-content:flex-start}}
 </style>
 <div class="wrap band">
-<h2>Projets</h2>
-<p class="lede">Dépôts de <a href="https://github.com/AEmanuelli">github.com/AEmanuelli</a>, classés par domaine. Les sites en ligne sont en premier.</p>
+<h2 data-t="n_proj">Projets</h2>
+<p class="lede" data-t="plede">Dépôts de github.com/AEmanuelli, classés par domaine. Les sites en ligne d'abord.</p>
 <div id="prj"></div>
 </div>
 </section>
 
 <section data-view="theatre" hidden>
 <style>
-.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);gap:20px;align-items:start}
-.stage img{width:100%;height:auto;display:block;border-radius:4px;aspect-ratio:4/5;object-fit:cover}
-.stage .info{display:grid;gap:26px}
-.rows div{display:grid;grid-template-columns:86px minmax(0,1fr);gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:16px}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.25fr);gap:20px;align-items:start;margin-top:32px}
+.stage button.ph{padding:0;border:0;background:none;cursor:zoom-in;border-radius:6px;overflow:hidden;display:block}
+.stage img{width:100%;height:auto;display:block;aspect-ratio:3/4;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.stage button.ph:hover img{transform:scale(1.025)}
+@media(min-width:901px){.stage button.ph{position:sticky;top:88px}}
+.stage .info{display:grid;gap:30px}
+.rows div{display:grid;grid-template-columns:90px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:16px}
 .rows span{color:var(--mute);font-size:15px}
-.rows i{font-style:italic}
+.rows p{margin:0}
+.stage h3{margin-bottom:6px}
 @media(max-width:900px){.stage{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stage .info{grid-column:1/-1}}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(92vw,900px);max-height:92vh}
+dialog.lb::backdrop{background:rgba(8,12,14,.86)}
+dialog.lb img{display:block;max-width:100%;max-height:86vh;border-radius:6px}
+dialog.lb button{position:absolute;top:8px;right:8px;font:600 14px var(--sans);min-height:40px;padding:0 14px;border-radius:999px;border:0;background:#fff;color:#111;cursor:pointer}
 </style>
 <div class="wrap band">
-<h2>Théâtre</h2>
-<p class="lede">En formation au conservatoire W. A. Mozart (Paris Centre). Autres photos : <a href="https://drive.google.com/drive/folders/11zCjpW-LXD3UYaIyHmd2EFKgmcW9Y9VG">portfolio artistique</a>.</p>
+<h2 data-t="n_th">Théâtre</h2>
+<p class="lede"><span data-t="tlede">En formation au conservatoire W. A. Mozart (Paris Centre). Autres photos :</span> <a href="https://drive.google.com/drive/folders/11zCjpW-LXD3UYaIyHmd2EFKgmcW9Y9VG" data-t="portfolio">portfolio artistique</a>.</p>
 <div class="stage">
-<img src="img/scene-2.jpg" alt="Alexis Emanuelli en scène, casquette et chemise bleue, le poing levé" width="900" height="887" loading="lazy">
-<img src="img/scene-1.jpg" alt="Alexis Emanuelli en scène, éclairé par un projecteur" width="900" height="1170" loading="lazy">
-<div class="info">
-<div><h3>Spectacles 2026</h3><div class="rows">
-<div><span>Mai</span><p style="margin:0"><i>Le long voyage de l'idéal</i>, Compagnie Meggese. A.E.R.I, Montreuil. Jeu et chant.</p></div>
-<div><span>Juin</span><p style="margin:0"><i>Les Extradiégèses</i>, création originale. Auditorium du conservatoire Mozart.</p></div>
-<div><span>Juin</span><p style="margin:0"><i>ÉCHOS</i>, création originale. Auditorium du conservatoire Mozart.</p></div>
-<div><span>Juillet</span><p style="margin:0"><i>The Statement</i>, d'après la pièce de Crystal Pite. Auditorium du conservatoire du 12e.</p></div>
-</div></div>
-<div><h3>Formation</h3><div class="rows">
-<div><span>2025-</span><p style="margin:0">Conservatoire W. A. Mozart (Paris Centre), art dramatique, cycle 2.</p></div>
-<div><span>2024</span><p style="margin:0">Cours Florent, stage intensif d'été.</p></div>
-<div><span>2009-2016</span><p style="margin:0">Petits Chanteurs de Saint-Louis, chant choral.</p></div>
-<div><span>Aussi</span><p style="margin:0">Boxe et salsa ; danse contemporaine et tango.</p></div>
-</div></div>
+<button type="button" class="ph" data-src="img/scene-2.jpg"><img src="img/scene-2.jpg" alt="" data-t-alt="alt2" width="900" height="887" loading="lazy"></button>
+<button type="button" class="ph" data-src="img/scene-1.jpg"><img src="img/scene-1.jpg" alt="" data-t-alt="alt1" width="900" height="1170" loading="lazy"></button>
+<div class="info" id="stageinfo"></div>
 </div>
 </div>
-</div>
+<dialog class="lb" id="lb"><img alt=""><button type="button" data-t="close">Fermer</button></dialog>
 </section>
 
 <section data-view="cv" hidden>
 <style>
 .cvtop{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px}
-.cvtop .links{margin:0}
-.tool{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;margin-top:36px;align-items:start}
+.tool{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px;margin-top:40px;align-items:start}
 .panel{display:grid;gap:14px}
+@media(min-width:901px) and (min-height:980px){.panel{position:sticky;top:84px}}
+.panel h3{font-size:24px}
 label{font-weight:600;font-size:15px}
-textarea{width:100%;min-height:190px;font:16px/1.45 "Source Sans 3",system-ui,sans-serif;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--ink);resize:vertical}
-textarea:focus-visible,select:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+textarea{width:100%;min-height:180px;font:16px/1.5 var(--sans);padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:var(--soft);color:var(--ink);resize:vertical;transition:border-color .15s,background .15s}
+textarea:focus{border-color:var(--acc);background:var(--bg);outline:none}
 .ex{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .ex span{font-size:14px;color:var(--mute)}
-.ex button{font:600 14px/1 "Source Sans 3",sans-serif;min-height:44px;padding:0 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
-.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-select{font:16px "Source Sans 3",sans-serif;min-height:44px;padding:0 10px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
-.chk{display:flex;align-items:center;gap:8px;font-weight:400;min-height:44px}
-.chk input{width:20px;height:20px}
-.btn{font:600 16px/1 "Source Sans 3",sans-serif;min-height:44px;padding:0 16px;border-radius:9px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
+.ex button{font:600 14px/1 var(--sans);min-height:36px;padding:0 12px;border-radius:999px;border:1px dashed var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.ex button:hover{border-color:var(--acc);border-style:solid}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+select{font:16px var(--sans);min-height:42px;padding:0 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.chk{display:flex;align-items:center;gap:8px;font-weight:400;min-height:42px}
+.chk input{width:18px;height:18px;accent-color:var(--acc)}
+.btn{font:600 16px/1 var(--sans);min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;transition:filter .15s}
+.btn:hover{filter:brightness(1.15)}
 .btn.alt{background:var(--bg);color:var(--ink);border-color:var(--line)}
+.btn.alt:hover{border-color:var(--acc);filter:none}
 .btn:disabled{opacity:.5;cursor:default}
-.read{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--soft)}
-.read .pat{font-size:16px;margin:0 0 12px}
-.read .pat em{font-style:normal;font-weight:600;color:var(--acc);border-bottom:2px solid var(--acc)}
-.bars{display:grid;gap:6px}
-.bars div{display:grid;grid-template-columns:120px minmax(0,1fr) 38px;gap:10px;align-items:center;font-size:14px}
-.bars i{display:block;height:8px;border-radius:4px;background:var(--teal)}
+.read{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:var(--soft)}
+.read .pat{margin:0 0 12px;font-family:var(--serif);font-size:18px}
+.read .pat em{font-style:italic;color:var(--acc)}
+.bars{display:grid;gap:7px}
+.bars div{display:grid;grid-template-columns:128px minmax(0,1fr) 40px;gap:10px;align-items:center;font-size:14px}
+.bars span:nth-child(2){height:6px;background:var(--line);border-radius:3px;overflow:hidden}
+.bars i{display:block;height:100%;border-radius:3px;background:var(--faint);transition:width .45s cubic-bezier(.2,.7,.2,1)}
 .bars .top i{background:var(--acc)}
-.bars s{text-decoration:none;text-align:right;color:var(--mute)}
+.bars s{text-decoration:none;text-align:right;color:var(--mute);font-variant-numeric:tabular-nums}
 .kw{display:flex;flex-wrap:wrap;gap:5px;margin-top:12px}
-.kw span{font-size:13px;padding:2px 8px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.kw span{font-size:13px;padding:2px 9px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
 .note{font-size:14px;color:var(--mute);margin:0}
-.status{font-size:15px;min-height:1.4em;margin:0}
-.sheet{background:#fff;color:#1c2226;border-radius:4px;box-shadow:0 1px 2px #0000001a,0 8px 30px #00000024;padding:clamp(18px,3.4vw,40px);font-size:13.5px;line-height:1.42}
+.status{font-size:15px;min-height:1.4em;margin:0;color:var(--acc)}
+.sheet{background:#fff;color:#1c2226;border-radius:6px;box-shadow:0 1px 2px #0000001a,0 18px 50px -20px #00000040;padding:clamp(18px,3.4vw,40px);font-size:13.5px;line-height:1.42;transition:opacity .2s}
+.sheet.busy{opacity:.45}
 .sheet .hd{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center}
-.sheet .nm{font-family:Sora,sans-serif;font-weight:600;font-size:24px;color:#1f5f7a}
+.sheet .nm{font-family:var(--serif);font-weight:500;font-size:26px;color:#1f5f7a}
 .sheet .ct{font-size:12.5px;color:#555;margin-top:2px}
 .sheet .ct a{color:#1f5f7a}
 .sheet .sm{font-style:italic;margin-top:6px}
 .sheet .ph{width:64px;height:80px;object-fit:cover;border-radius:2px}
-.sheet h4{font-family:Sora,sans-serif;font-size:12.5px;letter-spacing:.02em;color:#1f5f7a;margin:14px 0 4px;padding-bottom:3px;border-bottom:1px solid #1f5f7a}
-.sheet .e{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;padding:2px 0}
+.sheet h4{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.02em;color:#1f5f7a;margin:14px 0 4px;padding-bottom:3px;border-bottom:1px solid #1f5f7a}
+.sheet .e{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;padding:3px 6px;margin-inline:-6px;border-radius:4px}
+.sheet .e[data-id]{cursor:pointer;transition:background .15s,opacity .15s}
+.sheet .e[data-id]:hover{background:#f1f5f7}
+.sheet .e.off{opacity:.32;text-decoration:line-through;text-decoration-color:#9aa}
 .sheet .d{color:#666;font-size:12.5px}
 .sheet ul{margin:2px 0 0;padding-left:16px}
-.sheet mark{background:#ffe3d8;color:inherit;padding:0 2px;border-radius:2px}
+.sheet mark{background:#e2eef3;color:inherit;padding:0 2px;border-radius:2px}
 @media(max-width:900px){.tool{grid-template-columns:1fr}}
 @media(max-width:520px){.sheet .e{grid-template-columns:1fr;gap:0}.sheet .ph{display:none}}
 </style>
 <div class="wrap band">
 <div class="cvtop">
-<div><h2>CV</h2><p class="lede" style="margin:0">Une page, en français ou en anglais. Ou adapté à une annonce, ci-dessous.</p></div>
+<div><h2>CV</h2><p class="lede" data-t="cvlede">Une page, en français ou en anglais. Ou adapté à une annonce, ci-dessous.</p></div>
 <div class="links" id="pdfs">
-<a class="pill" href="cv/CV-Alexis-Emanuelli-FR.pdf" download data-file="CV-Alexis-Emanuelli-FR.pdf" data-lang="fr">PDF français</a>
-<a class="pill" href="cv/CV-Alexis-Emanuelli-EN.pdf" download data-file="CV-Alexis-Emanuelli-EN.pdf" data-lang="en">PDF anglais</a>
+<a class="pill" href="cv/CV-Alexis-Emanuelli-FR.pdf" download data-file="CV-Alexis-Emanuelli-FR.pdf" data-lang="fr" data-t="pdffr">PDF français</a>
+<a class="pill" href="cv/CV-Alexis-Emanuelli-EN.pdf" download data-file="CV-Alexis-Emanuelli-EN.pdf" data-lang="en" data-t="pdfen">PDF anglais</a>
 </div>
 </div>
 <div class="tool">
 <div class="panel">
-<h3>CV sur mesure</h3>
-<label for="ad">Annonce</label>
-<textarea id="ad" placeholder="Collez le texte d'une offre d'emploi, d'un stage ou d'un casting."></textarea>
-<div class="ex" id="ex"><span>Exemples fictifs :</span></div>
+<h3 data-t="tailor">CV sur mesure</h3>
+<label for="ad" data-t="adl">Annonce</label>
+<textarea id="ad"></textarea>
+<div class="ex" id="ex"><span data-t="exl">Exemples fictifs :</span></div>
 <div class="row">
-<button class="btn" id="go" type="button">Adapter le CV</button>
-<select id="lang" aria-label="Langue du CV"><option value="auto">Langue : auto</option><option value="fr">Français</option><option value="en">Anglais</option></select>
+<button class="btn" id="go" type="button" data-t="go">Adapter le CV</button>
+<select id="lang" aria-label="Langue du CV"><option value="auto" data-t="la">Langue : auto</option><option value="fr" data-t="lfr">Français</option><option value="en" data-t="len">Anglais</option></select>
 <label class="chk"><input type="checkbox" id="photo" checked> Photo</label>
 </div>
-<div class="read" id="read"><p class="pat" id="pat">Sans annonce, le CV complet s'affiche.</p><div class="bars" id="bars"></div><div class="kw" id="kw"></div></div>
-<p class="note" id="how">Modèle maison inspiré de PET : un motif (« ce poste demande un profil ___ ») et des verbaliseurs choisissent le profil, puis un TF-IDF classe chaque ligne du CV. Tout se calcule dans le navigateur.</p>
+<div class="read" id="read"><p class="pat" id="pat"></p><div class="bars" id="bars"></div><div class="kw" id="kw"></div></div>
+<p class="note" data-t="how">Un petit modèle maison inspiré de PET : un motif (« ce poste demande un profil ___ ») et des verbaliseurs choisissent le profil, puis un TF-IDF classe chaque ligne du CV. Tout se calcule dans votre navigateur.</p>
 <div class="row">
-<button class="btn alt" id="pdf" type="button">Télécharger en PDF</button>
-<button class="btn alt" id="copy" type="button">Copier le texte</button>
-<button class="btn alt" id="ask" type="button" hidden>Affiner avec Claude</button>
+<button class="btn alt" id="pdf" type="button" data-t="dl">Télécharger en PDF</button>
+<button class="btn alt" id="copy" type="button" data-t="cpt">Copier le texte</button>
+<button class="btn alt" id="ask" type="button" data-t="ask" hidden>Affiner avec Claude</button>
 </div>
 <p class="status" id="st" role="status"></p>
 </div>
+<div>
 <div class="sheet" id="sheet" aria-live="polite"></div>
+<p class="note" style="margin-top:12px" data-t="hint">Cliquez sur une ligne du CV pour la retirer ou la remettre.</p>
+</div>
 </div>
 </div>
 </section>
 
 <section data-view="chantiers" hidden>
 <style>
-.ch{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:10px}
+.ch{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;margin-top:12px}
 .ch ul{list-style:none;margin:0;padding:0}
-.ch li{padding:14px 0;border-top:1px solid var(--line)}
-.ch li b{display:block;font-family:Sora,sans-serif;font-weight:600;font-size:17px}
+.ch li{padding:16px 0;border-top:1px solid var(--line)}
+.ch li b{display:block;font-family:var(--serif);font-weight:500;font-size:19px}
 .ch li p{margin:4px 0 0;color:var(--mute);font-size:16px}
-.ch li .st{display:inline-block;font-size:13px;font-weight:600;color:var(--teal);margin-top:6px}
+.ch .st{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;color:var(--acc);margin-top:8px}
+.ch .st::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
 @media(max-width:820px){.ch{grid-template-columns:1fr}}
 </style>
 <div class="wrap band">
-<h2>Chantiers et idées</h2>
-<p class="lede">Ce qui n'est pas encore publié ou pas encore commencé.</p>
+<h2 data-t="chh">Chantiers et idées</h2>
+<p class="lede" data-t="chlede">Ce qui n'est pas encore publié ou pas encore commencé.</p>
 <div class="ch">
-<div><p class="sub2" style="margin-top:0">En cours</p><ul id="wip"></ul></div>
-<div><p class="sub2" style="margin-top:0">Idées</p><ul id="ideas"></ul></div>
+<div><p class="sub2" style="margin-top:32px" data-t="wip">En cours</p><ul id="wip"></ul></div>
+<div><p class="sub2" style="margin-top:32px" data-t="ideas">Idées</p><ul id="ideas"></ul></div>
 </div>
 </div>
 </section>
@@ -302,142 +363,337 @@ select{font:16px "Source Sans 3",sans-serif;min-height:44px;padding:0 10px;borde
 </main>
 
 <style>
-footer{background:var(--deep);color:#97a9b1;font-size:15px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:8px 22px;padding-block:28px}
-footer a{color:#e6edef}
+footer{border-top:1px solid var(--line);margin-top:20px}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;padding-block:30px;font-size:15px;color:var(--mute)}
+footer a{color:var(--ink)}
+footer .r{margin-left:auto;color:var(--faint)}
 </style>
 <footer><div class="wrap">
 <a href="mailto:alexis.emanuelli@psl.eu">alexis.emanuelli@psl.eu</a>
 <a href="https://github.com/AEmanuelli">GitHub</a>
-<a href="https://drive.google.com/drive/folders/11zCjpW-LXD3UYaIyHmd2EFKgmcW9Y9VG">Portfolio artistique</a>
-<a href="https://github.com/AEmanuelli/site-perso">Code du site</a>
-<span>Paris</span>
+<a href="https://drive.google.com/drive/folders/11zCjpW-LXD3UYaIyHmd2EFKgmcW9Y9VG" data-t="portfolioC">Portfolio artistique</a>
+<a href="https://github.com/AEmanuelli/site-perso" data-t="src">Code du site</a>
+<span class="r" data-t="upd">Paris · mis à jour en décembre 2026</span>
 </div></footer>
+<div class="toast" id="toast" role="status"></div>
 
-<!--CV-DATA--><script id="cv-data" type="application/json">{"person":{"name":"Alexis Emanuelli","city":"Paris","email":"alexis.emanuelli@psl.eu","github":"https://github.com/AEmanuelli","site":"https://aemanuelli.github.io/site-perso/","portfolio":"https://drive.google.com/drive/folders/11zCjpW-LXD3UYaIyHmd2EFKgmcW9Y9VG"},"labels":{"fr":{"site":"Site","github":"GitHub","portfolio":"Portfolio artistique","open":"Open source"},"en":{"site":"Website","github":"GitHub","portfolio":"Artistic portfolio","open":"Open source"}},"profiles":{"ia":{"fr":"IA et données","en":"AI and data","words":["machine learning","apprentissage automatique","deep learning","apprentissage profond","ia","ai","intelligence artificielle","artificial intelligence","données","data","python","pytorch","tensorflow","modèle","model","neural","neurones","réseaux","network","algorithme","algorithm","nlp","llm","vision","ingénieur","engineer","développeur","developer","statistique","statistics","informatique","computer","gpu","transformer","logiciel","software","code"]},"bio":{"fr":"Bioacoustique","en":"Bioacoustics","words":["bioacoustique","bioacoustics","acoustique","acoustic","audio","sonore","sound","signal","animal","animaux","faune","wildlife","dauphin","dolphin","cétacé","cetacean","marine","océan","ocean","biodiversité","biodiversity","enregistrement","recording","écologie","ecology","hydrophone","oiseaux","birds","vocalisation","vocalization","terrain","fieldwork"]},"cog":{"fr":"Sciences cognitives","en":"Cognitive science","words":["cognitive","cognition","cognitives","cerveau","brain","neuro","neurosciences","neuroscience","eeg","psychologie","psychology","perception","conscience","consciousness","comportement","behavior","behaviour","participants","attention","émotion","emotion","voix","voice","langage","language","mémoire","memory","multisensoriel","multisensory","laboratoire","laboratory","lab","recherche","research"]},"maths":{"fr":"Mathématiques","en":"Mathematics","words":["mathématiques","mathematics","maths","math","probabilités","probability","statistiques","modélisation","modeling","modelling","quantitatif","quantitative","équations","calcul","algèbre","algebra","géométrie","geometry"]},"ens":{"fr":"Enseignement","en":"Teaching","words":["enseignant","enseignement","professeur","prof","teacher","teaching","tutor","tuteur","tutorat","cours","élèves","pupils","students","pédagogie","pédagogique","pedagogy","éducation","education","école","school","collège","lycée","médiation","médiateur","mediation","animateur","atelier","workshop","jeunes","enfants","children","soutien","accompagnement","classe","classroom"]},"scene":{"fr":"Scène","en":"Stage","words":["comédien","comédienne","acteur","actrice","actor","actress","casting","théâtre","theatre","theater","scène","stage","spectacle","show","tournage","film","chant","chanteur","singing","singer","danse","dance","audition","compagnie","tournée","tour","improvisation","artistique","artistic","performance","figuration","cinéma","musical"]}},"summaries":{"default":{"fr":"Chercheur en sciences cognitives et comédien en formation : apprentissage automatique appliqué au son, voix, spectacle vivant.","en":"Cognitive scientist and theatre student working at the crossroads of audio machine learning, voice and live performance."},"ia":{"fr":"Chercheur en sciences cognitives formé à l'apprentissage profond : classification audio, modèles multimodaux, représentations auto-supervisées. Co-auteur d'un article spotlight à NeurIPS 2026.","en":"Cognitive scientist trained in deep learning: audio classification, multimodal models, self-supervised representations. Co-author of a NeurIPS 2026 spotlight paper."},"bio":{"fr":"Bioacoustique computationnelle : détection de vocalisations de dauphins par réseaux convolutifs, systèmes d'enregistrement de terrain, grands jeux de données longitudinaux (OpenWhistle, NeurIPS 2026, spotlight).","en":"Computational bioacoustics: CNN detection of dolphin vocalizations, field recording systems, large longitudinal datasets (OpenWhistle, NeurIPS 2026 spotlight)."},"cog":{"fr":"Chercheur en sciences cognitives (CogMaster, ENS-PSL) : intégration multisensorielle, modèles d'apprentissage, voix. Six stages de recherche, dont un mémoire au CERCO.","en":"Cognitive scientist (CogMaster, ENS-PSL): multisensory integration, learning models, voice. Six research internships, including a Master's thesis at CERCO."},"maths":{"fr":"Licence de mathématiques fondamentales (PSL, 2e sur 47) et master de sciences cognitives ; enseigne les mathématiques du collège aux classes préparatoires.","en":"B.Sc. in fundamental mathematics (PSL, 2nd of 47) and M.Sc. in cognitive science; teaches mathematics from middle school to preparatory classes."},"ens":{"fr":"Enseignant de mathématiques et médiateur, du collège aux classes préparatoires ; conçoit des ateliers scientifiques et des outils pédagogiques en ligne.","en":"Mathematics teacher and mediator, from middle school to preparatory classes; designs hands-on science workshops and online learning tools."},"scene":{"fr":"Comédien en formation au conservatoire W. A. Mozart (Paris), avec chant et danse ; quatre spectacles en 2026.","en":"Actor in training at the Conservatoire W. A. Mozart (Paris), with singing and dance; four stage productions in 2026."}},"sections":[{"id":"pub","fr":"Publications","en":"Publications"},{"id":"rech","fr":"Expérience de recherche","en":"Research experience"},{"id":"proj","fr":"Projets open source","en":"Open-source projects"},{"id":"scene","fr":"Scène et création","en":"Performance and creation"},{"id":"ens","fr":"Enseignement et médiation","en":"Teaching and mediation"},{"id":"form","fr":"Formation","en":"Education"},{"id":"comp","fr":"Compétences","en":"Skills"}],"order":{"default":["pub","rech","scene","ens","form","comp"],"ia":["pub","rech","proj","form","comp","ens","scene"],"bio":["pub","rech","proj","form","comp","ens","scene"],"cog":["pub","rech","form","comp","proj","ens","scene"],"maths":["form","ens","rech","pub","proj","comp","scene"],"ens":["ens","proj","form","rech","pub","comp","scene"],"scene":["scene","ens","form","comp","rech","pub"]},"items":[{"id":"openwhistle","sec":"pub","date":{"fr":"2026","en":"2026"},"fr":"\u003cb>OpenWhistle: A Large-Scale Longitudinal Dataset and Benchmark of Bottlenose Dolphin Vocalizations.\u003c/b> Mustun F., Semenzin C., Dessì R., Robin Guerrero P., Orhan P., \u003cb>Emanuelli A.\u003c/b>, Rossi E., Lakretz Y., de Polavieja G., Sumbre G. \u003cb>NeurIPS 2026 (spotlight)\u003c/b>, Evaluations and Datasets track. arXiv:2609.34839.","en":"\u003cb>OpenWhistle: A Large-Scale Longitudinal Dataset and Benchmark of Bottlenose Dolphin Vocalizations.\u003c/b> Mustun F., Semenzin C., Dessì R., Robin Guerrero P., Orhan P., \u003cb>Emanuelli A.\u003c/b>, Rossi E., Lakretz Y., de Polavieja G., Sumbre G. \u003cb>NeurIPS 2026 (spotlight)\u003c/b>, Evaluations and Datasets track. arXiv:2609.34839.","tags":"dataset benchmark bioacoustics bioacoustique dolphins dauphins self-supervised auto-supervisé wav2vec audio NeurIPS whistles sifflements deep learning","prof":{"bio":1,"ia":1,"cog":0.5},"core":true},{"id":"dolph2vec","sec":"pub","date":{"fr":"2026","en":"2026"},"fr":"\u003cb>Dolph2Vec: Self-Supervised Representations of Dolphin Vocalizations.\u003c/b> Semenzin C., Mustun F., Dessì R., Orhan P., \u003cb>Emanuelli A.\u003c/b>, Lakretz Y., de Polavieja G., Sumbre G. Preprint, arXiv:2606.12503.","en":"\u003cb>Dolph2Vec: Self-Supervised Representations of Dolphin Vocalizations.\u003c/b> Semenzin C., Mustun F., Dessì R., Orhan P., \u003cb>Emanuelli A.\u003c/b>, Lakretz Y., de Polavieja G., Sumbre G. Preprint, arXiv:2606.12503.","tags":"self-supervised auto-supervisé representations représentations wav2vec dolphins dauphins signature whistles audio deep learning","prof":{"bio":1,"ia":1,"cog":0.4},"core":true},{"id":"synesthesia","sec":"pub","date":{"fr":"2026","en":"2026"},"fr":"\u003cb>Emergence of synesthesia in a multimodal representation learning model inspired by Global Workspace Theory.\u003c/b> Chaigne L., \u003cb>Emanuelli A.\u003c/b>, VanRullen R. Soumis à \u003ci>Neural Networks\u003c/i>.","en":"\u003cb>Emergence of synesthesia in a multimodal representation learning model inspired by Global Workspace Theory.\u003c/b> Chaigne L., \u003cb>Emanuelli A.\u003c/b>, VanRullen R. Submitted to \u003ci>Neural Networks\u003c/i>.","tags":"global workspace synesthesia synesthésie multimodal representation learning deep learning cognitive consciousness","prof":{"ia":1,"cog":1},"core":true},{"id":"cerco","sec":"rech","date":{"fr":"12/2024 – 06/2025","en":"12/2024 – 06/2025"},"fr":"\u003cb>CERCO, CNRS, Toulouse\u003c/b> · Stage (mémoire de M2) · Synesthésie artificielle dans un modèle Global Workspace (encadrant : Rufin VanRullen)","en":"\u003cb>CERCO, CNRS, Toulouse\u003c/b> · Research intern (Master's thesis) · Artificial synesthesia in a Global Workspace model (supervisor: Rufin VanRullen)","bul":{"fr":["Critères quantitatifs pour mesurer une synesthésie artificielle dans une IA multimodale, et test de la théorie du Global Workspace."],"en":["Proposed quantitative criteria for artificial synesthesia in multimodal AI and used it to test the Global Workspace account."]},"tags":"global workspace multimodal multimodale deep learning conscience consciousness synesthesia synesthésie PyTorch neuroscience cognitive cognitive multisensory multisensorielle vision","prof":{"ia":1,"cog":1},"core":true},{"id":"cesimar","sec":"rech","date":{"fr":"10/2024 – 01/2025","en":"10/2024 – 01/2025"},"fr":"\u003cb>CESIMAR-CONICET, Argentine\u003c/b> · Stage · Communication acoustique du dauphin de Commerson (Dra. Gisela Giardino, Dra. Rocío Loizaga de Castro)","en":"\u003cb>CESIMAR-CONICET, Argentina\u003c/b> · Research intern · Acoustic communication of Commerson's dolphins (Dra. Gisela Giardino, Dra. Rocío Loizaga de Castro)","bul":{"fr":["Système d'enregistrement sans fil (Raspberry Pi, hydrophone) conçu pour le terrain.","Enregistrements haute fréquence et vidéos ; deux preprints en préparation (seul auteur)."],"en":["Designed and built a wireless acoustic recording system (Raspberry Pi and hydrophone) for fieldwork.","Collected and analyzed high-frequency recordings and video; two single-author preprints in preparation."]},"tags":"fieldwork terrain hydrophone Raspberry Pi acoustics acoustique marine mammals mammifères marins recording enregistrement signal clicks clics whistles sifflements Spanish espagnol","prof":{"bio":1,"ia":0.3},"core":true},{"id":"ibens","sec":"rech","date":{"fr":"12/2023 – 06/2024","en":"12/2023 – 06/2024"},"fr":"\u003cb>IBENS, ENS-PSL / INSERM, Paris\u003c/b> · Stage · Analyse computationnelle des vocalisations de dauphins","en":"\u003cb>IBENS, ENS-PSL / INSERM, Paris\u003c/b> · Research intern · Computational analysis of dolphin vocalizations","bul":{"fr":["CNN de classification des vocalisations (plus de 95 % d'exactitude) ; YOLO pour la vidéo en temps réel.","Plateforme web d'annotation experte et d'étiquetage participatif de vidéos.","Contribution directe au jeu de données OpenWhistle et au modèle Dolph2Vec."],"en":["Trained CNNs for audio classification of dolphin vocalizations (>95% accuracy); integrated YOLO for real-time video detection.","Built a web platform for expert annotation and crowdsourced video labeling.","This work directly contributed to the OpenWhistle dataset and the Dolph2Vec model."]},"tags":"CNN convolutional convolutifs classification audio YOLO video vidéo computer vision annotation web platform plateforme TensorFlow deep learning dolphins dauphins","prof":{"bio":1,"ia":1},"core":true},{"id":"lnc2","sec":"rech","date":{"fr":"01 – 06/2023","en":"01 – 06/2023"},"fr":"\u003cb>LNC2, ENS-PSL\u003c/b> · Stage · Modèle multi-agents par renforcement du biais de confirmation dans les goûts musicaux","en":"\u003cb>LNC2, ENS-PSL\u003c/b> · Research intern · Multi-agent RL model of confirmation bias in musical taste","tags":"reinforcement learning renforcement multi-agent social influence influence sociale music musique decision décision computational modeling modélisation cognitive","prof":{"cog":1,"ia":0.6,"maths":0.3},"core":true},{"id":"ceremade","sec":"rech","date":{"fr":"01 – 05/2022","en":"01 – 05/2022"},"fr":"\u003cb>CEREMADE, Université Paris Dauphine-PSL\u003c/b> · Stage · Modélisation de la croissance tumorale en R (encadrant : Yannick Viossat)","en":"\u003cb>CEREMADE, Université Paris Dauphine-PSL\u003c/b> · Research intern · Tumor growth modeling in R (supervisor: Yannick Viossat)","tags":"R statistics statistiques modeling modélisation equations équations différentielles survival survie cancer biology biologie","prof":{"maths":1,"ia":0.2},"core":true},{"id":"dma","sec":"rech","date":{"fr":"02 – 06/2021","en":"02 – 06/2021"},"fr":"\u003cb>DMA, ENS-PSL\u003c/b> · Stage · Topologie algébrique","en":"\u003cb>DMA, ENS-PSL\u003c/b> · Research intern · Algebraic topology","tags":"mathematics mathématiques topology topologie algebra algèbre pure","prof":{"maths":1},"core":true},{"id":"dwe","sec":"proj","date":{"fr":"GitHub","en":"GitHub"},"fr":"\u003cb>DolphinWhistleExtractor\u003c/b> · Détection et extraction de sifflements de dauphins dans de longs enregistrements par réseau convolutif ; interface graphique et ligne de commande (Python, TensorFlow).","en":"\u003cb>DolphinWhistleExtractor\u003c/b> · CNN detection and extraction of dolphin whistles in long recordings; GUI and command line (Python, TensorFlow).","tags":"python tensorflow keras cnn audio spectrogram spectrogramme detection détection software logiciel tool outil open source","prof":{"bio":1,"ia":1}},{"id":"gwtcode","sec":"proj","date":{"fr":"GitHub","en":"GitHub"},"fr":"\u003cb>GWT-Synesthesia\u003c/b> · Code et procédure de reproduction du mémoire de M2 ; modèles entraînés sur Zenodo.","en":"\u003cb>GWT-Synesthesia\u003c/b> · Code and reproducibility package of the Master's thesis; trained models on Zenodo.","tags":"pytorch global workspace reproducibility reproductibilité multimodal deep learning wandb","prof":{"ia":1,"cog":1}},{"id":"fiches","sec":"proj","date":{"fr":"GitHub","en":"GitHub"},"fr":"\u003cb>Fiches de calcul\u003c/b> · Fiches de mathématiques à imprimer avec corrigé, et parcours d'entraînement adaptatif en ligne (4e, 3e, seconde).","en":"\u003cb>Fiches de calcul\u003c/b> · Printable math worksheets with answer keys and an adaptive online practice path (grades 8 to 10).","tags":"javascript web éducation education mathématiques mathematics exercices exercises collège lycée pédagogie adaptive adaptatif","prof":{"ens":1,"maths":1,"ia":0.2}},{"id":"ateliers","sec":"proj","date":{"fr":"GitHub","en":"GitHub"},"fr":"\u003cb>Ateliers scientifiques\u003c/b> · Ateliers de sciences pour collégiens, publiés en ligne avec le déroulé et le matériel de chaque séance.","en":"\u003cb>Science workshops\u003c/b> · Hands-on science workshops for middle-school pupils, published online with plans and materials.","tags":"ateliers workshops sciences science médiation outreach collégiens pupils expériences hands-on","prof":{"ens":1,"bio":0.2}},{"id":"revisions","sec":"proj","date":{"fr":"GitHub","en":"GitHub"},"fr":"\u003cb>Sites de révision\u003c/b> · Répétition espacée et exercices générés : processus stochastiques (M1, ENS) et russe (A2).","en":"\u003cb>Revision sites\u003c/b> · Spaced repetition and generated exercises: stochastic processes (M1, ENS) and Russian (A2).","tags":"probabilités probability spaced repetition répétition espacée javascript langues languages russe russian","prof":{"ens":0.6,"maths":0.7}},{"id":"theatre","sec":"scene","date":{"fr":"2024 – auj.","en":"2024 – present"},"fr":"\u003cb>Formation théâtrale :\u003c/b> conservatoire W. A. Mozart (Paris Centre), cycle 2, depuis 2025 · Cours Florent, stage intensif d'été, 2024","en":"\u003cb>Theatre training:\u003c/b> Conservatoire W. A. Mozart (Paris Centre), cycle 2, since 2025 · Cours Florent, intensive summer course, 2024","tags":"théâtre theatre conservatoire acting jeu comédien actor formation","prof":{"scene":1},"core":true},{"id":"spectacles","sec":"scene","date":{"fr":"2026","en":"2026"},"fr":"\u003cb>Spectacles :\u003c/b> \u003ci>Le long voyage de l'idéal\u003c/i>, Compagnie Meggese, Montreuil (mai, jeu et chant) · \u003ci>Les Extradiégèses\u003c/i> et \u003ci>ÉCHOS\u003c/i>, créations originales (juin) · \u003ci>The Statement\u003c/i>, d'après Crystal Pite (juillet)","en":"\u003cb>Productions:\u003c/b> \u003ci>Le long voyage de l'idéal\u003c/i>, Compagnie Meggese, Montreuil (May, acting and singing) · \u003ci>Les Extradiégèses\u003c/i> and \u003ci>ÉCHOS\u003c/i>, original creations (June) · \u003ci>The Statement\u003c/i>, after Crystal Pite (July)","tags":"spectacle show stage scène création creation chant singing compagnie company","prof":{"scene":1},"core":true},{"id":"chanteurs","sec":"scene","date":{"fr":"2009 – 2016","en":"2009 – 2016"},"fr":"\u003cb>Petits Chanteurs de Saint-Louis\u003c/b>, formation chorale et vocale","en":"\u003cb>Petits Chanteurs de Saint-Louis\u003c/b>, choral and vocal training","tags":"chant singing choir chœur voix voice musique music","prof":{"scene":1,"cog":0.2},"core":true},{"id":"pratiques","sec":"scene","date":{"fr":"Autres pratiques","en":"Other practices"},"fr":"Boxe et salsa (actuellement) · danse contemporaine et tango (récemment)","en":"Boxing and salsa (current) · contemporary dance and tango (recent)","tags":"danse dance boxe boxing sport salsa tango","prof":{"scene":1},"core":true},{"id":"traitdunion","sec":"ens","date":{"fr":"2026 – auj.","en":"2026 – present"},"fr":"\u003cb>Enseignant médiateur\u003c/b>, Trait d'Union, hôpital de jour de l'Institut Montsouris : accompagnement scolaire de collégiens en souffrance psychique ; ateliers scientifiques.","en":"\u003cb>Mediation teacher\u003c/b>, Trait d'Union, day hospital of the Institut Montsouris: supporting middle-school pupils with psychological distress; hands-on science workshops.","tags":"médiation mediation collège middle school ateliers workshops santé mentale accompagnement soutien jeunes adolescents","prof":{"ens":1},"core":true},{"id":"tutorat","sec":"ens","date":{"fr":"2023 – auj.","en":"2023 – present"},"fr":"\u003cb>Tuteur en mathématiques\u003c/b>, IPESUP ; \u003cb>colleur\u003c/b> en classes préparatoires, IPESUP et lycée Jacques-Decour (2025-2026) ; cours particuliers, lycée et prépa","en":"\u003cb>Mathematics tutor\u003c/b>, IPESUP; \u003cb>oral examiner (colleur)\u003c/b> in preparatory classes, IPESUP and Lycée Jacques Decour (2025–2026); private tutoring, high-school and preparatory level","tags":"mathématiques mathematics tutorat tutoring colles prépa preparatory lycée high school cours particuliers enseignement teaching","prof":{"ens":1,"maths":1},"core":true},{"id":"cogmaster","sec":"form","date":{"fr":"2022 – 2025","en":"2022 – 2025"},"fr":"\u003cb>Master de sciences cognitives (CogMaster)\u003c/b>, ENS-PSL / EHESS / Université Paris Cité · mention Très bien. Neurosciences computationnelles, apprentissage automatique, TAL, sûreté de l'IA, philosophie de l'esprit.","en":"\u003cb>M.Sc. Cognitive Science (CogMaster)\u003c/b>, ENS-PSL / EHESS / Université Paris Cité · Highest honors. Computational neuroscience, advanced machine learning, speech and NLP, AI safety, philosophy of mind.","tags":"master cognitive science sciences cognitives neuroscience machine learning NLP speech parole philosophy","prof":{"cog":1,"ia":0.6},"core":true},{"id":"cpes","sec":"form","date":{"fr":"2019 – 2022","en":"2019 – 2022"},"fr":"\u003cb>Licence de mathématiques fondamentales (CPES)\u003c/b>, Université PSL · mention Bien, 2e sur 47","en":"\u003cb>B.Sc. Fundamental Mathematics (CPES)\u003c/b>, PSL University · High honors, ranked 2nd of 47","tags":"licence bachelor mathématiques mathematics","prof":{"maths":1},"core":true},{"id":"bac","sec":"form","date":{"fr":"2019","en":"2019"},"fr":"\u003cb>Baccalauréat scientifique\u003c/b>, lycée Louis-le-Grand, Paris · mention Très bien","en":"\u003cb>Baccalauréat\u003c/b>, scientific track, Lycée Louis-le-Grand, Paris · Highest honors","tags":"baccalauréat","prof":{},"core":true}],"skills":{"fr":[["Python (PyTorch, TensorFlow)","python pytorch tensorflow"],["R","r statistiques"],["deep learning (CNN, transformers)","deep learning apprentissage profond cnn transformers"],["apprentissage par renforcement","reinforcement renforcement"],["IA multimodale","multimodal multimodale"],["TAL","nlp tal langage"],["vision (YOLO)","vision yolo"],["traitement audio","audio signal son acoustique"],["Git, Linux, GPU","git linux gpu"],["W&B","wandb"],["Raspberry Pi","raspberry électronique"]],"en":[["Python (PyTorch, TensorFlow)","python pytorch tensorflow"],["R","r statistics"],["deep learning (CNNs, transformers)","deep learning cnn transformers"],["reinforcement learning","reinforcement"],["multimodal AI","multimodal"],["NLP","nlp language"],["computer vision (YOLO)","vision yolo"],["audio processing","audio signal sound acoustic"],["Git, Linux, GPU computing","git linux gpu"],["W&B","wandb"],["Raspberry Pi","raspberry electronics"]]},"languages":{"fr":"Français et italien (langues maternelles) · anglais et espagnol (courant) · russe (A2)","en":"French and Italian (native) · English and Spanish (fluent) · Russian (A2)"},"openLine":{"fr":"DolphinWhistleExtractor · GWT-Synesthesia · Fiches de calcul · sites de révision et d'ateliers","en":"DolphinWhistleExtractor · GWT-Synesthesia · Fiches de calcul · revision and workshop sites"}}</script><!--/CV-DATA-->
+<!--CV-DATA--><script id="cv-data" type="application/json">{"person":{"name":"Alexis Emanuelli","city":"Paris","email":"alexis.emanuelli@psl.eu","github":"https://github.com/AEmanuelli","site":"https://aemanuelli.github.io/site-perso/","portfolio":"https://drive.google.com/drive/folders/11zCjpW-LXD3UYaIyHmd2EFKgmcW9Y9VG"},"labels":{"fr":{"site":"Site","github":"GitHub","portfolio":"Portfolio artistique","open":"Open source"},"en":{"site":"Website","github":"GitHub","portfolio":"Artistic portfolio","open":"Open source"}},"profiles":{"ia":{"fr":"IA et données","en":"AI and data","words":["machine learning","apprentissage automatique","deep learning","apprentissage profond","ia","ai","intelligence artificielle","artificial intelligence","données","data","python","pytorch","tensorflow","modèle","model","neural","neurones","réseaux","network","algorithme","algorithm","nlp","llm","vision","ingénieur","engineer","développeur","developer","statistique","statistics","informatique","computer","gpu","transformer","logiciel","software","code"]},"bio":{"fr":"Bioacoustique","en":"Bioacoustics","words":["bioacoustique","bioacoustics","acoustique","acoustic","audio","sonore","sound","signal","animal","animaux","faune","wildlife","dauphin","dolphin","cétacé","cetacean","marine","océan","ocean","biodiversité","biodiversity","enregistrement","recording","écologie","ecology","hydrophone","oiseaux","birds","vocalisation","vocalization","terrain","fieldwork"]},"cog":{"fr":"Sciences cognitives","en":"Cognitive science","words":["cognitive","cognition","cognitives","cerveau","brain","neuro","neurosciences","neuroscience","eeg","psychologie","psychology","perception","conscience","consciousness","comportement","behavior","behaviour","participants","attention","émotion","emotion","voix","voice","langage","language","mémoire","memory","multisensoriel","multisensory","laboratoire","laboratory","lab","recherche","research"]},"maths":{"fr":"Mathématiques","en":"Mathematics","words":["mathématiques","mathematics","maths","math","probabilités","probability","statistiques","modélisation","modeling","modelling","quantitatif","quantitative","équations","calcul","algèbre","algebra","géométrie","geometry"]},"ens":{"fr":"Enseignement","en":"Teaching","words":["enseignant","enseignement","professeur","prof","teacher","teaching","tutor","tuteur","tutorat","cours","élèves","pupils","students","pédagogie","pédagogique","pedagogy","éducation","education","école","school","collège","lycée","médiation","médiateur","mediation","animateur","atelier","workshop","jeunes","enfants","children","soutien","accompagnement","classe","classroom"]},"scene":{"fr":"Scène","en":"Stage","words":["comédien","comédienne","acteur","actrice","actor","actress","casting","théâtre","theatre","theater","scène","stage","spectacle","show","tournage","film","chant","chanteur","singing","singer","danse","dance","audition","compagnie","tournée","tour","improvisation","artistique","artistic","performance","figuration","cinéma","musical"]}},"summaries":{"default":{"fr":"Chercheur en sciences cognitives et comédien en formation : apprentissage automatique appliqué au son, voix, spectacle vivant.","en":"Cognitive scientist and theatre student working at the crossroads of audio machine learning, voice and live performance."},"ia":{"fr":"Chercheur en sciences cognitives formé à l'apprentissage profond : classification audio, modèles multimodaux, représentations auto-supervisées. Co-auteur d'un article spotlight à NeurIPS 2026.","en":"Cognitive scientist trained in deep learning: audio classification, multimodal models, self-supervised representations. Co-author of a NeurIPS 2026 spotlight paper."},"bio":{"fr":"Bioacoustique computationnelle : détection de vocalisations de dauphins par réseaux convolutifs, systèmes d'enregistrement de terrain, grands jeux de données longitudinaux (OpenWhistle, NeurIPS 2026, spotlight).","en":"Computational bioacoustics: CNN detection of dolphin vocalizations, field recording systems, large longitudinal datasets (OpenWhistle, NeurIPS 2026 spotlight)."},"cog":{"fr":"Chercheur en sciences cognitives (CogMaster, ENS-PSL) : intégration multisensorielle, modèles d'apprentissage, voix. Six stages de recherche, dont un mémoire au CERCO.","en":"Cognitive scientist (CogMaster, ENS-PSL): multisensory integration, learning models, voice. Six research internships, including a Master's thesis at CERCO."},"maths":{"fr":"Licence de mathématiques fondamentales (PSL, 2e sur 47) et master de sciences cognitives ; enseigne les mathématiques du collège aux classes préparatoires.","en":"B.Sc. in fundamental mathematics (PSL, 2nd of 47) and M.Sc. in cognitive science; teaches mathematics from middle school to preparatory classes."},"ens":{"fr":"Enseignant de mathématiques et médiateur, du collège aux classes préparatoires ; conçoit des ateliers scientifiques et des outils pédagogiques en ligne.","en":"Mathematics teacher and mediator, from middle school to preparatory classes; designs hands-on science workshops and online learning tools."},"scene":{"fr":"Comédien en formation au conservatoire W. A. Mozart (Paris), avec chant et danse ; quatre spectacles en 2026.","en":"Actor in training at the Conservatoire W. A. Mozart (Paris), with singing and dance; four stage productions in 2026."}},"sections":[{"id":"pub","fr":"Publications","en":"Publications"},{"id":"rech","fr":"Expérience de recherche","en":"Research experience"},{"id":"proj","fr":"Projets open source","en":"Open-source projects"},{"id":"scene","fr":"Scène et création","en":"Performance and creation"},{"id":"ens","fr":"Enseignement et médiation","en":"Teaching and mediation"},{"id":"form","fr":"Formation","en":"Education"},{"id":"comp","fr":"Compétences","en":"Skills"}],"order":{"default":["pub","rech","scene","ens","form","comp"],"ia":["pub","rech","proj","form","comp","ens","scene"],"bio":["pub","rech","proj","form","comp","ens","scene"],"cog":["pub","rech","form","comp","proj","ens","scene"],"maths":["form","ens","rech","pub","proj","comp","scene"],"ens":["ens","proj","form","rech","pub","comp","scene"],"scene":["scene","ens","form","comp","rech","pub"]},"items":[{"id":"openwhistle","sec":"pub","date":{"fr":"2026","en":"2026"},"fr":"\u003cb>OpenWhistle: A Large-Scale Longitudinal Dataset and Benchmark of Bottlenose Dolphin Vocalizations.\u003c/b> Mustun F., Semenzin C., Dessì R., Robin Guerrero P., Orhan P., \u003cb>Emanuelli A.\u003c/b>, Rossi E., Lakretz Y., de Polavieja G., Sumbre G. \u003cb>NeurIPS 2026 (spotlight)\u003c/b>, Evaluations and Datasets track. arXiv:2609.34839.","en":"\u003cb>OpenWhistle: A Large-Scale Longitudinal Dataset and Benchmark of Bottlenose Dolphin Vocalizations.\u003c/b> Mustun F., Semenzin C., Dessì R., Robin Guerrero P., Orhan P., \u003cb>Emanuelli A.\u003c/b>, Rossi E., Lakretz Y., de Polavieja G., Sumbre G. \u003cb>NeurIPS 2026 (spotlight)\u003c/b>, Evaluations and Datasets track. arXiv:2609.34839.","tags":"dataset benchmark bioacoustics bioacoustique dolphins dauphins self-supervised auto-supervisé wav2vec audio NeurIPS whistles sifflements deep learning","prof":{"bio":1,"ia":1,"cog":0.5},"core":true},{"id":"dolph2vec","sec":"pub","date":{"fr":"2026","en":"2026"},"fr":"\u003cb>Dolph2Vec: Self-Supervised Representations of Dolphin Vocalizations.\u003c/b> Semenzin C., Mustun F., Dessì R., Orhan P., \u003cb>Emanuelli A.\u003c/b>, Lakretz Y., de Polavieja G., Sumbre G. Preprint, arXiv:2606.12503.","en":"\u003cb>Dolph2Vec: Self-Supervised Representations of Dolphin Vocalizations.\u003c/b> Semenzin C., Mustun F., Dessì R., Orhan P., \u003cb>Emanuelli A.\u003c/b>, Lakretz Y., de Polavieja G., Sumbre G. Preprint, arXiv:2606.12503.","tags":"self-supervised auto-supervisé representations représentations wav2vec dolphins dauphins signature whistles audio deep learning","prof":{"bio":1,"ia":1,"cog":0.4},"core":true},{"id":"synesthesia","sec":"pub","date":{"fr":"2026","en":"2026"},"fr":"\u003cb>Emergence of synesthesia in a multimodal representation learning model inspired by Global Workspace Theory.\u003c/b> Chaigne L., \u003cb>Emanuelli A.\u003c/b>, VanRullen R. Soumis à \u003ci>Neural Networks\u003c/i>.","en":"\u003cb>Emergence of synesthesia in a multimodal representation learning model inspired by Global Workspace Theory.\u003c/b> Chaigne L., \u003cb>Emanuelli A.\u003c/b>, VanRullen R. Submitted to \u003ci>Neural Networks\u003c/i>.","tags":"global workspace synesthesia synesthésie multimodal representation learning deep learning cognitive consciousness","prof":{"ia":1,"cog":1},"core":true},{"id":"cerco","sec":"rech","date":{"fr":"12/2024 – 06/2025","en":"12/2024 – 06/2025"},"fr":"\u003cb>CERCO, CNRS, Toulouse\u003c/b> · Stage (mémoire de M2) · Synesthésie artificielle dans un modèle Global Workspace (encadrant : Rufin VanRullen)","en":"\u003cb>CERCO, CNRS, Toulouse\u003c/b> · Research intern (Master's thesis) · Artificial synesthesia in a Global Workspace model (supervisor: Rufin VanRullen)","bul":{"fr":["Critères quantitatifs pour mesurer une synesthésie artificielle dans une IA multimodale, et test de la théorie du Global Workspace."],"en":["Proposed quantitative criteria for artificial synesthesia in multimodal AI and used it to test the Global Workspace account."]},"tags":"global workspace multimodal multimodale deep learning conscience consciousness synesthesia synesthésie PyTorch neuroscience cognitive cognitive multisensory multisensorielle vision","prof":{"ia":1,"cog":1},"core":true},{"id":"cesimar","sec":"rech","date":{"fr":"10/2024 – 01/2025","en":"10/2024 – 01/2025"},"fr":"\u003cb>CESIMAR-CONICET, Argentine\u003c/b> · Stage · Communication acoustique du dauphin de Commerson (Dra. Gisela Giardino, Dra. Rocío Loizaga de Castro)","en":"\u003cb>CESIMAR-CONICET, Argentina\u003c/b> · Research intern · Acoustic communication of Commerson's dolphins (Dra. Gisela Giardino, Dra. Rocío Loizaga de Castro)","bul":{"fr":["Système d'enregistrement sans fil (Raspberry Pi, hydrophone) conçu pour le terrain.","Enregistrements haute fréquence et vidéos ; deux preprints en préparation (seul auteur)."],"en":["Designed and built a wireless acoustic recording system (Raspberry Pi and hydrophone) for fieldwork.","Collected and analyzed high-frequency recordings and video; two single-author preprints in preparation."]},"tags":"fieldwork terrain hydrophone Raspberry Pi acoustics acoustique marine mammals mammifères marins recording enregistrement signal clicks clics whistles sifflements Spanish espagnol","prof":{"bio":1,"ia":0.3},"core":true},{"id":"ibens","sec":"rech","date":{"fr":"12/2023 – 06/2024","en":"12/2023 – 06/2024"},"fr":"\u003cb>IBENS, ENS-PSL / INSERM, Paris\u003c/b> · Stage · Analyse computationnelle des vocalisations de dauphins","en":"\u003cb>IBENS, ENS-PSL / INSERM, Paris\u003c/b> · Research intern · Computational analysis of dolphin vocalizations","bul":{"fr":["CNN de classification des vocalisations (plus de 95 % d'exactitude) ; YOLO pour la vidéo en temps réel.","Plateforme web d'annotation experte et d'étiquetage participatif de vidéos.","Contribution directe au jeu de données OpenWhistle et au modèle Dolph2Vec."],"en":["Trained CNNs for audio classification of dolphin vocalizations (>95% accuracy); integrated YOLO for real-time video detection.","Built a web platform for expert annotation and crowdsourced video labeling.","This work directly contributed to the OpenWhistle dataset and the Dolph2Vec model."]},"tags":"CNN convolutional convolutifs classification audio YOLO video vidéo computer vision annotation web platform plateforme TensorFlow deep learning dolphins dauphins","prof":{"bio":1,"ia":1},"core":true},{"id":"lnc2","sec":"rech","date":{"fr":"01 – 06/2023","en":"01 – 06/2023"},"fr":"\u003cb>LNC2, ENS-PSL\u003c/b> · Stage · Modèle multi-agents par renforcement du biais de confirmation dans les goûts musicaux","en":"\u003cb>LNC2, ENS-PSL\u003c/b> · Research intern · Multi-agent RL model of confirmation bias in musical taste","tags":"reinforcement learning renforcement multi-agent social influence influence sociale music musique decision décision computational modeling modélisation cognitive","prof":{"cog":1,"ia":0.6,"maths":0.3},"core":true},{"id":"ceremade","sec":"rech","date":{"fr":"01 – 05/2022","en":"01 – 05/2022"},"fr":"\u003cb>CEREMADE, Université Paris Dauphine-PSL\u003c/b> · Stage · Modélisation de la croissance tumorale en R (encadrant : Yannick Viossat)","en":"\u003cb>CEREMADE, Université Paris Dauphine-PSL\u003c/b> · Research intern · Tumor growth modeling in R (supervisor: Yannick Viossat)","tags":"R statistics statistiques modeling modélisation equations équations différentielles survival survie cancer biology biologie","prof":{"maths":1,"ia":0.2},"core":true},{"id":"dma","sec":"rech","date":{"fr":"02 – 06/2021","en":"02 – 06/2021"},"fr":"\u003cb>DMA, ENS-PSL\u003c/b> · Stage · Topologie algébrique","en":"\u003cb>DMA, ENS-PSL\u003c/b> · Research intern · Algebraic topology","tags":"mathematics mathématiques topology topologie algebra algèbre pure","prof":{"maths":1},"core":true},{"id":"dwe","sec":"proj","date":{"fr":"GitHub","en":"GitHub"},"fr":"\u003cb>DolphinWhistleExtractor\u003c/b> · Détection et extraction de sifflements de dauphins dans de longs enregistrements par réseau convolutif ; interface graphique et ligne de commande (Python, TensorFlow).","en":"\u003cb>DolphinWhistleExtractor\u003c/b> · CNN detection and extraction of dolphin whistles in long recordings; GUI and command line (Python, TensorFlow).","tags":"python tensorflow keras cnn audio spectrogram spectrogramme detection détection software logiciel tool outil open source","prof":{"bio":1,"ia":1}},{"id":"gwtcode","sec":"proj","date":{"fr":"GitHub","en":"GitHub"},"fr":"\u003cb>GWT-Synesthesia\u003c/b> · Code et procédure de reproduction du mémoire de M2 ; modèles entraînés sur Zenodo.","en":"\u003cb>GWT-Synesthesia\u003c/b> · Code and reproducibility package of the Master's thesis; trained models on Zenodo.","tags":"pytorch global workspace reproducibility reproductibilité multimodal deep learning wandb","prof":{"ia":1,"cog":1}},{"id":"fiches","sec":"proj","date":{"fr":"GitHub","en":"GitHub"},"fr":"\u003cb>Fiches de calcul\u003c/b> · Fiches de mathématiques à imprimer avec corrigé, cours et exercices pour le collège, parcours d'entraînement adaptatif en ligne.","en":"\u003cb>Fiches de calcul\u003c/b> · Printable maths worksheets with answer keys, lessons and exercises for middle school, and an adaptive online practice path.","tags":"javascript web éducation education mathématiques mathematics exercices exercises collège lycée pédagogie adaptive adaptatif","prof":{"ens":1,"maths":1,"ia":0.2}},{"id":"ateliers","sec":"proj","date":{"fr":"GitHub","en":"GitHub"},"fr":"\u003cb>Ateliers scientifiques\u003c/b> · Ateliers de sciences pour collégiens, publiés en ligne avec le déroulé et le matériel de chaque séance.","en":"\u003cb>Science workshops\u003c/b> · Hands-on science workshops for middle-school pupils, published online with plans and materials.","tags":"ateliers workshops sciences science médiation outreach collégiens pupils expériences hands-on","prof":{"ens":1,"bio":0.2}},{"id":"revisions","sec":"proj","date":{"fr":"GitHub","en":"GitHub"},"fr":"\u003cb>Sites de révision\u003c/b> · Répétition espacée et exercices générés : processus stochastiques (M1, ENS) et russe (A2).","en":"\u003cb>Revision sites\u003c/b> · Spaced repetition and generated exercises: stochastic processes (M1, ENS) and Russian (A2).","tags":"probabilités probability spaced repetition répétition espacée javascript langues languages russe russian","prof":{"ens":0.6,"maths":0.7}},{"id":"theatre","sec":"scene","date":{"fr":"2024 – auj.","en":"2024 – present"},"fr":"\u003cb>Formation théâtrale :\u003c/b> conservatoire W. A. Mozart (Paris Centre), cycle 2, depuis 2025 · Cours Florent, stage intensif d'été, 2024","en":"\u003cb>Theatre training:\u003c/b> Conservatoire W. A. Mozart (Paris Centre), cycle 2, since 2025 · Cours Florent, intensive summer course, 2024","tags":"théâtre theatre conservatoire acting jeu comédien actor formation","prof":{"scene":1},"core":true},{"id":"spectacles","sec":"scene","date":{"fr":"2026","en":"2026"},"fr":"\u003cb>Spectacles :\u003c/b> \u003ci>Le long voyage de l'idéal\u003c/i>, Compagnie Meggese, Montreuil (mai, jeu et chant) · \u003ci>Les Extradiégèses\u003c/i> et \u003ci>ÉCHOS\u003c/i>, créations originales (juin) · \u003ci>The Statement\u003c/i>, d'après Crystal Pite (juillet)","en":"\u003cb>Productions:\u003c/b> \u003ci>Le long voyage de l'idéal\u003c/i>, Compagnie Meggese, Montreuil (May, acting and singing) · \u003ci>Les Extradiégèses\u003c/i> and \u003ci>ÉCHOS\u003c/i>, original creations (June) · \u003ci>The Statement\u003c/i>, after Crystal Pite (July)","tags":"spectacle show stage scène création creation chant singing compagnie company","prof":{"scene":1},"core":true},{"id":"chanteurs","sec":"scene","date":{"fr":"2009 – 2016","en":"2009 – 2016"},"fr":"\u003cb>Petits Chanteurs de Saint-Louis\u003c/b>, formation chorale et vocale","en":"\u003cb>Petits Chanteurs de Saint-Louis\u003c/b>, choral and vocal training","tags":"chant singing choir chœur voix voice musique music","prof":{"scene":1,"cog":0.2},"core":true},{"id":"pratiques","sec":"scene","date":{"fr":"Autres pratiques","en":"Other practices"},"fr":"Boxe et salsa (actuellement) · danse contemporaine et tango (récemment)","en":"Boxing and salsa (current) · contemporary dance and tango (recent)","tags":"danse dance boxe boxing sport salsa tango","prof":{"scene":1},"core":true},{"id":"traitdunion","sec":"ens","date":{"fr":"2026 – auj.","en":"2026 – present"},"fr":"\u003cb>Enseignant médiateur\u003c/b>, Trait d'Union, hôpital de jour de l'Institut Montsouris : accompagnement scolaire de collégiens en souffrance psychique ; ateliers scientifiques.","en":"\u003cb>Mediation teacher\u003c/b>, Trait d'Union, day hospital of the Institut Montsouris: supporting middle-school pupils with psychological distress; hands-on science workshops.","tags":"médiation mediation collège middle school ateliers workshops santé mentale accompagnement soutien jeunes adolescents","prof":{"ens":1},"core":true},{"id":"tutorat","sec":"ens","date":{"fr":"2023 – auj.","en":"2023 – present"},"fr":"\u003cb>Tuteur en mathématiques\u003c/b>, IPESUP ; \u003cb>colleur\u003c/b> en classes préparatoires, IPESUP et lycée Jacques-Decour (2025-2026) ; cours particuliers, lycée et prépa","en":"\u003cb>Mathematics tutor\u003c/b>, IPESUP; \u003cb>oral examiner (colleur)\u003c/b> in preparatory classes, IPESUP and Lycée Jacques Decour (2025–2026); private tutoring, high-school and preparatory level","tags":"mathématiques mathematics tutorat tutoring colles prépa preparatory lycée high school cours particuliers enseignement teaching","prof":{"ens":1,"maths":1},"core":true},{"id":"cogmaster","sec":"form","date":{"fr":"2022 – 2025","en":"2022 – 2025"},"fr":"\u003cb>Master de sciences cognitives (CogMaster)\u003c/b>, ENS-PSL / EHESS / Université Paris Cité · mention Très bien. Neurosciences computationnelles, apprentissage automatique, TAL, sûreté de l'IA, philosophie de l'esprit.","en":"\u003cb>M.Sc. Cognitive Science (CogMaster)\u003c/b>, ENS-PSL / EHESS / Université Paris Cité · Highest honors. Computational neuroscience, advanced machine learning, speech and NLP, AI safety, philosophy of mind.","tags":"master cognitive science sciences cognitives neuroscience machine learning NLP speech parole philosophy","prof":{"cog":1,"ia":0.6},"core":true},{"id":"cpes","sec":"form","date":{"fr":"2019 – 2022","en":"2019 – 2022"},"fr":"\u003cb>Licence de mathématiques fondamentales (CPES)\u003c/b>, Université PSL · mention Bien, 2e sur 47","en":"\u003cb>B.Sc. Fundamental Mathematics (CPES)\u003c/b>, PSL University · High honors, ranked 2nd of 47","tags":"licence bachelor mathématiques mathematics","prof":{"maths":1},"core":true},{"id":"bac","sec":"form","date":{"fr":"2019","en":"2019"},"fr":"\u003cb>Baccalauréat scientifique\u003c/b>, lycée Louis-le-Grand, Paris · mention Très bien","en":"\u003cb>Baccalauréat\u003c/b>, scientific track, Lycée Louis-le-Grand, Paris · Highest honors","tags":"baccalauréat","prof":{},"core":true}],"skills":{"fr":[["Python (PyTorch, TensorFlow)","python pytorch tensorflow"],["R","r statistiques"],["deep learning (CNN, transformers)","deep learning apprentissage profond cnn transformers"],["apprentissage par renforcement","reinforcement renforcement"],["IA multimodale","multimodal multimodale"],["TAL","nlp tal langage"],["vision (YOLO)","vision yolo"],["traitement audio","audio signal son acoustique"],["Git, Linux, GPU","git linux gpu"],["W&B","wandb"],["Raspberry Pi","raspberry électronique"]],"en":[["Python (PyTorch, TensorFlow)","python pytorch tensorflow"],["R","r statistics"],["deep learning (CNNs, transformers)","deep learning cnn transformers"],["reinforcement learning","reinforcement"],["multimodal AI","multimodal"],["NLP","nlp language"],["computer vision (YOLO)","vision yolo"],["audio processing","audio signal sound acoustic"],["Git, Linux, GPU computing","git linux gpu"],["W&B","wandb"],["Raspberry Pi","raspberry electronics"]]},"languages":{"fr":"Français et italien (langues maternelles) · anglais et espagnol (courant) · russe (A2)","en":"French and Italian (native) · English and Spanish (fluent) · Russian (A2)"},"openLine":{"fr":"DolphinWhistleExtractor · GWT-Synesthesia · Fiches de calcul · sites de révision et d'ateliers","en":"DolphinWhistleExtractor · GWT-Synesthesia · Fiches de calcul · revision and workshop sites"}}</script><!--/CV-DATA-->
 
 <script>
 {
 const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const GH = 'https://github.com/AEmanuelli/';
-const PG = 'https://aemanuelli.github.io/';
-const L = (t, u) => `<a class="pill${t === 'Ouvrir le site' ? ' go' : ''}" href="${u}">${t}</a>`;
+const GH = 'https://github.com/AEmanuelli/', PG = 'https://aemanuelli.github.io/';
+const store = {get(k){ try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }};
 
-/* ---------- Recherche ---------- */
+/* ---------- Textes ---------- */
+const T = {
+fr: {
+ skip:'Aller au contenu', n_rech:'Recherche', n_proj:'Projets', n_th:'Théâtre', n_ch:'Chantiers',
+ sub:'Sciences cognitives, bioacoustique, enseignement des mathématiques et théâtre, à Paris.',
+ bio:"Après une licence de mathématiques (CPES, PSL) et le CogMaster (ENS-PSL), j'ai travaillé sur les vocalisations de dauphins à l'IBENS et en Argentine, puis sur un modèle Global Workspace au CERCO. J'enseigne les mathématiques et je me forme au théâtre au conservatoire W. A. Mozart.",
+ b_papers:'Articles', copy:'Copier', copied:'Adresse copiée', copyno:'Copie refusée par le navigateur',
+ open:'Ouvert à des missions en analyse de données et en bioacoustique, à la recherche en communication animale, et aux cours de mathématiques.',
+ sigcap:'Spectrogrammes du jeu de test de DolphinWhistleExtractor, mon détecteur de sifflements (grands dauphins, IBENS) : six sifflements détectés, un bruit écarté, une fausse alerte.',
+ det:'détecté', rej:'bruit écarté', fa:'fausse alerte', sites:'Sites',
+ rlede:'Bioacoustique computationnelle, modèles multimodaux, apprentissage par renforcement. Chaque article avec son PDF, son code quand il existe et sa référence BibTeX.',
+ papers:'Articles', reports:'Mémoires et rapports', intern:'Stages de recherche', inshort:'En bref', mypart:'Ma part', cite:'Citer', bibok:'BibTeX copié',
+ plede:"Dépôts de github.com/AEmanuelli, classés par domaine. Les sites en ligne d'abord.",
+ tlede:'En formation au conservatoire W. A. Mozart (Paris Centre). Autres photos :', portfolio:'portfolio artistique', portfolioC:'Portfolio artistique', close:'Fermer',
+ alt1:'Alexis Emanuelli en scène, éclairé par un projecteur', alt2:'Alexis Emanuelli en scène, casquette et chemise bleue, le poing levé',
+ cvlede:'Une page, en français ou en anglais. Ou adapté à une annonce, ci-dessous.', pdffr:'PDF français', pdfen:'PDF anglais',
+ tailor:'CV sur mesure', adl:'Annonce', ph:"Collez le texte d'une offre d'emploi, d'un stage ou d'un casting.", exl:'Exemples fictifs :', go:'Adapter le CV',
+ la:'Langue : auto', lfr:'Français', len:'Anglais',
+ how:"Un petit modèle maison inspiré de PET : un motif (« ce poste demande un profil ___ ») et des verbaliseurs choisissent le profil, puis un TF-IDF classe chaque ligne du CV. Tout se calcule dans votre navigateur.",
+ dl:'Télécharger en PDF', cpt:'Copier le texte', ask:'Affiner avec Claude', hint:'Cliquez sur une ligne du CV pour la retirer ou la remettre.',
+ none0:"Sans annonce, le CV complet s'affiche.", none1:"Aucun mot de l'annonce ne correspond aux verbaliseurs : le CV est classé par TF-IDF seul.", pat:'Ce poste demande un profil',
+ kept:(l, n) => `CV ${l === 'en' ? 'en anglais' : 'en français'}, ${n} lignes retenues.`, txtok:'Texte copié.', prep:'Préparation du PDF…', pdfok:'PDF prêt.', pdfko:"Le PDF n'a pas pu être généré.",
+ e_declined:'Téléchargement annulé.', e_unav:'Téléchargement indisponible ici : ouvrez le site dans un navigateur.', e_host:'Téléchargement indisponible dans cette application.', e_gen:'Téléchargement impossible.',
+ c_need:"Collez d'abord une annonce.", c_read:"Claude lit l'annonce…", c_ver:'Version de Claude', c_rate:'Trop de demandes, réessayez dans un moment.', c_deny:'Accès à Claude refusé.', c_bad:"Claude n'a pas répondu de façon exploitable.",
+ chh:'Chantiers et idées', chlede:"Ce qui n'est pas encore publié ou pas encore commencé.", wip:'En cours', ideas:'Idées', read:'lire',
+ src:'Code du site', upd:'Paris · mis à jour en décembre 2026'
+},
+en: {
+ skip:'Skip to content', n_rech:'Research', n_proj:'Projects', n_th:'Theatre', n_ch:'In progress',
+ sub:'Cognitive science, bioacoustics, mathematics teaching and theatre, in Paris.',
+ bio:'After a B.Sc. in mathematics (CPES, PSL) and the CogMaster (ENS-PSL), I worked on dolphin vocalizations at IBENS and in Argentina, then on a Global Workspace model at CERCO. I teach mathematics and train as an actor at the Conservatoire W. A. Mozart.',
+ b_papers:'Papers', copy:'Copy', copied:'Address copied', copyno:'The browser refused to copy',
+ open:'Open to data analysis and bioacoustics projects, research in animal communication, and mathematics tutoring.',
+ sigcap:'Spectrograms from the test set of DolphinWhistleExtractor, my whistle detector (bottlenose dolphins, IBENS): six whistles detected, one noise clip rejected, one false alarm.',
+ det:'detected', rej:'noise rejected', fa:'false alarm', sites:'Sites',
+ rlede:'Computational bioacoustics, multimodal models, reinforcement learning. Every paper with its PDF, its code when there is some, and a BibTeX entry.',
+ papers:'Papers', reports:'Theses and reports', intern:'Research internships', inshort:'In short', mypart:'My part', cite:'Cite', bibok:'BibTeX copied',
+ plede:'Repositories on github.com/AEmanuelli, by area. Live sites first.',
+ tlede:'Training at the Conservatoire W. A. Mozart (Paris Centre). More photos:', portfolio:'artistic portfolio', portfolioC:'Artistic portfolio', close:'Close',
+ alt1:'Alexis Emanuelli on stage, lit by a spotlight', alt2:'Alexis Emanuelli on stage in a flat cap and blue shirt, fist raised',
+ cvlede:'One page, in French or English. Or tailored to a job ad, below.', pdffr:'French PDF', pdfen:'English PDF',
+ tailor:'Tailored CV', adl:'Job ad', ph:'Paste the text of a job, internship or casting call.', exl:'Made-up examples:', go:'Tailor the CV',
+ la:'Language: auto', lfr:'French', len:'English',
+ how:'A small home-made model in the spirit of PET: a pattern (“this role calls for a ___ profile”) and verbalizers pick the profile, then TF-IDF ranks each line of the CV. Everything runs in your browser.',
+ dl:'Download PDF', cpt:'Copy text', ask:'Refine with Claude', hint:'Click a line of the CV to remove or restore it.',
+ none0:'Without an ad, the full CV is shown.', none1:'No word of the ad matches the verbalizers: the CV is ranked by TF-IDF only.', pat:'This role calls for a profile in',
+ kept:(l, n) => `${l === 'en' ? 'English' : 'French'} CV, ${n} lines kept.`, txtok:'Text copied.', prep:'Preparing the PDF…', pdfok:'PDF ready.', pdfko:'The PDF could not be generated.',
+ e_declined:'Download cancelled.', e_unav:'Downloads are unavailable here: open the site in a browser.', e_host:'Downloads are unavailable in this app.', e_gen:'Download failed.',
+ c_need:'Paste a job ad first.', c_read:'Claude is reading the ad…', c_ver:"Claude's version", c_rate:'Too many requests, try again in a moment.', c_deny:'Access to Claude was refused.', c_bad:'Claude did not return a usable answer.',
+ chh:'Work in progress and ideas', chlede:'What is not published yet, or not started yet.', wip:'In progress', ideas:'Ideas', read:'read',
+ src:'Site source', upd:'Paris · updated December 2026'
+}};
+let LG = store.get('lang') || ((navigator.language || 'fr').toLowerCase().startsWith('fr') ? 'fr' : 'en');
+if (!T[LG]) LG = 'fr';
+const t = k => T[LG][k];
+const pick = o => (o && typeof o === 'object' && 'fr' in o) ? o[LG] : o;
+
+/* ---------- Données du site ---------- */
+const tiles = [['s0','det'],['s1','det'],['s2','det'],['s3','det'],['s4','det'],['s5','det'],['s6','rej','no'],['s7','fa','fa']];
+const sites = [
+ ['Fiches de calcul', {fr:'Fiches de maths à imprimer, cours et entraînement en ligne', en:'Printable maths worksheets, lessons and online practice'}, 'fiches-de-calcul'],
+ ['Processus stochastiques', {fr:"Révisions du cours de M1 de l'ENS", en:'Revision site for the ENS M1 course'}, 'prosto'],
+ ['Russe A2', {fr:'Révisions de russe', en:'Russian revision'}, 'revisions-russe-a2'],
+ [{fr:'Ateliers scientifiques', en:'Science workshops'}, {fr:'Ateliers de sciences pour collégiens', en:'Science workshops for middle-school pupils'}, 'ateliers-science']
+];
+const figs = [
+ [{fr:'180 000', en:'180,000'}, {fr:'sifflements de dauphins dans le jeu de données OpenWhistle', en:'dolphin whistles in the OpenWhistle dataset'}],
+ ['6', {fr:'stages de recherche, de 2021 à 2025', en:'research internships, 2021 to 2025'}],
+ ['3', {fr:'articles co-signés, dont deux sur les vocalisations de dauphins', en:'co-authored papers, two of them on dolphin vocalizations'}],
+ ['4', {fr:'spectacles en 2026', en:'stage productions in 2026'}]
+];
+const brief = [
+ ['#recherche', {fr:'Recherche', en:'Research'}, {fr:'Vocalisations de dauphins (IBENS, CESIMAR) et synesthésie artificielle dans un modèle Global Workspace (CERCO).', en:'Dolphin vocalizations (IBENS, CESIMAR) and artificial synesthesia in a Global Workspace model (CERCO).'}],
+ ['#projets', {fr:'Code', en:'Code'}, {fr:"Détection de sifflements, code de mémoire reproductible, outils d'entraînement en mathématiques.", en:'Whistle detection, a reproducible thesis codebase, maths practice tools.'}],
+ ['#theatre', {fr:'Théâtre', en:'Theatre'}, {fr:'Conservatoire W. A. Mozart, chant, danse. Quatre spectacles en 2026.', en:'Conservatoire W. A. Mozart, singing, dance. Four productions in 2026.'}],
+ ['#cv', {fr:'Enseignement', en:'Teaching'}, {fr:"Mathématiques du collège à la prépa, ateliers scientifiques à l'Institut Montsouris.", en:'Mathematics from middle school to preparatory classes; science workshops at the Institut Montsouris.'}]
+];
+const BIB = {
+ ow:`@inproceedings{mustun2026openwhistle,
+  title     = {OpenWhistle: A Large-Scale Longitudinal Dataset and Benchmark of Bottlenose Dolphin Vocalizations},
+  author    = {Mustun, Faadil and Semenzin, Chiara and Dess{\\\`i}, Roberto and Robin Guerrero, Pablo and Orhan, Pierre and Emanuelli, Alexis and Rossi, Emanuele and Lakretz, Yair and de Polavieja, Gonzalo and Sumbre, Germ{\\'a}n},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS), Evaluations and Datasets Track},
+  year      = {2026},
+  eprint    = {2609.34839},
+  archivePrefix = {arXiv}
+}`,
+ d2v:`@misc{semenzin2026dolph2vec,
+  title  = {Dolph2Vec: Self-Supervised Representations of Dolphin Vocalizations},
+  author = {Semenzin, Chiara and Mustun, Faadil and Dess{\\\`i}, Roberto and Orhan, Pierre and Emanuelli, Alexis and Lakretz, Yair and de Polavieja, Gonzalo and Sumbre, Germ{\\'a}n},
+  year   = {2026},
+  eprint = {2606.12503},
+  archivePrefix = {arXiv}
+}`,
+ syn:`@unpublished{chaigne2026synesthesia,
+  title  = {Emergence of synesthesia in a multimodal representation learning model inspired by Global Workspace Theory},
+  author = {Chaigne, Lucas and Emanuelli, Alexis and VanRullen, Rufin},
+  note   = {Submitted to Neural Networks},
+  year   = {2026}
+}`,
+ m2:`@mastersthesis{emanuelli2025synesthesie,
+  title  = {D{\\'e}finition et {\\'e}mergence d'une synesth{\\'e}sie artificielle dans un mod{\\\`e}le d'apprentissage profond inspir{\\'e} de la th{\\'e}orie du Global Workspace},
+  author = {Emanuelli, Alexis},
+  school = {CogMaster, ENS-PSL, EHESS, Universit{\\'e} Paris Cit{\\'e}},
+  year   = {2025}
+}`
+};
+const IBENS = {fr:"Détection par réseaux convolutifs et plateforme d'annotation, pendant mon stage à l'IBENS.", en:'CNN detection and the annotation platform, during my internship at IBENS.'};
 const pubs = [
  {y:'2026', t:'OpenWhistle: A Large-Scale Longitudinal Dataset and Benchmark of Bottlenose Dolphin Vocalizations',
   a:'Mustun F., Semenzin C., Dessì R., Robin Guerrero P., Orhan P., <b>Emanuelli A.</b>, Rossi E., Lakretz Y., de Polavieja G., Sumbre G.',
-  v:'NeurIPS 2026 (spotlight), Evaluations and Datasets track. Environ 180 000 sifflements (114 h) enregistrés sur cinq ans, dont 8 354 annotés par des experts.',
-  l:[['arXiv','https://arxiv.org/abs/2609.34839'],['PDF','https://arxiv.org/pdf/2609.34839'],['Code','https://github.com/sumbre-lab/OpenWhistle'],['Données','https://huggingface.co/collections/dolphinteam/neurips26-openwhistle']]},
+  v:{fr:'NeurIPS 2026, Evaluations and Datasets track. <em>Spotlight.</em>', en:'NeurIPS 2026, Evaluations and Datasets track. <em>Spotlight.</em>'},
+  ab:{fr:'Le plus grand jeu de données public de sifflements de dauphins : environ 180 000 sifflements (114 h) enregistrés sur cinq ans auprès de cinq grands dauphins, dont 8 354 annotés par des experts, avec des protocoles d\'évaluation reproductibles.', en:'The largest public dataset of dolphin whistles: about 180,000 whistles (114 h) recorded over five years from five bottlenose dolphins, 8,354 of them annotated by experts, with reproducible evaluation protocols.'},
+  me:IBENS, bib:'ow',
+  l:[['arXiv','https://arxiv.org/abs/2609.34839'],['PDF','https://arxiv.org/pdf/2609.34839'],['Code','https://github.com/sumbre-lab/OpenWhistle'],[{fr:'Données',en:'Data'},'https://huggingface.co/collections/dolphinteam/neurips26-openwhistle']]},
  {y:'2026', t:'Dolph2Vec: Self-Supervised Representations of Dolphin Vocalizations',
   a:'Semenzin C., Mustun F., Dessì R., Orhan P., <b>Emanuelli A.</b>, Lakretz Y., de Polavieja G., Sumbre G.',
-  v:'Preprint. Modèle auto-supervisé (Wav2Vec 2.0) entraîné sur cinq ans d\'enregistrements de cinq dauphins.',
+  v:{fr:'Preprint, 2026.', en:'Preprint, 2026.'},
+  ab:{fr:'Un modèle auto-supervisé (Wav2Vec 2.0) entraîné sur ces enregistrements, qui dépasse les modèles généralistes pour reconnaître les sifflements signatures et pour détecter les sifflements.', en:'A self-supervised model (Wav2Vec 2.0) trained on these recordings, which outperforms general-purpose models at signature-whistle classification and whistle detection.'},
+  me:{fr:"Détection et annotation des sifflements, pendant le même stage à l'IBENS.", en:'Whistle detection and annotation, during the same IBENS internship.'}, bib:'d2v',
   l:[['arXiv','https://arxiv.org/abs/2606.12503'],['PDF','https://arxiv.org/pdf/2606.12503']]},
  {y:'2026', t:'Emergence of synesthesia in a multimodal representation learning model inspired by Global Workspace Theory',
   a:'Chaigne L., <b>Emanuelli A.</b>, VanRullen R.',
-  v:'Soumis à Neural Networks (numéro spécial Human-Centric Neural Networks). Version soumise, en cours d\'évaluation.',
+  v:{fr:'Soumis à <i>Neural Networks</i> (numéro spécial Human-Centric Neural Networks).', en:'Submitted to <i>Neural Networks</i> (special issue Human-Centric Neural Networks).'},
+  ab:{fr:'Le modèle apprend à traduire entre images de formes, attributs et couleur. Forme et couleur sont indépendantes dans les données ; pourtant, la couleur qu\'il donne à une forme dépend de sa catégorie. Cette association est stable, propre à chaque modèle et non arbitraire, comme une synesthésie.', en:'The model learns to translate between images of shapes, their attributes and colour. Shape and colour are independent in the data, yet the colour it gives a shape depends on its category: a stable, idiosyncratic and non-arbitrary association, like synesthesia.'},
+  me:{fr:'Conceptualisation, méthodologie, code, expériences, relecture.', en:'Conceptualization, methodology, software, investigation, review and editing.'}, bib:'syn',
   l:[['PDF','pdf/Chaigne-Emanuelli-VanRullen-2026-synesthesia-GW.pdf']]}
 ];
 const reports = [
- {y:'2025', t:'Définition et émergence d\'une synesthésie artificielle dans un modèle d\'apprentissage profond inspiré de la théorie du Global Workspace',
-  v:'Mémoire de M2, CogMaster. Stage au CERCO (CNRS, Toulouse), encadré par Rufin VanRullen.',
-  l:[['PDF',GH+'GWT-Synesthesia/blob/publication/docs/EMANUELLI_Memoire_M2.pdf'],['Code',GH+'GWT-Synesthesia'],['Modèles','https://doi.org/10.5281/zenodo.24208192']]},
+ {y:'2025', t:"Définition et émergence d'une synesthésie artificielle dans un modèle d'apprentissage profond inspiré de la théorie du Global Workspace",
+  v:{fr:'Mémoire de M2, CogMaster. Stage au CERCO (CNRS, Toulouse), encadré par Rufin VanRullen.', en:"Master's thesis, CogMaster. Internship at CERCO (CNRS, Toulouse), supervised by Rufin VanRullen."},
+  syn:true, bib:'m2',
+  l:[['PDF',GH+'GWT-Synesthesia/blob/publication/docs/EMANUELLI_Memoire_M2.pdf'],['Code',GH+'GWT-Synesthesia'],[{fr:'Modèles',en:'Models'},'https://doi.org/10.5281/zenodo.24208192']]},
  {y:'2023', t:'Leveraging PET for Few-Shot Learning in Low Resources Languages',
-  v:'Avec Mathias Vigouroux. Cours Algorithms for Speech and NLP (MVA).',
+  v:{fr:'Avec Mathias Vigouroux. Cours Algorithms for Speech and NLP (MVA).', en:'With Mathias Vigouroux. Course Algorithms for Speech and NLP (MVA).'},
   l:[['PDF','https://github.com/MathiasVigouroux/Project_NLP_MVA_23/blob/main/MVA_NLP_23.pdf'],['Code','https://github.com/MathiasVigouroux/Project_NLP_MVA_23']]},
- {y:'2023', t:'Étude et développement d\'un modèle simple de Reinforcement Learning',
-  v:'Stage au LNC2 (ENS-PSL), encadré par Stefano Vrizzi : influence sociale et biais de confirmation dans l\'écoute musicale.',
-  l:[['Diapositives',GH+'RL_internship/blob/main/Pr%C3%A9sentation%20finale%20stage%20.pdf'],['Code',GH+'RL_internship']]},
- {y:'2022', t:'Analyse d\'une critique de la thérapie adaptative du cancer',
-  v:'Mémoire de L3 (CPES), avec Anis Toussirt. Modèles de croissance tumorale en R.',
-  l:[['PDF',GH+'Memoire_L3_Anis_Alexis/blob/main/Me%CC%81moire%20TOUSSIRT%20Anis%20%26%20EMANUELLI%20Alexis.pdf'],['Soutenance',GH+'Memoire_L3_Anis_Alexis/blob/main/Soutenance%20de%20me%CC%81moire.pdf'],['Code',GH+'Memoire_L3_Anis_Alexis']]}
+ {y:'2023', t:{fr:"Étude et développement d'un modèle simple de Reinforcement Learning", en:'A simple reinforcement learning model of social influence'},
+  v:{fr:"Stage au LNC2 (ENS-PSL), encadré par Stefano Vrizzi : influence sociale et biais de confirmation dans l'écoute musicale.", en:'Internship at LNC2 (ENS-PSL), supervised by Stefano Vrizzi: social influence and confirmation bias in music listening.'},
+  l:[[{fr:'Diapositives',en:'Slides'},GH+'RL_internship/blob/main/Pr%C3%A9sentation%20finale%20stage%20.pdf'],['Code',GH+'RL_internship']]},
+ {y:'2022', t:{fr:"Analyse d'une critique de la thérapie adaptative du cancer", en:'An analysis of a critique of adaptive cancer therapy'},
+  v:{fr:'Mémoire de L3 (CPES), avec Anis Toussirt. Modèles de croissance tumorale en R.', en:'Bachelor thesis (CPES), with Anis Toussirt. Tumour growth models in R.'},
+  l:[['PDF',GH+'Memoire_L3_Anis_Alexis/blob/main/Me%CC%81moire%20TOUSSIRT%20Anis%20%26%20EMANUELLI%20Alexis.pdf'],[{fr:'Soutenance',en:'Defence slides'},GH+'Memoire_L3_Anis_Alexis/blob/main/Soutenance%20de%20me%CC%81moire.pdf'],['Code',GH+'Memoire_L3_Anis_Alexis']]}
 ];
-const pubRow = p => `<article class="pub"><div class="y">${p.y}</div><div><h3>${p.t}${p.tag?`<span class="tag">${p.tag}</span>`:''}</h3>${p.a?`<p>${p.a}</p>`:''}<p>${p.v}</p><div class="links">${p.l.map(x=>L(x[0],x[1])).join('')}</div></div></article>`;
-$('#pubs').innerHTML = pubs.map(pubRow).join('');
-$('#reports').innerHTML = reports.map(pubRow).join('');
-
-const T0 = 2021, T1 = 2026;
-const pos = (y, m) => ((y + (m - 1) / 12) - T0) / (T1 - T0) * 100;
-const C = {bio:'var(--acc)', ia:'var(--teal)', math:'var(--mute)'};
+const synRows = [
+ [{fr:'Losange',en:'Diamond'},'losange',{fr:'bleu-violet · 79 %',en:'blue-violet · 79%'}],
+ [{fr:'Œuf',en:'Egg'},'oeuf',{fr:'orange · 68 %',en:'orange · 68%'}],
+ ['Triangle','triangle',{fr:'vert clair · 80 %',en:'light green · 80%'}]
+];
+const synCap = {fr:'Une forme grise, décrite sans couleur, est traduite en image : chaque modèle lui donne une couleur stable, qui dépend de la forme. Le pourcentage est la part des sorties de cette teinte. Figure de mes analyses (dépôt GWT-Synesthesia).', en:'A grey shape, described without colour, is translated into an image: each model gives it a stable colour that depends on the shape. The percentage is the share of outputs in that hue. Figure from my analyses (GWT-Synesthesia repository).'};
 const tl = [
- ['DMA, ENS-PSL','Topologie algébrique',2021,2,2021,6,'math'],
- ['CEREMADE, Dauphine-PSL','Croissance tumorale (R)',2022,1,2022,5,'math'],
- ['LNC2, ENS-PSL','Apprentissage par renforcement',2023,1,2023,6,'ia'],
- ['IBENS, ENS-PSL / INSERM','Vocalisations de dauphins',2023,12,2024,6,'bio'],
- ['CESIMAR-CONICET, Argentine','Dauphins de Commerson',2024,10,2025,1,'bio'],
- ['CERCO, CNRS Toulouse','Synesthésie artificielle, GW',2024,12,2025,6,'ia']
+ ['DMA, ENS-PSL',{fr:'Topologie algébrique',en:'Algebraic topology'},2021,2,2021,6,'math'],
+ ['CEREMADE, Dauphine-PSL',{fr:'Croissance tumorale (R)',en:'Tumour growth (R)'},2022,1,2022,5,'math'],
+ ['LNC2, ENS-PSL',{fr:'Apprentissage par renforcement',en:'Reinforcement learning'},2023,1,2023,6,'ia'],
+ ['IBENS, ENS-PSL / INSERM',{fr:'Vocalisations de dauphins',en:'Dolphin vocalizations'},2023,12,2024,6,'bio'],
+ ['CESIMAR-CONICET',{fr:'Dauphins de Commerson, Argentine',en:"Commerson's dolphins, Argentina"},2024,10,2025,1,'bio'],
+ ['CERCO, CNRS Toulouse',{fr:'Synesthésie artificielle, Global Workspace',en:'Artificial synesthesia, Global Workspace'},2024,12,2025,6,'ia']
 ];
-$('#tl').innerHTML = `<div class="ax"><span></span><div>${[2021,2022,2023,2024,2025,2026].map(y=>`<span>${y}</span>`).join('')}</div></div>` +
- tl.map(r => `<div class="r"><div><b>${r[0]}</b><span>${r[1]}</span></div><div class="track"><div class="bar" style="left:${pos(r[2],r[3]).toFixed(1)}%;width:${(pos(r[4],r[5]+1)-pos(r[2],r[3])).toFixed(1)}%;background:${C[r[6]]}"></div></div></div>`).join('');
-
-/* ---------- Projets ---------- */
+const OPEN = {fr:'Ouvrir le site', en:'Open site'};
 const groups = [
- ['Sites en ligne', [
-  ['Fiches de calcul','JavaScript','Fiches de maths à imprimer avec corrigé au dos, et parcours d\'entraînement adaptatif en ligne (4e, 3e, seconde).',[['Ouvrir le site',PG+'fiches-de-calcul/'],['Code',GH+'fiches-de-calcul']]],
-  ['Processus stochastiques','JavaScript','Révision du cours de M1 de l\'ENS : exercices, générateurs de calcul, simulations, répétition espacée.',[['Ouvrir le site',PG+'prosto/'],['Code',GH+'prosto']]],
-  ['Russe A2','JavaScript','Questions d\'oral, grammaire avec exercices générés, QCM, cartes, dictionnaire où chaque mot se touche.',[['Ouvrir le site',PG+'revisions-russe-a2/'],['Code',GH+'revisions-russe-a2']]],
-  ['Ateliers scientifiques','HTML','Ateliers de sciences pour collégiens : déroulé et matériel de chaque séance.',[['Ouvrir le site',PG+'ateliers-science/'],['Code',GH+'ateliers-science']]]
+ [{fr:'Sites en ligne',en:'Live sites'}, [
+  ['Fiches de calcul','JavaScript',{fr:"Fiches de maths à imprimer avec corrigé au dos, cours et exercices pour le collège, parcours d'entraînement adaptatif en ligne.",en:'Printable maths worksheets with answers on the back, lessons and exercises for middle school, and an adaptive online practice path.'},[[OPEN,PG+'fiches-de-calcul/'],['Code',GH+'fiches-de-calcul']]],
+  ['Processus stochastiques','JavaScript',{fr:"Révision du cours de M1 de l'ENS : exercices, générateurs de calcul, simulations, répétition espacée.",en:'Revision of the ENS M1 course: exercises, calculation generators, simulations, spaced repetition.'},[[OPEN,PG+'prosto/'],['Code',GH+'prosto']]],
+  ['Russe A2','JavaScript',{fr:"Questions d'oral, grammaire avec exercices générés, QCM, cartes, dictionnaire où chaque mot se touche.",en:'Oral exam questions, grammar with generated exercises, quizzes, flashcards, a dictionary where every word can be tapped.'},[[OPEN,PG+'revisions-russe-a2/'],['Code',GH+'revisions-russe-a2']]],
+  [{fr:'Ateliers scientifiques',en:'Science workshops'},'HTML',{fr:'Ateliers de sciences pour collégiens : déroulé et matériel de chaque séance.',en:'Science workshops for middle-school pupils: the plan and materials of each session.'},[[OPEN,PG+'ateliers-science/'],['Code',GH+'ateliers-science']]]
  ]],
- ['Bioacoustique', [
-  ['DolphinWhistleExtractor','Python, TensorFlow','Détection de sifflements dans des heures d\'enregistrements (réseau convolutif sur spectrogrammes), extraction des segments ; interface graphique et ligne de commande.',[['Code',GH+'DolphinWhistleExtractor'],['Kaggle','https://www.kaggle.com/code/alexisemanuelli/whistles-detection-transfer-learning-0-95']]],
-  ['YOLO-for-Dolphins','Python','Détection de dauphins dans la vidéo : YOLOv5 affiné sur NDD20 et sur des images annotées avec CVAT.',[['Code',GH+'YOLO-for-Dolphins'],['Kaggle','https://www.kaggle.com/alexisemanuelli/yolo-5-for-dolphins']]],
-  ['DolphinWebsite','HTML, JavaScript','Interface pour faire classer des vidéos de dauphins par des volontaires.',[['Code',GH+'DolphinWebsite'],['En ligne','https://www.zebrain.bio.ens.psl.eu/delfin/']]]
+ [{fr:'Bioacoustique',en:'Bioacoustics'}, [
+  ['DolphinWhistleExtractor','Python, TensorFlow',{fr:"Détection de sifflements dans des heures d'enregistrements (réseau convolutif sur spectrogrammes), extraction des segments ; interface graphique et ligne de commande.",en:'Whistle detection in hours of recordings (a CNN on spectrograms) and segment extraction, with a GUI and a command line.'},[['Code',GH+'DolphinWhistleExtractor'],['Kaggle','https://www.kaggle.com/code/alexisemanuelli/whistles-detection-transfer-learning-0-95']]],
+  ['YOLO-for-Dolphins','Python',{fr:'Détection de dauphins dans la vidéo : YOLOv5 affiné sur NDD20 et sur des images annotées avec CVAT.',en:'Dolphin detection in video: YOLOv5 fine-tuned on NDD20 and on images annotated with CVAT.'},[['Code',GH+'YOLO-for-Dolphins'],['Kaggle','https://www.kaggle.com/alexisemanuelli/yolo-5-for-dolphins']]],
+  ['DolphinWebsite','HTML, JavaScript',{fr:'Interface pour faire classer des vidéos de dauphins par des volontaires.',en:'An interface for volunteers to label dolphin videos.'},[['Code',GH+'DolphinWebsite'],[{fr:'En ligne',en:'Live'},'https://www.zebrain.bio.ens.psl.eu/delfin/']]]
  ]],
- ['IA et sciences cognitives', [
-  ['GWT-Synesthesia','Python, PyTorch','Code du mémoire de M2 : entraînement, évaluation et procédure de reproduction ; modèles publiés sur Zenodo.',[['Code',GH+'GWT-Synesthesia'],['Modèles','https://doi.org/10.5281/zenodo.24208192']]],
-  ['RL_internship','Python','Modèle de Rescorla-Wagner à plusieurs agents qui s\'influencent ; confronté aux données de Salganik, Dodds et Watts (2006) sur les marchés musicaux.',[['Code',GH+'RL_internship']]],
-  ['Project_NLP_MVA_23','Python','Pattern Exploitation Training (PET) en few-shot : réplication sur GLUE et Allociné, comparaison de modèles de langue masqués.',[['Code','https://github.com/MathiasVigouroux/Project_NLP_MVA_23']]],
-  ['AMAL_final_project','Python, PyTorch','Projet final du cours AMAL (Sorbonne) autour de LMUFormer, modèle récurrent à mémoire de Legendre.',[['Code',GH+'AMAL_final_project']]]
+ [{fr:'IA et sciences cognitives',en:'AI and cognitive science'}, [
+  ['GWT-Synesthesia','Python, PyTorch',{fr:'Code du mémoire de M2 : entraînement, évaluation et procédure de reproduction ; modèles publiés sur Zenodo.',en:"Code of the Master's thesis: training, evaluation and a reproducibility package; models released on Zenodo."},[['Code',GH+'GWT-Synesthesia'],[{fr:'Modèles',en:'Models'},'https://doi.org/10.5281/zenodo.24208192']]],
+  ['RL_internship','Python',{fr:"Modèle de Rescorla-Wagner à plusieurs agents qui s'influencent, confronté aux données de Salganik, Dodds et Watts (2006) sur les marchés musicaux.",en:'A multi-agent Rescorla-Wagner model with social influence, compared with the music-market data of Salganik, Dodds and Watts (2006).'},[['Code',GH+'RL_internship']]],
+  ['Project_NLP_MVA_23','Python',{fr:'Pattern Exploiting Training (PET) en few-shot : réplication sur GLUE et Allociné, comparaison de modèles de langue masqués.',en:'Pattern Exploiting Training (PET) for few-shot learning: replication on GLUE and Allociné, comparison of masked language models.'},[['Code','https://github.com/MathiasVigouroux/Project_NLP_MVA_23']]],
+  ['AMAL_final_project','Python, PyTorch',{fr:'Projet final du cours AMAL (Sorbonne) autour de LMUFormer, modèle récurrent à mémoire de Legendre.',en:'Final project of the AMAL course (Sorbonne) on LMUFormer, a recurrent model with Legendre memory.'},[['Code',GH+'AMAL_final_project']]]
  ]],
- ['Modélisation', [
-  ['Memoire_L3_Anis_Alexis','R','Modèles de croissance tumorale (Gompertz, Lotka-Volterra) pour analyser une critique de la thérapie adaptative.',[['Code',GH+'Memoire_L3_Anis_Alexis']]]
+ [{fr:'Modélisation',en:'Modelling'}, [
+  ['Memoire_L3_Anis_Alexis','R',{fr:'Modèles de croissance tumorale (Gompertz, Lotka-Volterra) pour analyser une critique de la thérapie adaptative.',en:'Tumour growth models (Gompertz, Lotka-Volterra) used to analyse a critique of adaptive therapy.'},[['Code',GH+'Memoire_L3_Anis_Alexis']]]
  ]]
 ];
-$('#prj').innerHTML = groups.map(g => `<div class="grp"><h3>${g[0]}</h3>${g[1].map(p => `<div class="prj"><div><b>${p[0]}</b><span class="lg">${p[1]}</span></div><p>${p[2]}</p><div class="links">${p[3].map(x=>L(x[0],x[1])).join('')}</div></div>`).join('')}</div>`).join('');
-
-/* ---------- Chantiers ---------- */
+const stage = [
+ [{fr:'Spectacles 2026',en:'Productions 2026'}, [
+  [{fr:'Mai',en:'May'},{fr:"<i>Le long voyage de l'idéal</i>, Compagnie Meggese. A.E.R.I, Montreuil. Jeu et chant.",en:"<i>Le long voyage de l'idéal</i>, Compagnie Meggese. A.E.R.I, Montreuil. Acting and singing."}],
+  [{fr:'Juin',en:'June'},{fr:'<i>Les Extradiégèses</i>, création originale. Auditorium du conservatoire Mozart.',en:'<i>Les Extradiégèses</i>, original creation. Auditorium of the Conservatoire Mozart.'}],
+  [{fr:'Juin',en:'June'},{fr:'<i>ÉCHOS</i>, création originale. Auditorium du conservatoire Mozart.',en:'<i>ÉCHOS</i>, original creation. Auditorium of the Conservatoire Mozart.'}],
+  [{fr:'Juillet',en:'July'},{fr:"<i>The Statement</i>, d'après la pièce de Crystal Pite. Auditorium du conservatoire du 12e.",en:'<i>The Statement</i>, after the piece by Crystal Pite. Auditorium of the 12th-arrondissement conservatoire.'}]
+ ]],
+ [{fr:'Formation',en:'Training'}, [
+  ['2025-',{fr:'Conservatoire W. A. Mozart (Paris Centre), art dramatique, cycle 2.',en:'Conservatoire W. A. Mozart (Paris Centre), drama, second cycle.'}],
+  ['2024',{fr:"Cours Florent, stage intensif d'été.",en:'Cours Florent, intensive summer course.'}],
+  ['2009-2016',{fr:'Petits Chanteurs de Saint-Louis, chant choral.',en:'Petits Chanteurs de Saint-Louis, choral singing.'}],
+  [{fr:'Aussi',en:'Also'},{fr:'Boxe et salsa ; danse contemporaine et tango.',en:'Boxing and salsa; contemporary dance and tango.'}]
+ ]]
+];
 const wip = [
- ['Un code couleur caché dans les attributs','Article sur le mécanisme de la synesthésie artificielle dans un Global Workspace : le décodeur d\'attributs cache la couleur dans des résidus que l\'espace de travail relit.','Brouillon en français',GH+'GWT-Synesthesia/blob/publication/paper/article.md'],
- ['Dauphins de Commerson, Patagonie','Deux preprints, comme seul auteur, sur des enregistrements acoustiques faits au Chubut en novembre 2024.','Rédaction et validation'],
- ['Le Voyage','Jeu de respiration piloté par la variabilité cardiaque, avec une ceinture Polar H10 (Python).','En développement'],
- ['Desklet agenda iCloud','Widget de bureau qui affiche le prochain rendez-vous.','Nouvelles fonctions, puis publication'],
- ['Fiches de calcul, version application','Passer du site à une application.','Recherche de financement']
+ [{fr:'Un code couleur caché dans les attributs',en:'A colour code hidden in the attributes'},{fr:"Article sur le mécanisme de la synesthésie artificielle dans un Global Workspace : le décodeur d'attributs cache la couleur dans des résidus que l'espace de travail relit.",en:'A paper on the mechanism of artificial synesthesia in a Global Workspace: the attribute decoder hides colour in small residuals that the workspace reads back.'},{fr:'Brouillon en français',en:'Draft in French'},GH+'GWT-Synesthesia/blob/publication/paper/article.md'],
+ [{fr:'Dauphins de Commerson, Patagonie',en:"Commerson's dolphins, Patagonia"},{fr:'Deux preprints, comme seul auteur, sur des enregistrements acoustiques faits au Chubut en novembre 2024.',en:'Two single-author preprints on acoustic recordings made in Chubut in November 2024.'},{fr:'Rédaction et validation',en:'Writing and validation'}],
+ ['Le Voyage',{fr:'Jeu de respiration piloté par la variabilité cardiaque, avec une ceinture Polar H10 (Python).',en:'A breathing game driven by heart-rate variability, with a Polar H10 chest strap (Python).'},{fr:'En développement',en:'In development'}],
+ [{fr:'Desklet agenda iCloud',en:'iCloud calendar desklet'},{fr:'Widget de bureau qui affiche le prochain rendez-vous.',en:'A desktop widget showing the next appointment.'},{fr:'Nouvelles fonctions, puis publication',en:'New features, then release'}],
+ [{fr:'Fiches de calcul, version application',en:'Fiches de calcul as an app'},{fr:'Passer du site à une application.',en:'Turn the site into an app.'},{fr:'Recherche de financement',en:'Looking for funding'}]
 ];
 const ideas = [
- ['Flow et jeu d\'acteur','Caractériser l\'état de flow en scène par EEG, éventuellement avec du neurofeedback.'],
- ['Biofeedback en vidéo','Documenter un entraînement au biofeedback cardiaque dans une série YouTube.'],
- ['Thèse de recherche-création','Un doctorat SACRe (PSL) entre sciences cognitives et théâtre.'],
- ['CV sur mesure, version 2','Remplacer le modèle maison de la page CV par un petit modèle de langue (BERT ou PET) affiné sur des annonces.']
+ [{fr:"Flow et jeu d'acteur",en:'Flow and acting'},{fr:"Caractériser l'état de flow en scène par EEG, éventuellement avec du neurofeedback.",en:'Characterize the flow state on stage with EEG, possibly with neurofeedback.'}],
+ [{fr:'Biofeedback en vidéo',en:'Biofeedback on video'},{fr:'Documenter un entraînement au biofeedback cardiaque dans une série YouTube.',en:'Document heart-rate biofeedback training in a YouTube series.'}],
+ [{fr:'Thèse de recherche-création',en:'A practice-based PhD'},{fr:'Un doctorat SACRe (PSL) entre sciences cognitives et théâtre.',en:'A SACRe doctorate (PSL) between cognitive science and theatre.'}],
+ [{fr:'CV sur mesure, version 2',en:'Tailored CV, version 2'},{fr:'Remplacer le modèle maison de la page CV par un petit modèle de langue (BERT ou PET) affiné sur des annonces.',en:'Replace the home-made model of the CV page with a small language model (BERT or PET) fine-tuned on job ads.'}]
 ];
-$('#wip').innerHTML = wip.map(w => `<li><b>${w[0]}</b><p>${w[1]}</p><span class="st">${w[2]}</span>${w[3]?` · <a href="${w[3]}">lire</a>`:''}</li>`).join('');
-$('#ideas').innerHTML = ideas.map(w => `<li><b>${w[0]}</b><p>${w[1]}</p></li>`).join('');
+
+/* ---------- Rendu ---------- */
+const L = (lab, u, cls) => `<a class="pill${cls ? ' ' + cls : ''}" href="${u}">${esc(pick(lab))}</a>`;
+let toastT;
+function toast(msg){ const el = $('#toast'); el.textContent = msg; el.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove('on'), 1800); }
+async function copyText(s, ok){
+ try { await navigator.clipboard.writeText(s); toast(ok); return true; } catch (e) { toast(t('copyno')); return false; }
+}
+function renderHome(){
+ $('#tiles').innerHTML = tiles.map(([f, k, c]) => `<div class="t ${c || ''}"><img src="img/sig/${f}.png" alt="" width="132" height="131" loading="lazy"><span>${t(k)}</span></div>`).join('');
+ $('#sites').innerHTML = sites.map(([n, d, p]) => `<a href="${PG}${p}/"><b>${esc(pick(n))}</b><span>${esc(pick(d))}</span><small>/${p} ↗</small></a>`).join('');
+ $('#figs').innerHTML = figs.map(([n, d]) => `<div><b>${esc(pick(n))}</b><span>${esc(pick(d))}</span></div>`).join('');
+ $('#brief').innerHTML = brief.map(([h, n, d]) => `<a href="${h}"><h3>${esc(pick(n))}</h3><p>${esc(pick(d))}</p></a>`).join('');
+}
+const bibBtn = k => `<button type="button" class="pill" data-bib="${k}">${t('cite')}</button>`;
+function pubRow(p){
+ return `<article class="pub"><div class="y">${p.y}</div><div><h3>${esc(pick(p.t))}</h3>${p.a ? `<p class="au">${p.a}</p>` : ''}<p class="ve">${pick(p.v)}</p>${p.ab ? `<p class="ab"><b>${t('inshort')}.</b> ${esc(pick(p.ab))}</p>` : ''}${p.me ? `<p class="me"><b>${t('mypart')}${LG === 'fr' ? ' :' : ':'}</b> ${esc(pick(p.me))}</p>` : ''}${p.syn ? synFig() : ''}<div class="links">${p.l.map(x => L(x[0], x[1], x[0] === 'PDF' ? 'go' : '')).join('')}${p.bib ? bibBtn(p.bib) : ''}</div></div></article>`;
+}
+function synFig(){
+ return `<figure class="syn">${synRows.map(([n, f, c]) => `<div class="r"><b>${esc(pick(n))}<small>${esc(pick(c))}</small></b><img src="img/syn/${f}-0.png" alt="" width="54" height="54" loading="lazy"><span class="ar">→</span>${[1,2,3,4].map(i => `<img src="img/syn/${f}-${i}.png" alt="" width="54" height="54" loading="lazy">`).join('')}</div>`).join('')}<figcaption>${esc(pick(synCap))}</figcaption></figure>`;
+}
+const T0 = 2021, T1 = 2026, pos = (y, m) => ((y + (m - 1) / 12) - T0) / (T1 - T0) * 100;
+const COL = {bio:'var(--warm)', ia:'var(--acc)', math:'var(--faint)'};
+function renderResearch(){
+ $('#pubs').innerHTML = pubs.map(pubRow).join('');
+ $('#reports').innerHTML = reports.map(pubRow).join('');
+ $('#tl').innerHTML = `<div class="ax"><span></span><div>${[2021,2022,2023,2024,2025,2026].map(y => `<span>${y}</span>`).join('')}</div></div>` +
+  tl.map(r => `<div class="r"><div><b>${r[0]}</b><span>${esc(pick(r[1]))}</span></div><div class="track"><div class="bar" style="left:${pos(r[2], r[3]).toFixed(1)}%;width:${(pos(r[4], r[5] + 1) - pos(r[2], r[3])).toFixed(1)}%;background:${COL[r[6]]}"></div></div></div>`).join('');
+}
+function renderProjects(){
+ $('#prj').innerHTML = groups.map(g => `<div class="grp"><h3>${esc(pick(g[0]))}</h3>${g[1].map(p => `<div class="prj"><div><b>${esc(pick(p[0]))}</b><span class="tc">${p[1]}</span></div><p>${esc(pick(p[2]))}</p><div class="links">${p[3].map(x => L(x[0], x[1], x[0] === OPEN ? 'go' : '')).join('')}</div></div>`).join('')}</div>`).join('');
+}
+function renderStage(){
+ $('#stageinfo').innerHTML = stage.map(([h, rows]) => `<div><h3>${esc(pick(h))}</h3><div class="rows">${rows.map(([d, x]) => `<div><span>${esc(pick(d))}</span><p>${pick(x)}</p></div>`).join('')}</div></div>`).join('');
+}
+function renderChantiers(){
+ $('#wip').innerHTML = wip.map(w => `<li><b>${esc(pick(w[0]))}</b><p>${esc(pick(w[1]))}</p><span class="st">${esc(pick(w[2]))}</span>${w[3] ? ` · <a href="${w[3]}">${t('read')}</a>` : ''}</li>`).join('');
+ $('#ideas').innerHTML = ideas.map(w => `<li><b>${esc(pick(w[0]))}</b><p>${esc(pick(w[1]))}</p></li>`).join('');
+}
+function applyLang(){
+ document.documentElement.lang = LG;
+ $$('[data-t]').forEach(el => { const v = T[LG][el.dataset.t]; if (typeof v === 'string') el.textContent = v; });
+ $$('[data-t-alt]').forEach(el => el.alt = T[LG][el.dataset.tAlt]);
+ $('#ad').placeholder = t('ph');
+ $('#lang').setAttribute('aria-label', LG === 'en' ? 'CV language' : 'Langue du CV');
+ $$('.lg button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === LG)));
+ renderHome(); renderResearch(); renderProjects(); renderStage(); renderChantiers(); renderExamples();
+ if (D) { if (!$('#ad').value.trim() && $('#lang').value === 'auto') M = tailor(''); renderRead(M); renderSheet(M); }
+ moveInd();
+}
 
 /* ---------- Routage ---------- */
 const views = ['recherche','projets','theatre','cv','chantiers'];
 let cur = null;
+function moveInd(){
+ const a = $('#nav a[aria-current=page]'), ind = $('#nav .ind');
+ if (!a) { ind.style.width = '0'; return; }
+ ind.style.width = a.offsetWidth - 22 + 'px';
+ ind.style.transform = `translateX(${a.offsetLeft + 11}px)`;
+}
+function show(v){
+ $$('main > section').forEach(s => s.hidden = s.dataset.view !== v);
+ $$('#nav a').forEach(a => a.getAttribute('href') === '#' + v ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+ moveInd();
+}
 function route(){
  const h = location.hash.slice(1), v = views.includes(h) ? h : 'accueil';
- document.querySelectorAll('main > section').forEach(s => s.hidden = s.dataset.view !== v);
- document.querySelectorAll('nav .scroll a').forEach(a => a.getAttribute('href') === '#'+v ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current'));
- if (cur !== null && cur !== v) window.scrollTo(0, 0);
- cur = v;
+ if (v === cur) return;
+ const first = cur === null; cur = v;
+ const go = () => { show(v); if (!first) window.scrollTo(0, 0); };
+ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if (!first && !still && document.startViewTransition) document.startViewTransition(go);
+ else { go(); if (!first && !still) { const s = $(`main > section[data-view="${v}"]`); s.classList.remove('enter'); void s.offsetWidth; s.classList.add('enter'); } }
 }
 addEventListener('hashchange', route);
-route();
+const navRO = new ResizeObserver(moveInd); navRO.observe($('#nav'));
+
+/* ---------- Interactions ---------- */
+document.addEventListener('click', e => {
+ const b = e.target.closest('[data-bib]');
+ if (b) copyText(BIB[b.dataset.bib], t('bibok'));
+ const c = e.target.closest('.cpy');
+ if (c) copyText('alexis.emanuelli@psl.eu', t('copied'));
+ const ph = e.target.closest('button.ph');
+ if (ph) { const d = $('#lb'), im = d.querySelector('img'); im.src = ph.dataset.src; im.alt = ph.querySelector('img').alt; try { d.showModal(); } catch (er) { d.setAttribute('open', ''); } }
+});
+$('#lb button').addEventListener('click', () => $('#lb').close());
+$('#lb').addEventListener('click', e => { if (e.target === $('#lb')) $('#lb').close(); });
+$$('.lg button').forEach(b => b.addEventListener('click', () => { if (LG === b.dataset.l) return; LG = b.dataset.l; store.set('lang', LG); applyLang(); }));
 
 /* ---------- CV sur mesure ---------- */
 let D = null;
-try { D = JSON.parse($('#cv-data').textContent); } catch (e) { D = null; }
-const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+try { D = JSON.parse($('#cv-data').textContent); if (!D.items) D = null; } catch (e) { D = null; }
+const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const toks = s => norm(String(s).replace(/<[^>]+>/g, ' ')).match(/[a-z0-9]+/g) || [];
 const STOP = new Set('le la les de des du un une et en au aux a pour par sur dans avec sans vous nous votre vos notre nos est sont sera etre avoir ou qui que quoi dont ce cet cette ces se sa son ses leur leurs plus tres bien tout tous the and for with you your our we are is be will to of in on at an as or by from this that it its into who have has can job poste profil candidat candidate experience'.split(' '));
 const EN = new Set('the and with you your our we are is will to of in for this that who have has role team'.split(' '));
 const FR = new Set('le la les et avec vous votre nous des pour une un du est sont au aux dans sur equipe poste'.split(' '));
 const stem = w => w.length > 6 ? w.slice(0, 6) : w;
 function bag(s){ const m = new Map(); for (const w of toks(s)) { if (w.length < 2 || STOP.has(w)) continue; const k = stem(w); m.set(k, (m.get(k) || 0) + 1); } return m; }
-
-let IDF = null, IB = null;
+let IDF = null, IB = null, VB = null;
 function prep(){
  if (IDF || !D) return;
  const docs = D.items.map(it => bag(it.fr + ' ' + it.en + ' ' + (it.tags || '') + ' ' + ((it.bul && it.bul.en) || []).join(' ') + ' ' + ((it.bul && it.bul.fr) || []).join(' ')));
@@ -451,29 +707,29 @@ function cos(a, b){
  b.forEach((v, k) => { const w = v * IDF(k); nb += w * w; });
  return na && nb ? s / Math.sqrt(na * nb) : 0;
 }
-let VB = null;
 function readAd(ad){
  if (!VB) { VB = {}; for (const [k, p] of Object.entries(D.profiles)) { VB[k] = {st: new Set(), ph: []}; for (const w of p.words) { const wt = toks(w); wt.length > 1 ? VB[k].ph.push(wt.join(' ')) : VB[k].st.add(stem(wt[0])); } } }
  const orig = {}; (String(ad).match(/[\p{L}\p{N}]+/gu) || []).forEach(w => { const n = norm(w); if (!orig[n]) orig[n] = w.toLowerCase(); });
- const t = toks(ad), line = ' ' + t.join(' ') + ' ', b = bag(ad);
+ const tk = toks(ad), line = ' ' + tk.join(' ') + ' ', b = bag(ad);
  const score = {}, hits = {};
  for (const k in VB) {
   score[k] = 0; hits[k] = []; const seen = new Set();
   for (const ph of VB[k].ph) if (line.includes(' ' + ph + ' ')) { score[k] += 1.5; hits[k].push(ph); ph.split(' ').forEach(w => seen.add(stem(w))); }
-  for (const w of t) { const s = stem(w); if (VB[k].st.has(s) && !seen.has(s)) { seen.add(s); score[k] += 1; hits[k].push(orig[w] || w); } }
+  for (const w of tk) { const s = stem(w); if (VB[k].st.has(s) && !seen.has(s)) { seen.add(s); score[k] += 1; hits[k].push(orig[w] || w); } }
  }
  const tot = Object.values(score).reduce((a, c) => a + c, 0);
  const ex = {}; let z = 0;
  for (const k in score) { ex[k] = Math.exp(score[k] / 2.2); z += ex[k]; }
  const p = {}; for (const k in ex) p[k] = tot ? ex[k] / z : 0;
  const top = tot ? Object.keys(p).sort((a, c) => p[c] - p[a])[0] : 'default';
- const en = t.filter(x => EN.has(x)).length, fr = t.filter(x => FR.has(x)).length;
+ const en = tk.filter(x => EN.has(x)).length, fr = tk.filter(x => FR.has(x)).length;
  return {p, top, hits, tot, bag: b, lang: en > fr ? 'en' : 'fr'};
 }
+let X = new Set();
 function tailor(ad){
  prep();
  const r = ad.trim() ? readAd(ad) : null;
- const lang = $('#lang').value === 'auto' ? (r ? r.lang : 'fr') : $('#lang').value;
+ const lang = $('#lang').value === 'auto' ? (r ? r.lang : LG) : $('#lang').value;
  const top = r ? r.top : 'default';
  const sc = {};
  D.items.forEach((it, i) => {
@@ -496,22 +752,22 @@ function tailor(ad){
  const full = new Set(D.items.filter(it => !r || sc[it.id] >= 0.3 * g).map(it => it.id));
  return {r, lang, top, secs, full, summary: D.summaries[top][lang], photo: $('#photo').checked};
 }
-
 function skillsOf(m){
  const sk = D.skills[m.lang].map(s => ({t: s[0], hit: m.r ? toks(s[1]).some(w => m.r.bag.has(stem(w))) : false}));
  if (m.r) sk.sort((a, b) => b.hit - a.hit);
  return sk;
 }
 const secTitle = (id, lang) => D.sections.find(s => s.id === id)[lang];
+const live = s => (s.items || []).filter(it => !X.has(it.id));
 function renderSheet(m){
+ if (!m) return;
  const P = D.person, Lb = D.labels[m.lang], en = m.lang === 'en';
  let h = `<div class="hd"><div><div class="nm">${P.name}</div><div class="ct">${P.city} · ${P.email} · <a href="${P.github}">${Lb.github}</a> · <a href="${P.site}">${Lb.site}</a> · <a href="${P.portfolio}">${Lb.portfolio}</a></div><div class="sm">${esc(m.summary)}</div></div>${m.photo ? '<img class="ph" src="img/portrait.jpg" alt="">' : ''}</div>`;
  for (const s of m.secs) {
   h += `<h4>${secTitle(s.id, m.lang).toUpperCase()}</h4>`;
   if (s.id === 'comp') {
-   const sk = skillsOf(m);
    if (m.top !== 'scene') {
-    h += `<div class="e"><div class="d">${en ? 'Technical' : 'Techniques'}</div><div>${sk.map(x => x.hit ? `<mark>${esc(x.t)}</mark>` : esc(x.t)).join(' · ')}</div></div>`;
+    h += `<div class="e"><div class="d">${en ? 'Technical' : 'Techniques'}</div><div>${skillsOf(m).map(x => x.hit ? `<mark>${esc(x.t)}</mark>` : esc(x.t)).join(' · ')}</div></div>`;
     if (!m.secs.some(x => x.id === 'proj')) h += `<div class="e"><div class="d">${Lb.open}</div><div>${D.openLine[m.lang]}</div></div>`;
    }
    h += `<div class="e"><div class="d">${en ? 'Languages' : 'Langues'}</div><div>${D.languages[m.lang]}</div></div>`;
@@ -519,57 +775,66 @@ function renderSheet(m){
   }
   for (const it of s.items) {
    const bl = m.full.has(it.id) && it.bul ? it.bul[m.lang] : [];
-   h += `<div class="e"><div class="d">${it.date[m.lang]}</div><div>${it[m.lang]}${bl.length ? `<ul>${bl.map(b => `<li>${esc(b)}</li>`).join('')}</ul>` : ''}</div></div>`;
+   h += `<div class="e${X.has(it.id) ? ' off' : ''}" data-id="${it.id}" tabindex="0" role="button" aria-pressed="${!X.has(it.id)}"><div class="d">${it.date[m.lang]}</div><div>${it[m.lang]}${bl.length ? `<ul>${bl.map(b => `<li>${esc(b)}</li>`).join('')}</ul>` : ''}</div></div>`;
   }
  }
  $('#sheet').innerHTML = h;
 }
 function renderRead(m){
- if (!m.r) { $('#pat').textContent = 'Sans annonce, le CV complet s\'affiche.'; $('#bars').innerHTML = ''; $('#kw').innerHTML = ''; return; }
- if (!m.r.tot) { $('#pat').textContent = 'Aucun mot de l\'annonce ne correspond aux verbaliseurs : CV classé par TF-IDF seul.'; }
- else $('#pat').innerHTML = `Ce poste demande un profil <em>${esc(D.profiles[m.top].fr.toLowerCase())}</em>.`;
+ if (!m) return;
+ if (!m.r) { $('#pat').textContent = t('none0'); $('#bars').innerHTML = ''; $('#kw').innerHTML = ''; return; }
+ if (!m.r.tot) $('#pat').textContent = t('none1');
+ else $('#pat').innerHTML = `${t('pat')} <em>${esc(D.profiles[m.top][LG].toLowerCase())}</em>.`;
  const ks = Object.keys(D.profiles).sort((a, b) => m.r.p[b] - m.r.p[a]);
- $('#bars').innerHTML = ks.map(k => `<div class="${k === m.top && m.r.tot ? 'top' : ''}"><span>${D.profiles[k].fr}</span><span><i style="width:${Math.max(2, Math.round(m.r.p[k] * 100))}%"></i></span><s>${Math.round(m.r.p[k] * 100)} %</s></div>`).join('');
- const kw = [...new Set(Object.values(m.r.hits).flat())].slice(0, 14);
- $('#kw').innerHTML = kw.map(w => `<span>${esc(w)}</span>`).join('');
+ $('#bars').innerHTML = ks.map(k => `<div class="${k === m.top && m.r.tot ? 'top' : ''}"><span>${D.profiles[k][LG]}</span><span><i style="width:${Math.max(2, Math.round(m.r.p[k] * 100))}%"></i></span><s>${Math.round(m.r.p[k] * 100)} %</s></div>`).join('');
+ $('#kw').innerHTML = [...new Set(Object.values(m.r.hits).flat())].slice(0, 14).map(w => `<span>${esc(w)}</span>`).join('');
 }
+const count = m => m.secs.reduce((a, s) => a + live(s).length, 0);
 let M = null;
 function run(){
- if (!D) { $('#st').textContent = 'Données du CV introuvables.'; return; }
+ if (!D) { $('#st').textContent = 'CV data missing.'; return; }
+ X = new Set();
+ const sh = $('#sheet'); sh.classList.add('busy');
  M = tailor($('#ad').value);
  renderRead(M); renderSheet(M);
- $('#st').textContent = M.r ? `CV ${M.lang === 'en' ? 'en anglais' : 'en français'}, ${M.secs.reduce((a, s) => a + (s.items ? s.items.length : 0), 0)} lignes retenues.` : '';
+ requestAnimationFrame(() => sh.classList.remove('busy'));
+ $('#st').textContent = M.r ? T[LG].kept(M.lang, count(M)) : '';
 }
+$('#sheet').addEventListener('click', e => {
+ const el = e.target.closest('.e[data-id]'); if (!el || e.target.closest('a')) return;
+ const id = el.dataset.id; X.has(id) ? X.delete(id) : X.add(id);
+ el.classList.toggle('off', X.has(id)); el.setAttribute('aria-pressed', String(!X.has(id)));
+ if (M) $('#st').textContent = T[LG].kept(M.lang, count(M));
+});
+$('#sheet').addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('.e[data-id]')) { e.preventDefault(); e.target.click(); } });
 const EXS = [
- ['Ingénieur·e IA, bioacoustique','Ingénieur·e d\'études en apprentissage automatique pour l\'analyse de signaux acoustiques (bioacoustique marine). Python, PyTorch, traitement du signal, détection d\'événements dans de longs enregistrements, travail avec des biologistes.'],
- ['Professeur de maths','Professeur de mathématiques contractuel en collège, 12 heures par semaine. Pédagogie différenciée, accompagnement des élèves en difficulté, préparation au brevet.'],
- ['Casting','Casting : comédien 25-35 ans pour une tournée de théâtre musical. Chant apprécié, aisance corporelle, disponibilité en mai.'],
- ['Research assistant, EEG','Research assistant in a cognitive neuroscience lab. You will run EEG experiments on voice and emotion and analyze the data in Python. Interest in the performing arts is a plus.']
+ [{fr:'Ingénieur·e IA, bioacoustique',en:'ML engineer, bioacoustics'},"Ingénieur·e d'études en apprentissage automatique pour l'analyse de signaux acoustiques (bioacoustique marine). Python, PyTorch, traitement du signal, détection d'événements dans de longs enregistrements, travail avec des biologistes."],
+ [{fr:'Professeur de maths',en:'Maths teacher'},'Professeur de mathématiques contractuel en collège, 12 heures par semaine. Pédagogie différenciée, accompagnement des élèves en difficulté, préparation au brevet.'],
+ [{fr:'Casting',en:'Casting call'},'Casting : comédien 25-35 ans pour une tournée de théâtre musical. Chant apprécié, aisance corporelle, disponibilité en mai.'],
+ [{fr:'Assistant de recherche, EEG',en:'Research assistant, EEG'},'Research assistant in a cognitive neuroscience lab. You will run EEG experiments on voice and emotion and analyze the data in Python. Interest in the performing arts is a plus.']
 ];
-EXS.forEach(([t, txt]) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.addEventListener('click', () => { $('#ad').value = txt; run(); }); $('#ex').appendChild(b); });
-$('#go').addEventListener('click', run);
+function renderExamples(){
+ $$('#ex button').forEach(b => b.remove());
+ EXS.forEach(([lab, txt]) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = pick(lab); b.addEventListener('click', () => { $('#ad').value = txt; run(); loadPDF().catch(() => {}); }); $('#ex').appendChild(b); });
+}
+$('#go').addEventListener('click', () => { run(); loadPDF().catch(() => {}); });
 $('#lang').addEventListener('change', run);
 $('#photo').addEventListener('change', run);
-run();
 
-/* texte brut */
 const strip = s => String(s).replace(/<[^>]+>/g, '');
 function plain(m){
  const P = D.person, out = [P.name, `${P.city} · ${P.email} · ${P.github}`, m.summary, ''];
  for (const s of m.secs) {
+  if (s.id !== 'comp' && !live(s).length) continue;
   out.push(secTitle(s.id, m.lang).toUpperCase());
   if (s.id === 'comp') { if (m.top !== 'scene') out.push(skillsOf(m).map(x => x.t).join(' · ')); out.push(D.languages[m.lang]); out.push(''); continue; }
-  for (const it of s.items) { out.push(`${it.date[m.lang]}  ${strip(it[m.lang])}`); if (m.full.has(it.id) && it.bul) it.bul[m.lang].forEach(b => out.push('  - ' + b)); }
+  for (const it of live(s)) { out.push(`${it.date[m.lang]}  ${strip(it[m.lang])}`); if (m.full.has(it.id) && it.bul) it.bul[m.lang].forEach(b => out.push('  - ' + b)); }
   out.push('');
  }
  return out.join('\n');
 }
-$('#copy').addEventListener('click', async () => {
- try { await navigator.clipboard.writeText(plain(M)); $('#st').textContent = 'Texte copié.'; }
- catch (e) { $('#st').textContent = 'Copie refusée par le navigateur.'; }
-});
+$('#copy').addEventListener('click', async () => { if (M && await copyText(plain(M), t('txtok'))) $('#st').textContent = t('txtok'); });
 
-/* enregistrement : capacité downloads dans Claude, lien classique ailleurs */
 async function save(name, blob){
  if (window.claude && window.claude.use) {
   const d = await window.claude.use('downloads').catch(() => null);
@@ -580,39 +845,37 @@ async function save(name, blob){
  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
  document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
 }
-const errMsg = e => ({declined: 'Téléchargement annulé.', unavailable: 'Téléchargement indisponible ici : ouvrez le site dans un navigateur.', host_unavailable: 'Téléchargement indisponible dans cette application.'}[e && e.code] || 'Téléchargement impossible.');
-document.querySelectorAll('#pdfs a').forEach(a => a.addEventListener('click', async ev => {
+const errMsg = e => ({declined: t('e_declined'), unavailable: t('e_unav'), host_unavailable: t('e_host')}[e && e.code] || t('e_gen'));
+$$('#pdfs a').forEach(a => a.addEventListener('click', async ev => {
  if (!(window.claude && window.claude.use)) return;
  ev.preventDefault();
  try {
   const res = await fetch(a.getAttribute('href')).catch(() => null);
   let blob;
   if (res && res.ok) blob = await res.blob();
-  else { const lg = a.dataset.lang, m = Object.assign(tailor(''), {lang: lg, summary: D.summaries.default[lg]}); blob = await makePDF(m); }
+  else { const lg = a.dataset.lang; X = new Set(); blob = await makePDF(Object.assign(tailor(''), {lang: lg, summary: D.summaries.default[lg]})); }
   await save(a.dataset.file, blob); $('#st').textContent = '';
- }
- catch (e) { $('#st').textContent = errMsg(e); }
+ } catch (e) { $('#st').textContent = errMsg(e); }
 }));
 
-/* PDF sur mesure (jsPDF chargé à la demande) */
 let jsLoad = null;
-const loadPDF = () => jsLoad || (jsLoad = new Promise((ok, ko) => { const s = document.createElement('script'); s.src = 'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js'; s.onload = ok; s.onerror = ko; document.head.appendChild(s); }));
-const clean = s => String(s).replace(/[–—]/g, '-').replace(/[’‘]/g, "'").replace(/[“”«»]/g, '"').replace(/…/g, '...').replace(/ | /g, ' ').replace(/&gt;/g, '>').replace(/&lt;/g, '<').replace(/&amp;/g, '&');
+const loadPDF = () => jsLoad || (jsLoad = new Promise((ok, ko) => { const s = document.createElement('script'); s.src = 'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js'; s.onload = ok; s.onerror = () => { jsLoad = null; ko(new Error('jspdf')); }; document.head.appendChild(s); }));
+$('#pdf').addEventListener('pointerenter', () => loadPDF().catch(() => {}), {once: true});
+const clean = s => String(s).replace(/[\u2013\u2014]/g, '-').replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d\u00ab\u00bb]/g, '"').replace(/\u2026/g, '...').replace(/[\u00a0\u202f]/g, ' ').replace(/&gt;/g, '>').replace(/&lt;/g, '<').replace(/&amp;/g, '&');
 async function img64(u){ const b = await (await fetch(u)).blob(); return await new Promise(ok => { const f = new FileReader(); f.onload = () => ok(f.result); f.readAsDataURL(b); }); }
 async function makePDF(m){
  await loadPDF();
  const doc = new window.jspdf.jsPDF({unit: 'mm', format: 'a4'});
  const P = D.person, Lb = D.labels[m.lang], en = m.lang === 'en';
- const TEAL = [31, 95, 122], X = 16, W = 178, DX = 44, TW = 150;
+ const TEAL = [31, 95, 122], XL = 16, W = 178, DX = 44, TW = 150;
  let y = 18;
  const st = o => o.b && o.i ? 'bolditalic' : o.b ? 'bold' : o.i ? 'italic' : 'normal';
  function lines(html, w, size){
   doc.setFontSize(size);
-  const words = [];
-  let b = 0, i = 0;
+  const words = []; let b = 0, i = 0;
   String(html).split(/(<\/?[bi]>)/).forEach(p => {
    if (p === '<b>') b = 1; else if (p === '</b>') b = 0; else if (p === '<i>') i = 1; else if (p === '</i>') i = 0;
-   else if (p) clean(p.replace(/<[^>]+>/g, '')).split(/(\s+)/).forEach(t => t && words.push({t, b, i}));
+   else if (p) clean(p.replace(/<[^>]+>/g, '')).split(/(\s+)/).forEach(x => x && words.push({t: x, b, i}));
   });
   const out = []; let ln = [], lw = 0;
   for (const o of words) {
@@ -624,35 +887,35 @@ async function makePDF(m){
   if (ln.length) out.push(ln);
   return out;
  }
- function draw(ls, x, size, lh, color){
-  doc.setFontSize(size); doc.setTextColor(...(color || [28, 34, 38]));
+ function draw(ls, x, size, lh){
+  doc.setFontSize(size); doc.setTextColor(28, 34, 38);
   for (const ln of ls) {
    if (y > 285) { doc.addPage(); y = 16; }
    let cx = x; for (const o of ln) { doc.setFont('helvetica', st(o)); doc.text(o.t, cx, y); cx += doc.getTextWidth(o.t); }
    y += lh;
   }
  }
- if (m.photo) { try { doc.addImage(await img64('img/portrait.jpg'), 'JPEG', 210 - X - 20, 11, 20, 25); } catch (e) {} }
+ if (m.photo) { try { doc.addImage(await img64('img/portrait.jpg'), 'JPEG', 210 - XL - 20, 11, 20, 25); } catch (e) {} }
  const NW = m.photo ? W - 26 : W;
- doc.setFont('helvetica', 'bold'); doc.setFontSize(21); doc.setTextColor(...TEAL); doc.text(P.name, X, y); y += 6.5;
+ doc.setFont('helvetica', 'bold'); doc.setFontSize(21); doc.setTextColor(...TEAL); doc.text(P.name, XL, y); y += 6.5;
  doc.setFont('helvetica', 'normal'); doc.setFontSize(8.8); doc.setTextColor(85, 85, 85);
- let cx = X;
- for (const [t, u] of [[P.city + '  ·  ' + P.email + '  ·  ', null], [Lb.github, P.github], ['  ·  ', null], [Lb.site, P.site], ['  ·  ', null], [Lb.portfolio, P.portfolio]]) {
-  if (u) { doc.setTextColor(...TEAL); doc.textWithLink(t, cx, y, {url: u}); doc.setTextColor(85, 85, 85); } else doc.text(t, cx, y);
-  cx += doc.getTextWidth(t);
+ let cx = XL;
+ for (const [s, u] of [[P.city + '  ·  ' + P.email + '  ·  ', null], [Lb.github, P.github], ['  ·  ', null], [Lb.site, P.site], ['  ·  ', null], [Lb.portfolio, P.portfolio]]) {
+  if (u) { doc.setTextColor(...TEAL); doc.textWithLink(s, cx, y, {url: u}); doc.setTextColor(85, 85, 85); } else doc.text(s, cx, y);
+  cx += doc.getTextWidth(s);
  }
  y += 5.5;
- draw(lines('<i>' + m.summary + '</i>', NW, 9.8), X, 9.8, 4.4);
+ draw(lines('<i>' + m.summary + '</i>', NW, 9.8), XL, 9.8, 4.4);
  if (m.photo && y < 39) y = 39;
  for (const s of m.secs) {
+  if (s.id !== 'comp' && !live(s).length) continue;
   y += 2.2; if (y > 275) { doc.addPage(); y = 16; }
-  doc.setFont('helvetica', 'bold'); doc.setFontSize(10.5); doc.setTextColor(...TEAL); doc.text(secTitle(s.id, m.lang).toUpperCase(), X, y);
-  y += 1.6; doc.setDrawColor(...TEAL); doc.setLineWidth(0.3); doc.line(X, y, X + W, y); y += 4.2;
+  doc.setFont('helvetica', 'bold'); doc.setFontSize(10.5); doc.setTextColor(...TEAL); doc.text(secTitle(s.id, m.lang).toUpperCase(), XL, y);
+  y += 1.6; doc.setDrawColor(...TEAL); doc.setLineWidth(0.3); doc.line(XL, y, XL + W, y); y += 4.2;
   const ent = (d, html, bul) => {
    const ls = lines(html, TW, 9), bs = (bul || []).map(b => lines(b, TW - 4, 9));
-   const need = 4 * (ls.length + bs.reduce((a, c) => a + c.length, 0));
-   if (y + need > 287) { doc.addPage(); y = 16; }
-   doc.setFont('helvetica', 'normal'); doc.setFontSize(8.6); doc.setTextColor(100, 100, 100); doc.text(clean(d), X, y);
+   if (y + 4 * (ls.length + bs.reduce((a, c) => a + c.length, 0)) > 287) { doc.addPage(); y = 16; }
+   doc.setFont('helvetica', 'normal'); doc.setFontSize(8.6); doc.setTextColor(100, 100, 100); doc.text(clean(d), XL, y);
    draw(ls, DX, 9, 4);
    bs.forEach(bl => { doc.setFont('helvetica', 'normal'); doc.setFontSize(9); doc.setTextColor(28, 34, 38); doc.text('-', DX + 0.5, y); draw(bl, DX + 4, 9, 4); });
    y += 1.2;
@@ -665,33 +928,29 @@ async function makePDF(m){
    ent(en ? 'Languages' : 'Langues', D.languages[m.lang]);
    continue;
   }
-  for (const it of s.items) ent(it.date[m.lang], it[m.lang], m.full.has(it.id) && it.bul ? it.bul[m.lang] : []);
+  for (const it of live(s)) ent(it.date[m.lang], it[m.lang], m.full.has(it.id) && it.bul ? it.bul[m.lang] : []);
  }
  return doc.output('blob');
 }
 $('#pdf').addEventListener('click', async () => {
- const b = $('#pdf'); b.disabled = true; $('#st').textContent = 'Préparation du PDF…';
- try {
-  const blob = await makePDF(M);
-  await save(`CV-Alexis-Emanuelli${M.r ? '-sur-mesure' : ''}-${M.lang.toUpperCase()}.pdf`, blob);
-  $('#st').textContent = 'PDF prêt.';
- } catch (e) { $('#st').textContent = e && e.code ? errMsg(e) : 'Le PDF n\'a pas pu être généré.'; }
+ const b = $('#pdf'); b.disabled = true; $('#st').textContent = t('prep');
+ try { await save(`CV-Alexis-Emanuelli${M.r ? '-sur-mesure' : ''}-${M.lang.toUpperCase()}.pdf`, await makePDF(M)); $('#st').textContent = t('pdfok'); }
+ catch (e) { $('#st').textContent = e && e.code ? errMsg(e) : t('pdfko'); }
  b.disabled = false;
 });
 
-/* Affiner avec Claude, seulement dans Claude */
 let sample = null;
 if (window.claude && window.claude.use) window.claude.use('sample').then(s => { sample = s; if (s) $('#ask').hidden = false; }).catch(() => {});
 $('#ask').addEventListener('click', async () => {
  if (!sample) return;
  const ad = $('#ad').value.trim();
- if (!ad) { $('#st').textContent = 'Collez d\'abord une annonce.'; return; }
- const b = $('#ask'); b.disabled = true; $('#st').textContent = 'Claude lit l\'annonce…';
- const lang = $('#lang').value === 'auto' ? (readAd(ad).lang) : $('#lang').value;
+ if (!ad) { $('#st').textContent = t('c_need'); return; }
+ const b = $('#ask'); b.disabled = true; $('#st').textContent = t('c_read');
+ const lang = $('#lang').value === 'auto' ? readAd(ad).lang : $('#lang').value;
  const list = D.items.map(it => ({id: it.id, section: it.sec, text: strip(it[lang]), bullets: (it.bul && it.bul[lang]) || []}));
  const prompt = `Tu adaptes le CV d'Alexis Emanuelli à une annonce. Règles : choisis uniquement parmi les éléments fournis (par leur id), n'invente aucun fait, ne change aucune date, n'ajoute aucune compétence. Écris le profil (2 phrases au plus, langue : ${lang === 'en' ? 'anglais' : 'français'}) en utilisant seulement des faits présents dans les éléments.
 Sections possibles : pub, rech, proj, scene, ens, form, comp (comp = compétences et langues, toujours à la fin ou presque).
-Réponds en JSON : {"summary": string, "sections": [ids de section dans l'ordre], "items": [ids d'éléments à garder], "bullets": [ids dont on garde les puces], "why": [3 raisons courtes, en français]}.
+Réponds en JSON : {"summary": string, "sections": [ids de section dans l'ordre], "items": [ids d'éléments à garder], "bullets": [ids dont on garde les puces], "why": [3 raisons courtes, en ${LG === 'en' ? 'anglais' : 'français'}]}.
 
 ANNONCE :
 ${ad}
@@ -705,15 +964,21 @@ ${JSON.stringify(list)}`;
   if (!order.includes('comp')) order.push('comp');
   const secs = order.map(sid => sid === 'comp' ? {id: sid} : {id: sid, items: D.items.filter(it => it.sec === sid && keep.has(it.id))}).filter(s => s.id === 'comp' || s.items.length);
   if (!secs.some(s => s.items && s.items.length)) throw new Error('vide');
+  X = new Set();
   M = {r: readAd(ad), lang, top: M ? M.top : 'default', secs, full: new Set((res.bullets || []).filter(i => ids.has(i))), summary: String(res.summary || D.summaries.default[lang]).slice(0, 400), photo: $('#photo').checked};
   renderSheet(M);
-  $('#st').textContent = 'Version de Claude' + (Array.isArray(res.why) && res.why.length ? ' : ' + res.why.slice(0, 3).map(String).join(' ; ') : '.');
+  $('#st').textContent = t('c_ver') + (Array.isArray(res.why) && res.why.length ? ' : ' + res.why.slice(0, 3).map(String).join(' ; ') : '.');
  } catch (e) {
-  $('#st').textContent = e && e.code === 'rate_limited' ? 'Trop de demandes, réessayez dans un moment.' : e && e.code === 'not_granted' ? 'Accès à Claude refusé.' : 'Claude n\'a pas répondu de façon exploitable.';
+  $('#st').textContent = e && e.code === 'rate_limited' ? t('c_rate') : e && e.code === 'not_granted' ? t('c_deny') : t('c_bad');
   if (e && e.code === 'not_granted') b.hidden = true;
  }
  b.disabled = false;
 });
+
+/* ---------- Démarrage ---------- */
+if (D) M = tailor('');
+applyLang();
+route();
 }
 </script>
 </body>

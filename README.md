@@ -1,6 +1,6 @@
 # site-perso
 
-Site personnel d'Alexis Emanuelli : recherche, projets, théâtre, CV, chantiers.
+Site personnel d'Alexis Emanuelli : recherche, projets, théâtre, CV, chantiers. En français et en anglais (bouton FR/EN, mémorisé dans le navigateur).
 Une seule page (`index.html`), sans serveur ni dépendance à installer. Les vues passent par l'ancre de l'adresse (`#recherche`, `#projets`, `#theatre`, `#cv`, `#chantiers`).
 
 ## Contenu
@@ -8,7 +8,8 @@ Une seule page (`index.html`), sans serveur ni dépendance à installer. Les vue
 - `index.html` : la page. Les listes (articles, projets, chantiers) sont des tableaux au début du script.
 - `data/cv.json` : le CV, en français et en anglais. Source unique du CV PDF et du générateur « CV sur mesure ».
 - `cv/` : CV d'une page en PDF (français et anglais), sans numéro de téléphone.
-- `img/` : photos (page Théâtre, photo du CV).
+- `img/` : photos (page Théâtre, photo du CV) ; `img/sig/` : spectrogrammes du jeu de test de DolphinWhistleExtractor ; `img/syn/` : formes et couleurs tirées des figures de GWT-Synesthesia ; `img/og.png` : image d'aperçu pour les liens partagés.
+- `pdf/` : article soumis à Neural Networks.
 - `tools/build_cv.py` : produit les PDF avec reportlab.
 - `tools/build_site.py` : recopie `data/cv.json` dans `index.html`.
 
