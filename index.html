@@ -193,6 +193,8 @@ nav .ind{position:absolute;left:0;bottom:6px;height:2px;width:0;background:var(-
 <p class="lede" data-t="rlede">Bioacoustique computationnelle, modèles multimodaux, apprentissage par renforcement. Chaque article avec son PDF, son code quand il existe et sa référence BibTeX.</p>
 <p class="sub2" data-t="papers">Articles</p>
 <div id="pubs"></div>
+<p class="sub2" data-t="drafts">Brouillons</p>
+<div id="drafts"></div>
 <p class="sub2" data-t="reports">Mémoires et rapports</p>
 <div id="reports"></div>
 <p class="sub2" data-t="intern">Stages de recherche</p>
@@ -398,7 +400,7 @@ fr: {
  sigcap:'Spectrogrammes du jeu de test de DolphinWhistleExtractor, mon détecteur de sifflements (grands dauphins, IBENS) : six sifflements détectés, un bruit écarté, une fausse alerte.',
  det:'détecté', rej:'bruit écarté', fa:'fausse alerte', sites:'Sites',
  rlede:'Bioacoustique computationnelle, modèles multimodaux, apprentissage par renforcement. Chaque article avec son PDF, son code quand il existe et sa référence BibTeX.',
- papers:'Articles', reports:'Mémoires et rapports', intern:'Stages de recherche', inshort:'En bref', mypart:'Ma part', cite:'Citer', bibok:'BibTeX copié',
+ papers:'Articles', drafts:'Brouillons', reports:'Mémoires et rapports', intern:'Stages de recherche', inshort:'En bref', mypart:'Ma part', cite:'Citer', bibok:'BibTeX copié',
  plede:"Dépôts de github.com/AEmanuelli, classés par domaine. Les sites en ligne d'abord.",
  tlede:'En formation au conservatoire W. A. Mozart (Paris Centre). Autres photos :', portfolio:'portfolio artistique', portfolioC:'Portfolio artistique', close:'Fermer',
  alt1:'Alexis Emanuelli en scène, éclairé par un projecteur', alt2:'Alexis Emanuelli en scène, casquette et chemise bleue, le poing levé',
@@ -423,7 +425,7 @@ en: {
  sigcap:'Spectrograms from the test set of DolphinWhistleExtractor, my whistle detector (bottlenose dolphins, IBENS): six whistles detected, one noise clip rejected, one false alarm.',
  det:'detected', rej:'noise rejected', fa:'false alarm', sites:'Sites',
  rlede:'Computational bioacoustics, multimodal models, reinforcement learning. Every paper with its PDF, its code when there is some, and a BibTeX entry.',
- papers:'Papers', reports:'Theses and reports', intern:'Research internships', inshort:'In short', mypart:'My part', cite:'Cite', bibok:'BibTeX copied',
+ papers:'Papers', drafts:'Drafts', reports:'Theses and reports', intern:'Research internships', inshort:'In short', mypart:'My part', cite:'Cite', bibok:'BibTeX copied',
  plede:'Repositories on github.com/AEmanuelli, by area. Live sites first.',
  tlede:'Training at the Conservatoire W. A. Mozart (Paris Centre). More photos:', portfolio:'artistic portfolio', portfolioC:'Artistic portfolio', close:'Close',
  alt1:'Alexis Emanuelli on stage, lit by a spotlight', alt2:'Alexis Emanuelli on stage in a flat cap and blue shirt, fist raised',
@@ -514,6 +516,18 @@ const pubs = [
   me:{fr:'Conceptualisation, méthodologie, code, expériences, relecture.', en:'Conceptualization, methodology, software, investigation, review and editing.'}, bib:'syn',
   l:[['PDF','pdf/Chaigne-Emanuelli-VanRullen-2026-synesthesia-GW.pdf']]}
 ];
+const DRAFT = {fr:'Brouillon du 22 décembre 2026, non relu par des pairs.', en:'Draft, 22 December 2026, not peer reviewed.'};
+const drafts = [
+ {y:'2026', t:"HydroMoth recordings near Commerson's dolphins (Cephalorhynchus commersonii) at Playa Unión, Argentina, November 2024: a complete field report, in which most pulse trains turn out to be recorder self-noise",
+  th:"HydroMoth recordings near Commerson's dolphins (<i>Cephalorhynchus commersonii</i>) at Playa Unión, Argentina, November 2024: a complete field report, in which most pulse trains turn out to be recorder self-noise",
+  a:'<b>Emanuelli A.</b>', v:DRAFT,
+  ab:{fr:"Deux heures d'enregistrement près des dauphins de Commerson à Playa Unión (Chubut), en novembre 2024, avec tous les tests appliqués, y compris ceux qui ont échoué. Sur 16 trains d'impulsions que j'avais attribués aux dauphins, 14 sont le bruit que fait l'enregistreur en écrivant sur sa carte mémoire ; les autres sons restent des annotations qu'aucun test ne confirme.", en:"Two hours of recordings near Commerson's dolphins at Playa Unión (Chubut) in November 2024, with every test applied, including those that failed. Of 16 pulse trains I had attributed to the dolphins, 14 are the noise the recorder makes when it writes to its memory card; the other sounds remain annotations that no test confirms."},
+  l:[[{fr:'PDF · 18 Mo',en:'PDF · 18 MB'},'pdf/Emanuelli-2026-Commerson-field-report-draft.pdf','go']]},
+ {y:'2026', t:'Memory-card write noise in AudioMoth and HydroMoth recordings: anatomy, prevalence, and a test with measured error rates',
+  a:'<b>Emanuelli A.</b>', v:DRAFT,
+  ab:{fr:"Les enregistreurs AudioMoth et HydroMoth font du bruit chaque fois qu'ils écrivent un tampon de 16 384 échantillons sur leur carte. L'article prédit ce bruit à partir du code du firmware, le retrouve dans 29 enregistreurs sur 40 d'un projet de sciences participatives et donne un test dont le taux de fausses alarmes est mesuré (1 sur 520).", en:'AudioMoth and HydroMoth recorders make noise each time they write a buffer of 16,384 samples to their card. The paper predicts this noise from the firmware source code, finds it in 29 of 40 recorders from a citizen-science project, and gives a test with a measured false-alarm rate (1 in 520).'},
+  l:[['PDF','pdf/Emanuelli-2026-memory-card-noise-draft.pdf']]}
+];
 const reports = [
  {y:'2025', t:"Définition et émergence d'une synesthésie artificielle dans un modèle d'apprentissage profond inspiré de la théorie du Global Workspace",
   v:{fr:'Mémoire de M2, CogMaster. Stage au CERCO (CNRS, Toulouse), encadré par Rufin VanRullen.', en:"Master's thesis, CogMaster. Internship at CERCO (CNRS, Toulouse), supervised by Rufin VanRullen."},
@@ -582,7 +596,7 @@ const stage = [
 ];
 const wip = [
  [{fr:'Un code couleur caché dans les attributs',en:'A colour code hidden in the attributes'},{fr:"Article sur le mécanisme de la synesthésie artificielle dans un Global Workspace : le décodeur d'attributs cache la couleur dans des résidus que l'espace de travail relit.",en:'A paper on the mechanism of artificial synesthesia in a Global Workspace: the attribute decoder hides colour in small residuals that the workspace reads back.'},{fr:'Brouillon en français',en:'Draft in French'},GH+'GWT-Synesthesia/blob/publication/paper/article.md'],
- [{fr:'Dauphins de Commerson, Patagonie',en:"Commerson's dolphins, Patagonia"},{fr:'Deux preprints, comme seul auteur, sur des enregistrements acoustiques faits au Chubut en novembre 2024.',en:'Two single-author preprints on acoustic recordings made in Chubut in November 2024.'},{fr:'Rédaction et validation',en:'Writing and validation'}],
+ [{fr:'Dauphins de Commerson, Patagonie',en:"Commerson's dolphins, Patagonia"},{fr:"Deux preprints comme seul auteur, sur des enregistrements faits au Chubut en novembre 2024 : un compte rendu de terrain et un article de méthode sur le bruit des cartes mémoire.",en:'Two single-author preprints on recordings made in Chubut in November 2024: a field report and a methods paper on memory-card noise.'},{fr:'Relecture avant dépôt',en:'Final checks before deposit'},'#recherche'],
  ['Le Voyage',{fr:'Jeu de respiration piloté par la variabilité cardiaque, avec une ceinture Polar H10 (Python).',en:'A breathing game driven by heart-rate variability, with a Polar H10 chest strap (Python).'},{fr:'En développement',en:'In development'}],
  [{fr:'Desklet agenda iCloud',en:'iCloud calendar desklet'},{fr:'Widget de bureau qui affiche le prochain rendez-vous.',en:'A desktop widget showing the next appointment.'},{fr:'Nouvelles fonctions, puis publication',en:'New features, then release'}],
  [{fr:'Fiches de calcul, version application',en:'Fiches de calcul as an app'},{fr:'Passer du site à une application.',en:'Turn the site into an app.'},{fr:'Recherche de financement',en:'Looking for funding'}]
@@ -609,7 +623,7 @@ function renderHome(){
 }
 const bibBtn = k => `<button type="button" class="pill" data-bib="${k}">${t('cite')}</button>`;
 function pubRow(p){
- return `<article class="pub"><div class="y">${p.y}</div><div><h3>${esc(pick(p.t))}</h3>${p.a ? `<p class="au">${p.a}</p>` : ''}<p class="ve">${pick(p.v)}</p>${p.ab ? `<p class="ab"><b>${t('inshort')}.</b> ${esc(pick(p.ab))}</p>` : ''}${p.me ? `<p class="me"><b>${t('mypart')}${LG === 'fr' ? ' :' : ':'}</b> ${esc(pick(p.me))}</p>` : ''}${p.syn ? synFig() : ''}<div class="links">${p.l.map(x => L(x[0], x[1], x[0] === 'PDF' ? 'go' : '')).join('')}${p.bib ? bibBtn(p.bib) : ''}</div></div></article>`;
+ return `<article class="pub"><div class="y">${p.y}</div><div><h3>${p.th || esc(pick(p.t))}</h3>${p.a ? `<p class="au">${p.a}</p>` : ''}<p class="ve">${pick(p.v)}</p>${p.ab ? `<p class="ab"><b>${t('inshort')}.</b> ${esc(pick(p.ab))}</p>` : ''}${p.me ? `<p class="me"><b>${t('mypart')}${LG === 'fr' ? ' :' : ':'}</b> ${esc(pick(p.me))}</p>` : ''}${p.syn ? synFig() : ''}<div class="links">${p.l.map(x => L(x[0], x[1], x[2] || (x[0] === 'PDF' ? 'go' : ''))).join('')}${p.bib ? bibBtn(p.bib) : ''}</div></div></article>`;
 }
 function synFig(){
  return `<figure class="syn">${synRows.map(([n, f, c]) => `<div class="r"><b>${esc(pick(n))}<small>${esc(pick(c))}</small></b><img src="img/syn/${f}-0.png" alt="" width="54" height="54" loading="lazy"><span class="ar">→</span>${[1,2,3,4].map(i => `<img src="img/syn/${f}-${i}.png" alt="" width="54" height="54" loading="lazy">`).join('')}</div>`).join('')}<figcaption>${esc(pick(synCap))}</figcaption></figure>`;
@@ -618,6 +632,7 @@ const T0 = 2021, T1 = 2026, pos = (y, m) => ((y + (m - 1) / 12) - T0) / (T1 - T0
 const COL = {bio:'var(--warm)', ia:'var(--acc)', math:'var(--faint)'};
 function renderResearch(){
  $('#pubs').innerHTML = pubs.map(pubRow).join('');
+ $('#drafts').innerHTML = drafts.map(pubRow).join('');
  $('#reports').innerHTML = reports.map(pubRow).join('');
  $('#tl').innerHTML = `<div class="ax"><span></span><div>${[2021,2022,2023,2024,2025,2026].map(y => `<span>${y}</span>`).join('')}</div></div>` +
   tl.map(r => `<div class="r"><div><b>${r[0]}</b><span>${esc(pick(r[1]))}</span></div><div class="track"><div class="bar" style="left:${pos(r[2], r[3]).toFixed(1)}%;width:${(pos(r[4], r[5] + 1) - pos(r[2], r[3])).toFixed(1)}%;background:${COL[r[6]]}"></div></div></div>`).join('');

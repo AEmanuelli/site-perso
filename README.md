@@ -9,7 +9,7 @@ Une seule page (`index.html`), sans serveur ni dépendance à installer. Les vue
 - `data/cv.json` : le CV, en français et en anglais. Source unique du CV PDF et du générateur « CV sur mesure ».
 - `cv/` : CV d'une page en PDF (français et anglais), sans numéro de téléphone.
 - `img/` : photos (page Théâtre, photo du CV) ; `img/sig/` : spectrogrammes du jeu de test de DolphinWhistleExtractor ; `img/syn/` : formes et couleurs tirées des figures de GWT-Synesthesia ; `img/og.png` : image d'aperçu pour les liens partagés.
-- `pdf/` : article soumis à Neural Networks.
+- `pdf/` : article soumis à Neural Networks ; brouillons des deux preprints de Patagonie.
 - `tools/build_cv.py` : produit les PDF avec reportlab.
 - `tools/build_site.py` : recopie `data/cv.json` dans `index.html`.
 
