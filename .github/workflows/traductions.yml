@@ -1,0 +1,48 @@
+# Garde l'anglais, l'espagnol et l'italien alignés sur le français (voir tools/i18n.py).
+# Sans le secret ANTHROPIC_API_KEY, le travail liste seulement les textes à traduire.
+name: Traductions
+on:
+  push:
+    branches: [main]
+    paths: ['index.html', 'cours.html', 'data/cv.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: traductions
+  cancel-in-progress: false
+jobs:
+  traduire:
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Textes français à traduire
+        id: check
+        run: |
+          if python3 tools/i18n.py check > check.txt; then echo "todo=0" >> "$GITHUB_OUTPUT"; else echo "todo=1" >> "$GITHUB_OUTPUT"; fi
+          { echo '### Traductions'; echo; sed 's/^/    /' check.txt; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Sans clé, s'arrêter là
+        if: steps.check.outputs.todo == '1' && env.ANTHROPIC_API_KEY == ''
+        run: echo "::warning::Des textes sont à traduire, mais le secret ANTHROPIC_API_KEY manque. Lancer python3 tools/i18n.py update en local."
+      - name: Traduire
+        if: steps.check.outputs.todo == '1' && env.ANTHROPIC_API_KEY != ''
+        run: python3 tools/i18n.py update
+      - name: Reconstruire le CV
+        if: steps.check.outputs.todo == '1' && env.ANTHROPIC_API_KEY != ''
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-crosextra-carlito librsvg2-bin > /dev/null
+          pip install -q reportlab pypdf
+          python3 tools/build_site.py
+          python3 tools/build_cv.py
+      - name: Enregistrer
+        if: steps.check.outputs.todo == '1' && env.ANTHROPIC_API_KEY != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html cours.html data/cv.json tools/i18n-lock.json cv/
+          git diff --cached --quiet || (git commit -m "Traductions mises à jour" && git push)

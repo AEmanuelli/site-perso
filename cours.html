@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cours de maths et d'anglais · Alexis Emanuelli</title>
+<meta name="description" content="Cours particuliers de maths et d'anglais, du primaire au supérieur, à Paris et en visio : tarifs, crédit d'impôt, ressources gratuites.">
+<meta property="og:title" content="Cours de maths et d'anglais · Alexis Emanuelli">
+<meta property="og:description" content="Du primaire au supérieur, à Paris et en visio.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aemanuelli.github.io/site-perso/cours">
+<meta property="og:image" content="https://aemanuelli.github.io/site-perso/img/sites/fiches.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b5d7b'/%3E%3Cpath d='M5 22c5 0 6-10 11-10s6 7 11 4' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1316);--ink:light-dark(#141a1d,#e7ecee);--mute:light-dark(#5b686e,#9aa9af);--faint:light-dark(#8c989d,#6f7e84);--line:light-dark(#e3e8ea,#232e34);--soft:light-dark(#f4f7f8,#141c20);--acc:light-dark(#1b5d7b,#80c1dd);--accs:light-dark(#e7f0f4,#17303b);--warm:light-dark(#b94f2c,#f08a66);--serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip;font-variant-numeric:lining-nums}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0;letter-spacing:-.005em}
+h2{font-size:clamp(30px,3.6vw,40px)}
+h3{font-size:20px;line-height:1.25}
+a{color:var(--acc);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:max(18px,4.5vw)}
+.band{padding-block:clamp(36px,5vw,64px);border-top:1px solid var(--line)}
+.lede{color:var(--mute);max-width:62ch;margin:10px 0 0;font-size:17px}
+.lede,.intro,.cards span,.steps span,.res p,.cvl li,.tax p,figcaption{text-wrap:pretty}
+.pill{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 15px;border:1px solid var(--line);border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:var(--ink);background:var(--bg);cursor:pointer;font-family:var(--sans);transition:border-color .15s,background .15s}
+.pill:hover{border-color:var(--acc);background:var(--accs);text-decoration:none}
+.pill.go{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.pill.go:hover{filter:brightness(1.08);background:var(--acc)}
+.links{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:8px 12px;border-radius:6px;z-index:20}
+.skip:focus{left:8px}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 86%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:8px 14px;min-height:62px}
+header .home{font-family:var(--serif);font-size:20px;font-weight:500;color:var(--ink);text-decoration:none;padding:10px 0}
+header .tag{color:var(--mute);font-weight:600;font-size:15px;margin-right:auto}
+header .tag::before{content:"·";margin-right:10px;color:var(--faint)}
+.lg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:2px}
+.lg button{font:600 13px/1 var(--sans);border:0;background:none;color:var(--mute);min-width:40px;min-height:32px;border-radius:999px;cursor:pointer}
+.lg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:420px){.lg button{min-width:33px}header .tag{display:none}header .home{margin-right:auto}}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:center;padding-block:clamp(32px,5vw,64px)}
+.kick{font-size:14px;font-weight:600;color:var(--acc);margin:0 0 10px;letter-spacing:.02em}
+.hero h1{font-size:clamp(40px,5.4vw,60px)}
+.hero .sub{font-family:var(--serif);font-size:clamp(20px,2.2vw,24px);line-height:1.35;margin:14px 0 12px}
+.hero .intro{color:var(--mute);max-width:58ch;margin:0 0 20px}
+.shot{margin:0}
+.shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(10,30,40,.35)}
+.shot figcaption,.res figcaption{font-size:14px;color:var(--mute);margin-top:10px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+.cards div{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--bg)}
+.cards b{display:block;font-family:var(--serif);font-weight:500;font-size:21px;margin-bottom:6px}
+.cards span{font-size:15.5px;color:var(--mute)}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}}
+.where{margin:16px 0 0;font-weight:600}
+.rates{width:100%;max-width:760px;border-collapse:collapse;margin-top:20px;font-size:16.5px}
+.rates th{font-size:13.5px;font-weight:600;color:var(--mute);text-align:left;padding:0 12px 8px 0}
+.rates td{padding:13px 12px 13px 0;border-top:1px solid var(--line);vertical-align:top}
+.rates td:nth-child(2),.rates td:nth-child(3),.rates th:nth-child(2),.rates th:nth-child(3){text-align:right}
+.rates td:nth-child(2),.rates td:nth-child(3){white-space:nowrap}
+.rates th:nth-child(3){max-width:15ch}
+@media(max-width:520px){.rates{font-size:15.5px}.rates td{padding-right:8px}}
+.rates td:nth-child(2){font-weight:700}
+.rates td:nth-child(3){color:var(--acc);font-weight:600}
+.rates td[colspan]{text-align:right;color:var(--mute);font-weight:400;white-space:normal}
+.tax{max-width:760px;margin-top:22px;padding:18px 20px;border-radius:14px;background:var(--accs);border:1px solid color-mix(in srgb,var(--acc) 25%,transparent)}
+.tax h3{font-size:21px;margin-bottom:6px}
+.tax p{margin:6px 0 0;font-size:16px}
+.tax .lg-m{font-size:14px;color:var(--mute)}
+.steps{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;counter-reset:s}
+.steps li{counter-increment:s;padding:18px;border-radius:14px;background:var(--soft)}
+.steps li::before{content:counter(s);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--bg);font-weight:700;font-size:15px;margin-bottom:10px}
+.steps b{display:block;font-family:var(--serif);font-weight:500;font-size:20px;margin-bottom:4px}
+.steps span{font-size:15.5px;color:var(--mute)}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+.res{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,32px);margin-top:24px}
+.res figure{margin:0}
+.res .im{display:grid;gap:10px;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+.res img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top left;border-radius:12px;border:1px solid var(--line);background:var(--soft)}
+.res .im.pg img{aspect-ratio:373/440}
+.res h3{margin-top:14px}
+.res p{margin:6px 0 10px;font-size:16px;color:var(--mute)}
+@media(max-width:760px){.res{grid-template-columns:1fr}}
+@media(prefers-color-scheme:dark){.shot img,.res img{filter:brightness(.9)}}
+.cvl{list-style:none;padding:0;margin:20px 0 0;columns:2;column-gap:40px;max-width:980px}
+.cvl li{break-inside:avoid;padding:10px 0;border-top:1px solid var(--line);font-size:16.5px}
+@media(max-width:760px){.cvl{columns:1}}
+.contact .mail{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}
+.cpy{font:600 13px/1 var(--sans);border:1px solid var(--line);background:none;color:var(--mute);border-radius:999px;min-height:32px;padding:0 10px;cursor:pointer}
+.cpy:hover{color:var(--ink);border-color:var(--acc)}
+footer{border-top:1px solid var(--line);padding-block:26px;color:var(--mute);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
+footer .r{margin-left:auto}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:30}
+.toast.on{opacity:1;transform:translateX(-50%)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">Aller au contenu</a>
+<header><div class="wrap">
+<a class="home" href="index.html">Alexis Emanuelli</a><span class="tag" data-t="tag">Cours</span>
+<div class="lg" role="group" aria-label="Langue · Language · Idioma · Lingua"><button type="button" data-l="fr" lang="fr" aria-pressed="true">FR</button><button type="button" data-l="en" lang="en" aria-pressed="false">EN</button><button type="button" data-l="es" lang="es" aria-pressed="false">ES</button><button type="button" data-l="it" lang="it" aria-pressed="false">IT</button></div>
+</div></header>
+
+<main id="main">
+<section class="wrap hero">
+<div>
+<p class="kick" data-t="kick">Cours particuliers</p>
+<h1 data-t="h1">Cours de maths et d'anglais</h1>
+<p class="sub" data-t="sub">Du primaire au supérieur, à Paris et en visio.</p>
+<p class="intro" data-t="intro">J'enseigne les mathématiques depuis 2023 : tutorat et colles en classes préparatoires, cours particuliers, et accompagnement scolaire de collégiens à l'hôpital de jour de l'Institut Montsouris. Je pars de là où en est l'élève, puis on avance par petites étapes, avec des exercices corrigés qu'il peut refaire seul.</p>
+<div class="links"><a class="pill go mailto" href="mailto:alexis.emanuelli@psl.eu" data-t="write">Écrire</a><a class="pill" href="#tarifs" data-t="see">Voir les tarifs</a></div>
+</div>
+<figure class="shot"><img src="img/sites/fiches.jpg" alt="" width="640" height="400"><figcaption data-t="shotcap">Une feuille d'entraînement de Fiches de calcul, mon site d'exercices de maths : le corrigé est au dos.</figcaption></figure>
+</section>
+
+<section class="wrap band" aria-labelledby="h-offer">
+<h2 id="h-offer" data-t="h_offer">Ce que je propose</h2>
+<div class="cards" id="offer"></div>
+<p class="where" data-t="where">À domicile à Paris, ou en visio.</p>
+</section>
+
+<section class="wrap band" id="tarifs" aria-labelledby="h-rates">
+<h2 id="h-rates" data-t="h_rates">Tarifs</h2>
+<table class="rates" id="rates"></table>
+<div class="tax">
+<h3 data-t="tax_h">Cours à domicile : 50 % de crédit d'impôt</h3>
+<p data-t="tax_p"></p>
+<p data-t="tax_v"></p>
+<p class="lg-m" data-t="tax_m">Organisme déclaré Services à la personne.</p>
+</div>
+</section>
+
+<section class="wrap band" aria-labelledby="h-method">
+<h2 id="h-method" data-t="h_method">Ma façon de travailler</h2>
+<ol class="steps" id="steps"></ol>
+</section>
+
+<section class="wrap band" aria-labelledby="h-res">
+<h2 id="h-res" data-t="h_res">Ressources que j'ai créées</h2>
+<p class="lede" data-t="res_lede">Gratuites et en ligne : les élèves peuvent s'en servir entre les cours.</p>
+<div class="res" id="res"></div>
+</section>
+
+<section class="wrap band" aria-labelledby="h-cv">
+<h2 id="h-cv" data-t="h_cv">Parcours</h2>
+<ul class="cvl" id="cvl"></ul>
+</section>
+
+<section class="wrap band contact" aria-labelledby="h-contact">
+<h2 id="h-contact" data-t="h_contact">Prendre contact</h2>
+<p class="lede" data-t="contact">Écrivez-moi en quelques lignes : la matière, le niveau, vos disponibilités et le lieu (domicile ou visio).</p>
+<div class="links" style="margin-top:16px"><a class="pill go mailto" href="mailto:alexis.emanuelli@psl.eu" data-t="write">Écrire</a><span class="mail"><a href="mailto:alexis.emanuelli@psl.eu" class="mailto">alexis.emanuelli@psl.eu</a><button type="button" class="cpy" data-t="copy">Copier</button></span></div>
+</section>
+</main>
+
+<footer><div class="wrap">
+<a href="index.html" data-t="back">Retour au site</a>
+<a href="mailto:alexis.emanuelli@psl.eu" class="mailto">alexis.emanuelli@psl.eu</a>
+<span class="r">Paris</span>
+</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store = {get(k){ try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }};
+const PG = 'https://aemanuelli.github.io/', MAIL = 'alexis.emanuelli@psl.eu';
+
+/* ---------- Textes ---------- */
+const T = {
+fr: {
+ skip:'Aller au contenu', tag:'Cours', kick:'Cours particuliers', h1:"Cours de maths et d'anglais", sub:'Du primaire au supérieur, à Paris et en visio.',
+ intro:"J'enseigne les mathématiques depuis 2023 : tutorat et colles en classes préparatoires, cours particuliers, et accompagnement scolaire de collégiens à l'hôpital de jour de l'Institut Montsouris. Je pars de là où en est l'élève, puis on avance par petites étapes, avec des exercices corrigés qu'il peut refaire seul.",
+ write:'Écrire', see:'Voir les tarifs', shotcap:"Une feuille d'entraînement de Fiches de calcul, mon site d'exercices de maths : le corrigé est au dos.",
+ h_offer:'Ce que je propose', where:'À domicile à Paris, ou en visio.',
+ h_rates:'Tarifs', th_lvl:'Niveau', th_price:"Prix de l'heure", th_net:"À domicile, après crédit d'impôt",
+ tax_h:"Cours à domicile : 50 % de crédit d'impôt",
+ tax_p:"Grâce à ma déclaration de services à la personne, la moitié du prix des cours à domicile vous revient sous forme de crédit d'impôt, dans la limite du plafond annuel. Une heure de collège à 30 € vous coûte ainsi 15 €.",
+ tax_v:"Les cours en visio n'ouvrent pas droit au crédit d'impôt.", tax_m:'Organisme déclaré Services à la personne.',
+ h_method:'Ma façon de travailler', h_res:"Ressources que j'ai créées", res_lede:"Gratuites et en ligne : les élèves peuvent s'en servir entre les cours.",
+ h_cv:'Parcours', h_contact:'Prendre contact', contact:'Écrivez-moi en quelques lignes : la matière, le niveau, vos disponibilités et le lieu (domicile ou visio).',
+ copy:'Copier', copied:'Adresse copiée', copyno:'Copie refusée par le navigateur', back:'Retour au site', open:'Ouvrir', subj:'Cours particuliers',
+ title:"Cours de maths et d'anglais · Alexis Emanuelli"
+},
+en: {
+ skip:'Skip to content', tag:'Lessons', kick:'Private lessons', h1:'Maths and English lessons', sub:'From primary school to university, in Paris and online.',
+ intro:'I have taught mathematics since 2023: tutoring and oral examinations in preparatory classes, private lessons, and school support for middle-school pupils at the day hospital of the Institut Montsouris. I start from where the student is, then we move forward in small steps, with corrected exercises they can redo on their own.',
+ write:'Write to me', see:'See rates', shotcap:'A practice sheet from Fiches de calcul, my maths exercise site: the answers are on the back.',
+ h_offer:'What I offer', where:'At your home in Paris, or online.',
+ h_rates:'Rates', th_lvl:'Level', th_price:'Per hour', th_net:'At home, after tax credit',
+ tax_h:'Lessons at home: 50% tax credit (France)',
+ tax_p:'Because I am a registered personal-services provider, families who pay tax in France get half the price of lessons at home back as a tax credit, within the annual ceiling. An hour of middle-school maths at €30 thus costs €15.',
+ tax_v:'Online lessons do not qualify for the tax credit.', tax_m:'Organisme déclaré Services à la personne (registered personal-services provider).',
+ h_method:'How I work', h_res:'Resources I have made', res_lede:'Free and online: students can use them between lessons.',
+ h_cv:'Background', h_contact:'Get in touch', contact:'Write me a few lines: the subject, the level, your availability and the place (at home or online).',
+ copy:'Copy', copied:'Address copied', copyno:'The browser refused to copy', back:'Back to the site', open:'Open', subj:'Private lessons',
+ title:'Maths and English lessons · Alexis Emanuelli'
+},
+es: {
+ skip:'Ir al contenido', tag:'Clases', kick:'Clases particulares', h1:'Clases de matemáticas e inglés', sub:'De primaria a la universidad, en París y en línea.',
+ intro:'Enseño matemáticas desde 2023: tutorías y exámenes orales en clases preparatorias, clases particulares y acompañamiento escolar de estudiantes de secundaria en el hospital de día del Institut Montsouris. Parto de donde está el estudiante y avanzamos paso a paso, con ejercicios corregidos que puede volver a hacer solo.',
+ write:'Escríbeme', see:'Ver las tarifas', shotcap:'Una hoja de práctica de Fiches de calcul, mi sitio de ejercicios de matemáticas: las respuestas están al dorso.',
+ h_offer:'Lo que ofrezco', where:'A domicilio en París, o en línea.',
+ h_rates:'Tarifas', th_lvl:'Nivel', th_price:'Por hora', th_net:'A domicilio, tras el crédito fiscal',
+ tax_h:'Clases a domicilio: 50 % de crédito fiscal (Francia)',
+ tax_p:'Como estoy declarado como proveedor de servicios a la persona, las familias que pagan impuestos en Francia recuperan la mitad del precio de las clases a domicilio como crédito fiscal, dentro del límite anual. Una hora de secundaria a 30 € cuesta así 15 €.',
+ tax_v:'Las clases en línea no dan derecho al crédito fiscal.', tax_m:'Organisme déclaré Services à la personne (proveedor declarado de servicios a la persona).',
+ h_method:'Cómo trabajo', h_res:'Recursos que creé', res_lede:'Gratuitos y en línea: los estudiantes pueden usarlos entre clases.',
+ h_cv:'Trayectoria', h_contact:'Contacto', contact:'Escríbeme unas líneas: la materia, el nivel, tu disponibilidad y el lugar (a domicilio o en línea).',
+ copy:'Copiar', copied:'Dirección copiada', copyno:'El navegador no permitió copiar', back:'Volver al sitio', open:'Abrir', subj:'Clases particulares',
+ title:'Clases de matemáticas e inglés · Alexis Emanuelli'
+},
+it: {
+ skip:'Vai al contenuto', tag:'Lezioni', kick:'Lezioni private', h1:"Lezioni di matematica e d'inglese", sub:"Dalle elementari all'università, a Parigi e online.",
+ intro:"Insegno matematica dal 2023: tutoraggio e interrogazioni orali nelle classi preparatorie, lezioni private e sostegno scolastico a ragazzi delle medie nel day hospital dell'Institut Montsouris. Parto da dove si trova lo studente, poi andiamo avanti a piccoli passi, con esercizi corretti che può rifare da solo.",
+ write:'Scrivimi', see:'Vedi le tariffe', shotcap:'Una scheda di esercizi di Fiches de calcul, il mio sito di matematica: le soluzioni sono sul retro.',
+ h_offer:'Cosa propongo', where:'A domicilio a Parigi, oppure online.',
+ h_rates:'Tariffe', th_lvl:'Livello', th_price:"All'ora", th_net:"A domicilio, dopo il credito d'imposta",
+ tax_h:"Lezioni a domicilio: 50% di credito d'imposta (Francia)",
+ tax_p:"Poiché sono un fornitore dichiarato di servizi alla persona, le famiglie che pagano le tasse in Francia recuperano metà del prezzo delle lezioni a domicilio come credito d'imposta, entro il tetto annuale. Un'ora di scuola media a 30 € costa quindi 15 €.",
+ tax_v:"Le lezioni online non danno diritto al credito d'imposta.", tax_m:'Organisme déclaré Services à la personne (fornitore dichiarato di servizi alla persona).',
+ h_method:'Come lavoro', h_res:'Risorse che ho creato', res_lede:"Gratuite e online: gli studenti possono usarle tra una lezione e l'altra.",
+ h_cv:'Percorso', h_contact:'Contatti', contact:'Scrivimi due righe: la materia, il livello, le tue disponibilità e il luogo (a domicilio o online).',
+ copy:'Copia', copied:'Indirizzo copiato', copyno:'Il browser non ha permesso la copia', back:'Torna al sito', open:'Apri', subj:'Lezioni private',
+ title:"Lezioni di matematica e d'inglese · Alexis Emanuelli"
+}};
+
+const LANGS = ['fr', 'en', 'es', 'it'];
+const qLang = (() => { try { return new URLSearchParams(location.search).get('lang'); } catch (e) { return null; } })();
+const navLang = (navigator.language || 'fr').toLowerCase().slice(0, 2);
+let LG = LANGS.includes(qLang) ? qLang : LANGS.includes(store.get('lang')) ? store.get('lang') : LANGS.includes(navLang) ? navLang : 'en';
+if (LANGS.includes(qLang)) store.set('lang', qLang);
+const t = k => (k in T[LG] ? T[LG] : k in T.en ? T.en : T.fr)[k];
+const pick = o => (o && typeof o === 'object' && 'fr' in o) ? (o[LG] ?? o.en ?? o.fr) : o;
+
+/* ---------- Contenu ---------- */
+const offer = [
+ [{fr:'Maths', en:'Maths', es:'Matemáticas', it:'Matematica'}, {fr:'Du primaire à la licence, avec la première année de prépa (pas la deuxième). Brevet, bac, contrôles.', en:"From primary school to a bachelor's degree, including the first year of preparatory classes (not the second). Exams and tests.", es:'De primaria a la licenciatura, incluido el primer año de clases preparatorias (no el segundo). Exámenes y pruebas.', it:'Dalle elementari alla laurea triennale, compreso il primo anno di classi preparatorie (non il secondo). Esami e verifiche.'}],
+ [{fr:'Anglais', en:'English', es:'Inglés', it:'Inglese'}, {fr:"Du primaire au supérieur, à l'écrit comme à l'oral.", en:'From primary school to university, written and spoken.', es:'De primaria a la universidad, por escrito y en forma oral.', it:"Dalle elementari all'università, scritto e orale."}],
+ [{fr:'Stages intensifs', en:'Intensive courses', es:'Cursos intensivos', it:'Corsi intensivi'}, {fr:'Pendant les vacances, quelques séances rapprochées pour reprendre un chapitre ou préparer un examen.', en:'During the school holidays, a few close-together sessions to go back over a chapter or prepare for an exam.', es:'Durante las vacaciones, algunas sesiones seguidas para repasar un tema o preparar un examen.', it:'Durante le vacanze, alcune lezioni ravvicinate per riprendere un argomento o preparare un esame.'}],
+ [{fr:'Petits groupes en visio', en:'Small online groups', es:'Grupos pequeños en línea', it:'Piccoli gruppi online'}, {fr:'Quelques élèves du même niveau, en ligne.', en:'A few students of the same level, online.', es:'Algunos estudiantes del mismo nivel, en línea.', it:'Pochi studenti dello stesso livello, online.'}]
+];
+/* Tarifs provisoires : modifier ici (prix et prix après crédit d'impôt). */
+const rates = [
+ [{fr:'Primaire et collège', en:'Primary and middle school', es:'Primaria y secundaria', it:'Elementari e medie'}, {fr:'30 €', en:'€30', es:'30 €', it:'30 €'}, {fr:'15 €', en:'€15', es:'15 €', it:'15 €'}],
+ [{fr:'Lycée', en:'High school', es:'Bachillerato', it:'Liceo'}, {fr:'35 €', en:'€35', es:'35 €', it:'35 €'}, {fr:'17,50 €', en:'€17.50', es:'17,50 €', it:'17,50 €'}],
+ [{fr:'Prépa et supérieur', en:'Preparatory classes and university', es:'Clases preparatorias y universidad', it:'Classi preparatorie e università'}, {fr:'45 €', en:'€45', es:'45 €', it:'45 €'}, {fr:'22,50 €', en:'€22.50', es:'22,50 €', it:'22,50 €'}],
+ [{fr:'Anglais', en:'English', es:'Inglés', it:'Inglese'}, {fr:'Mêmes tarifs, selon le niveau', en:'Same rates, by level', es:'Mismas tarifas, según el nivel', it:'Stesse tariffe, secondo il livello'}],
+ [{fr:'Stages intensifs', en:'Intensive courses', es:'Cursos intensivos', it:'Corsi intensivi'}, {fr:'Sur devis', en:'On request', es:'A consultar', it:'Su richiesta'}],
+ [{fr:'Petits groupes en visio', en:'Small online groups', es:'Grupos pequeños en línea', it:'Piccoli gruppi online'}, {fr:'Sur devis', en:'On request', es:'A consultar', it:'Su richiesta'}]
+];
+const steps = [
+ [{fr:'Un point de départ précis', en:'A precise starting point', es:'Un punto de partida claro', it:'Un punto di partenza preciso'}, {fr:'Un court test de niveau, en ligne et gratuit, pour savoir par où commencer.', en:'A short level test, online and free, to know where to begin.', es:'Una prueba de nivel corta, en línea y gratuita, para saber por dónde empezar.', it:'Un breve test di livello, online e gratuito, per capire da dove cominciare.'}],
+ [{fr:"De l'entraînement entre les séances", en:'Practice between lessons', es:'Práctica entre clases', it:"Esercitarsi tra una lezione e l'altra"}, {fr:"Des fiches à imprimer, corrigées au dos, et un parcours en ligne qui suit le niveau de l'élève.", en:"Printable sheets with the answers on the back, and an online path that follows the student's level.", es:'Fichas para imprimir con las respuestas al dorso y un recorrido en línea que sigue el nivel del estudiante.', it:'Schede da stampare con le soluzioni sul retro e un percorso online che segue il livello dello studente.'}],
+ [{fr:'Revenir sur ce qui est appris', en:'Coming back to what was learnt', es:'Volver a lo aprendido', it:'Tornare su ciò che si è imparato'}, {fr:"Les notions travaillées reviennent quelques jours, puis quelques semaines plus tard, pour qu'elles tiennent.", en:'The topics we worked on come back a few days, then a few weeks later, so that they stick.', es:'Los temas trabajados vuelven unos días y luego unas semanas después, para que se queden.', it:'Gli argomenti studiati ritornano qualche giorno, poi qualche settimana dopo, perché restino.'}]
+];
+const res = [
+ [['img/sites/fiches.jpg'], 'Fiches de calcul', {fr:"Mon site d'exercices de maths : fiches à imprimer avec le corrigé au dos, test de niveau, parcours en ligne et brevets blancs. Gratuit, sans publicité et sans compte.", en:'My maths exercise site: printable sheets with the answers on the back, a level test, an online path and mock exams. Free, no ads, no account (in French).', es:'Mi sitio de ejercicios de matemáticas: fichas para imprimir con las respuestas al dorso, prueba de nivel, recorrido en línea y simulacros de examen. Gratis, sin publicidad y sin cuenta (en francés).', it:'Il mio sito di esercizi di matematica: schede da stampare con le soluzioni sul retro, test di livello, percorso online e simulazioni d\'esame. Gratuito, senza pubblicità e senza account (in francese).'},
+  [['open', PG + 'fiches-de-calcul/']]],
+ [['img/cours/equations.jpg', 'img/cours/nombres.jpg'], {fr:'Fiches de cours', en:'Course sheets', es:'Fichas de clase', it:'Schede di teoria'}, {fr:'Deux fiches de cours écrites pour mes élèves de collège.', en:'Two course sheets written for my middle-school pupils (in French).', es:'Dos fichas de clase escritas para mis estudiantes de secundaria (en francés).', it:'Due schede di teoria scritte per i miei studenti delle medie (in francese).'},
+  [[{fr:'Parenthèses, calcul littéral et équations', en:'Brackets, algebra and equations', es:'Paréntesis, cálculo literal y ecuaciones', it:'Parentesi, calcolo letterale ed equazioni'}, PG + 'fiches-de-calcul/cours/parentheses-calcul-litteral-equations.pdf'], [{fr:'Ensembles de nombres et fractions', en:'Number sets and fractions', es:'Conjuntos de números y fracciones', it:'Insiemi numerici e frazioni'}, PG + 'fiches-de-calcul/cours/ensembles-de-nombres-et-fractions.pdf']]],
+ [['img/sites/ateliers.jpg'], {fr:'Ateliers scientifiques', en:'Science workshops', es:'Talleres de ciencias', it:'Laboratori scientifici'}, {fr:"Des ateliers d'une heure pour des collégiens, avec le déroulé et le matériel de chaque séance.", en:'One-hour workshops for middle-school pupils, with the plan and materials of each session (in French).', es:'Talleres de una hora para estudiantes de secundaria, con el desarrollo y el material de cada sesión (en francés).', it:'Laboratori di un\'ora per ragazzi delle medie, con lo svolgimento e il materiale di ogni incontro (in francese).'},
+  [['open', PG + 'ateliers-science/']]],
+ [['img/sites/prosto.jpg'], {fr:'Sites de révision', en:'Revision sites', es:'Sitios de repaso', it:'Siti di ripasso'}, {fr:'Faits pour mes propres révisions, en processus stochastiques et en russe : répétition espacée et exercices générés.', en:'Made for my own revision, in stochastic processes and Russian: spaced repetition and generated exercises.', es:'Hechos para mis propios repasos, en procesos estocásticos y en ruso: repetición espaciada y ejercicios generados.', it:'Fatti per i miei ripassi, in processi stocastici e in russo: ripetizione dilazionata ed esercizi generati.'},
+  [[{fr:'Processus stochastiques', en:'Stochastic processes', es:'Procesos estocásticos', it:'Processi stocastici'}, PG + 'prosto/'], [{fr:'Russe A2', en:'Russian A2', es:'Ruso A2', it:'Russo A2'}, PG + 'revisions-russe-a2/']]]
+];
+const cvl = [
+ {fr:'Licence de mathématiques fondamentales, Université PSL (2e sur 47)', en:'B.Sc. in fundamental mathematics, PSL University (ranked 2nd of 47)', es:'Licenciatura en matemáticas puras, Université PSL (2.º de 47)', it:'Laurea triennale in matematica pura, Université PSL (2° su 47)'},
+ {fr:'Master de sciences cognitives (CogMaster, ENS-PSL), mention Très bien', en:'M.Sc. in cognitive science (CogMaster, ENS-PSL), highest honors', es:'Maestría en ciencias cognitivas (CogMaster, ENS-PSL), mención Très bien', it:'Laurea magistrale in scienze cognitive (CogMaster, ENS-PSL), menzione Très bien'},
+ {fr:'Baccalauréat scientifique, lycée Louis-le-Grand, mention Très bien', en:'Baccalauréat (scientific track), Lycée Louis-le-Grand, highest honors', es:'Bachillerato científico (Baccalauréat), liceo Louis-le-Grand, mención Très bien', it:'Maturità scientifica (Baccalauréat), liceo Louis-le-Grand, menzione Très bien'},
+ {fr:'Colleur en classes préparatoires, IPESUP et lycée Jacques-Decour (2025-2026)', en:'Oral examiner (colleur) in preparatory classes, IPESUP and Lycée Jacques Decour (2025–2026)', es:'Examinador oral (colleur) en clases preparatorias, IPESUP y liceo Jacques-Decour (2025-2026)', it:'Esaminatore orale (colleur) nelle classi preparatorie, IPESUP e liceo Jacques-Decour (2025-2026)'},
+ {fr:'Tuteur de mathématiques à IPESUP, depuis 2023', en:'Mathematics tutor at IPESUP, since 2023', es:'Tutor de matemáticas en IPESUP, desde 2023', it:'Tutor di matematica a IPESUP, dal 2023'},
+ {fr:"Enseignant médiateur à Trait d'Union, hôpital de jour de l'Institut Montsouris, depuis 2026", en:"Mediation teacher at Trait d'Union, day hospital of the Institut Montsouris, since 2026", es:"Docente mediador en Trait d'Union, hospital de día del Institut Montsouris, desde 2026", it:"Docente mediatore a Trait d'Union, day hospital dell'Institut Montsouris, dal 2026"},
+ {fr:'Français et italien (langues maternelles), anglais et espagnol (courant)', en:'French and Italian (native), English and Spanish (fluent)', es:'Francés e italiano (lenguas maternas), inglés y español (fluidos)', it:'Francese e italiano (madrelingua), inglese e spagnolo (fluenti)'}
+];
+
+/* ---------- Rendu ---------- */
+function render(){
+ $('#offer').innerHTML = offer.map(([h, d]) => `<div><b>${esc(pick(h))}</b><span>${esc(pick(d))}</span></div>`).join('');
+ $('#rates').innerHTML = `<thead><tr><th>${t('th_lvl')}</th><th>${t('th_price')}</th><th>${t('th_net')}</th></tr></thead><tbody>` +
+  rates.map(([l, p, n]) => n ? `<tr><td>${esc(pick(l))}</td><td>${esc(pick(p))}</td><td>${esc(pick(n))}</td></tr>` : `<tr><td>${esc(pick(l))}</td><td colspan="2">${esc(pick(p))}</td></tr>`).join('') + '</tbody>';
+ $('#steps').innerHTML = steps.map(([h, d]) => `<li><b>${esc(pick(h))}</b><span>${esc(pick(d))}</span></li>`).join('');
+ $('#res').innerHTML = res.map(([im, h, d, ls]) => `<figure><div class="im${im.length > 1 ? ' pg' : ''}">${im.map(u => `<img src="${u}" alt="" loading="lazy" width="640" height="400">`).join('')}</div><h3>${esc(pick(h))}</h3><p>${esc(pick(d))}</p><div class="links">${ls.map(([lab, u]) => `<a class="pill" href="${u}">${esc(lab === 'open' ? t('open') : pick(lab))}</a>`).join('')}</div></figure>`).join('');
+ $('#cvl').innerHTML = cvl.map(x => `<li>${esc(pick(x))}</li>`).join('');
+}
+function applyLang(){
+ document.documentElement.lang = LG;
+ document.title = t('title');
+ $$('[data-t]').forEach(el => { const v = t(el.dataset.t); if (typeof v === 'string') el.textContent = v; });
+ $$('.lg button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === LG)));
+ $$('a.mailto').forEach(a => a.href = `mailto:${MAIL}?subject=${encodeURIComponent(t('subj'))}`);
+ render();
+}
+$$('.lg button').forEach(b => b.addEventListener('click', () => {
+ if (LG === b.dataset.l) return; LG = b.dataset.l; store.set('lang', LG);
+ try { const u = new URL(location.href); u.searchParams.set('lang', LG); history.replaceState(history.state, '', u); } catch (e) {}
+ applyLang();
+}));
+let toastT;
+function toast(msg){ const el = $('#toast'); el.textContent = msg; el.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove('on'), 1800); }
+$$('.cpy').forEach(b => b.addEventListener('click', async () => { try { await navigator.clipboard.writeText(MAIL); toast(t('copied')); } catch (e) { toast(t('copyno')); } }));
+applyLang();
+}
+</script>
+</body>
+</html>

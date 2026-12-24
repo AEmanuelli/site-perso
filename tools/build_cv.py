@@ -1,6 +1,6 @@
 """Construit le CV PDF (une page) à partir de data/cv.json.
 
-    python3 tools/build_cv.py                 # cv/CV-Alexis-Emanuelli-EN.pdf et -FR.pdf
+    python3 tools/build_cv.py                 # cv/CV-Alexis-Emanuelli-EN.pdf, -FR.pdf, -ES.pdf et -IT.pdf
     python3 tools/build_cv.py --phone "+33 …" --out /tmp/cv   # version personnelle avec téléphone
 
 Dépendances : reportlab, pypdf ; polices Carlito (fonts-crosextra-carlito) ; rsvg-convert pour les icônes.
@@ -97,8 +97,8 @@ def build(data, lang, out, phone=None, photo=None):
     for sid in data["order"]["default"]:
         H(sec_title[sid])
         if sid == "comp":
-            entry("Techniques" if lang == "fr" else "Technical", " · ".join(s[0] for s in data["skills"][lang]).replace("&", "&amp;"))
-            entry("Langues" if lang == "fr" else "Languages", data["languages"][lang])
+            entry(L["tech"], " · ".join(s[0] for s in data["skills"][lang]).replace("&", "&amp;"))
+            entry(L["langs"], data["languages"][lang])
             continue
         for it in items.get(sid, []):
             if it.get("core"):
@@ -119,7 +119,7 @@ if __name__ == "__main__":
     a = ap.parse_args()
     data = json.load(open(os.path.join(ROOT, "data", "cv.json"), encoding="utf-8"))
     os.makedirs(a.out, exist_ok=True)
-    for lang in ("en", "fr"):
+    for lang in ("en", "fr", "es", "it"):
         out = os.path.join(a.out, f"CV-Alexis-Emanuelli-{lang.upper()}.pdf")
         n = build(data, lang, out, a.phone, a.photo)
         print(out, n, "page(s)")

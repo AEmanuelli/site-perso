@@ -12,13 +12,37 @@
    "site": "Site",
    "github": "GitHub",
    "portfolio": "Portfolio artistique",
-   "open": "Open source"
+   "open": "Open source",
+   "tech": "Techniques",
+   "langs": "Langues",
+   "tailored": "sur-mesure"
   },
   "en": {
    "site": "Website",
    "github": "GitHub",
    "portfolio": "Artistic portfolio",
-   "open": "Open source"
+   "open": "Open source",
+   "tech": "Technical",
+   "langs": "Languages",
+   "tailored": "tailored"
+  },
+  "es": {
+   "site": "Sitio web",
+   "github": "GitHub",
+   "portfolio": "Portafolio artístico",
+   "open": "Código abierto",
+   "tech": "Técnicas",
+   "langs": "Idiomas",
+   "tailored": "a-medida"
+  },
+  "it": {
+   "site": "Sito web",
+   "github": "GitHub",
+   "portfolio": "Portfolio artistico",
+   "open": "Open source",
+   "tech": "Tecniche",
+   "langs": "Lingue",
+   "tailored": "su-misura"
   }
  },
  "profiles": {
@@ -62,8 +86,36 @@
     "transformer",
     "logiciel",
     "software",
-    "code"
-   ]
+    "code",
+    "aprendizaje automático",
+    "aprendizaje profundo",
+    "inteligencia artificial",
+    "datos",
+    "modelo",
+    "modelos",
+    "redes neuronales",
+    "algoritmo",
+    "ingeniero",
+    "ingeniera",
+    "desarrollador",
+    "desarrolladora",
+    "estadística",
+    "visión por computadora",
+    "apprendimento automatico",
+    "apprendimento profondo",
+    "intelligenza artificiale",
+    "dati",
+    "modello",
+    "modelli",
+    "reti neurali",
+    "ingegnere",
+    "sviluppatore",
+    "sviluppatrice",
+    "statistica",
+    "visione artificiale"
+   ],
+   "es": "IA y datos",
+   "it": "IA e dati"
   },
   "bio": {
    "fr": "Bioacoustique",
@@ -100,8 +152,60 @@
     "vocalisation",
     "vocalization",
     "terrain",
-    "fieldwork"
-   ]
+    "fieldwork",
+    "bioacústica",
+    "acústica",
+    "sonido",
+    "sonidos",
+    "señal",
+    "señales",
+    "animales",
+    "delfín",
+    "delfines",
+    "cetáceos",
+    "océano",
+    "biodiversidad",
+    "grabación",
+    "grabaciones",
+    "ecología",
+    "hidrófono",
+    "aves",
+    "vocalización",
+    "vocalizaciones",
+    "trabajo de campo",
+    "mamíferos marinos",
+    "suono",
+    "suoni",
+    "segnale",
+    "segnali",
+    "animali",
+    "delfino",
+    "delfini",
+    "cetacei",
+    "oceano",
+    "biodiversità",
+    "registrazioni audio",
+    "registrazioni acustiche",
+    "idrofono",
+    "uccelli",
+    "vocalizzazioni",
+    "lavoro sul campo",
+    "mammiferi marini",
+    "biologie",
+    "biologistes",
+    "biology",
+    "biologists",
+    "biología",
+    "biólogos",
+    "biologia",
+    "biologi",
+    "marina",
+    "marino",
+    "marini",
+    "marine biology"
+   ],
+   "es": "Bioacústica",
+   "it": "Bioacustica"
   },
   "cog": {
    "fr": "Sciences cognitives",
@@ -140,8 +244,41 @@
     "laboratory",
     "lab",
     "recherche",
-    "research"
-   ]
+    "research",
+    "cognitiva",
+    "cognitivas",
+    "cerebro",
+    "neurociencia",
+    "neurociencias",
+    "psicología",
+    "percepción",
+    "conciencia",
+    "comportamiento",
+    "atención",
+    "emoción",
+    "emociones",
+    "voz",
+    "memoria",
+    "multisensorial",
+    "laboratorio",
+    "de investigación",
+    "investigación científica",
+    "cervello",
+    "neuroscienze",
+    "psicologia",
+    "percezione",
+    "coscienza",
+    "comportamento",
+    "attenzione",
+    "emozione",
+    "emozioni",
+    "voce",
+    "multisensoriale",
+    "di ricerca",
+    "ricerca scientifica"
+   ],
+   "es": "Ciencias cognitivas",
+   "it": "Scienze cognitive"
   },
   "maths": {
    "fr": "Mathématiques",
@@ -164,8 +301,32 @@
     "algèbre",
     "algebra",
     "géométrie",
-    "geometry"
-   ]
+    "geometry",
+    "matemáticas",
+    "matemática",
+    "probabilidad",
+    "probabilidades",
+    "estadística",
+    "modelización",
+    "cuantitativo",
+    "cuantitativa",
+    "ecuaciones",
+    "cálculo",
+    "álgebra",
+    "geometría",
+    "matematica",
+    "matematiche",
+    "probabilità",
+    "statistica",
+    "modellizzazione",
+    "quantitativo",
+    "quantitativa",
+    "equazioni",
+    "calcolo",
+    "geometria"
+   ],
+   "es": "Matemáticas",
+   "it": "Matematica"
   },
   "ens": {
    "fr": "Enseignement",
@@ -205,8 +366,56 @@
     "soutien",
     "accompagnement",
     "classe",
-    "classroom"
-   ]
+    "classroom",
+    "docente",
+    "docentes",
+    "enseñanza",
+    "profesor",
+    "profesora",
+    "tutoría",
+    "clases",
+    "alumnos",
+    "alumnas",
+    "pedagogía",
+    "pedagógico",
+    "educación",
+    "escuela",
+    "colegio",
+    "secundaria",
+    "liceo",
+    "mediación",
+    "mediador",
+    "mediadora",
+    "taller",
+    "talleres",
+    "jóvenes",
+    "niños",
+    "apoyo escolar",
+    "aula",
+    "insegnante",
+    "insegnamento",
+    "professore",
+    "professoressa",
+    "tutoraggio",
+    "lezioni",
+    "alunni",
+    "studenti",
+    "didattica",
+    "didattico",
+    "educazione",
+    "scuola",
+    "mediazione",
+    "mediatore",
+    "mediatrice",
+    "laboratori didattici",
+    "giovani",
+    "bambini",
+    "ragazzi",
+    "sostegno scolastico",
+    "classi"
+   ],
+   "es": "Docencia",
+   "it": "Didattica"
   },
   "scene": {
    "fr": "Scène",
@@ -244,75 +453,134 @@
     "performance",
     "figuration",
     "cinéma",
-    "musical"
-   ]
+    "musical",
+    "actriz",
+    "teatro",
+    "teatral",
+    "escena",
+    "escenario",
+    "rodaje",
+    "película",
+    "cine",
+    "canto",
+    "cantante",
+    "danza",
+    "audición",
+    "improvisación",
+    "artístico",
+    "artística",
+    "artes escénicas",
+    "attore",
+    "attrice",
+    "teatrale",
+    "scena",
+    "palcoscenico",
+    "spettacolo",
+    "spettacoli",
+    "riprese",
+    "audizione",
+    "improvvisazione",
+    "artistico",
+    "artistica",
+    "arti sceniche"
+   ],
+   "es": "Artes escénicas",
+   "it": "Arti sceniche"
   }
  },
  "summaries": {
   "default": {
    "fr": "Chercheur en sciences cognitives et comédien en formation : apprentissage automatique appliqué au son, voix, spectacle vivant.",
-   "en": "Cognitive scientist and theatre student working at the crossroads of audio machine learning, voice and live performance."
+   "en": "Cognitive scientist and theatre student working at the crossroads of audio machine learning, voice and live performance.",
+   "es": "Investigador en ciencias cognitivas y actor en formación: aprendizaje automático, sonido, voz y escena.",
+   "it": "Ricercatore in scienze cognitive e attore in formazione: machine learning, suono, voce, spettacolo dal vivo."
   },
   "ia": {
    "fr": "Chercheur en sciences cognitives formé à l'apprentissage profond : classification audio, modèles multimodaux, représentations auto-supervisées. Co-auteur d'un article spotlight à NeurIPS 2026.",
-   "en": "Cognitive scientist trained in deep learning: audio classification, multimodal models, self-supervised representations. Co-author of a NeurIPS 2026 spotlight paper."
+   "en": "Cognitive scientist trained in deep learning: audio classification, multimodal models, self-supervised representations. Co-author of a NeurIPS 2026 spotlight paper.",
+   "es": "Investigador en ciencias cognitivas formado en aprendizaje profundo: clasificación de audio, modelos multimodales, representaciones autosupervisadas. Coautor de un artículo spotlight en NeurIPS 2026.",
+   "it": "Ricercatore in scienze cognitive con una formazione in deep learning: classificazione audio, modelli multimodali, rappresentazioni auto-supervisionate. Coautore di un articolo spotlight a NeurIPS 2026."
   },
   "bio": {
    "fr": "Bioacoustique computationnelle : détection de vocalisations de dauphins par réseaux convolutifs, systèmes d'enregistrement de terrain, grands jeux de données longitudinaux (OpenWhistle, NeurIPS 2026, spotlight).",
-   "en": "Computational bioacoustics: CNN detection of dolphin vocalizations, field recording systems, large longitudinal datasets (OpenWhistle, NeurIPS 2026 spotlight)."
+   "en": "Computational bioacoustics: CNN detection of dolphin vocalizations, field recording systems, large longitudinal datasets (OpenWhistle, NeurIPS 2026 spotlight).",
+   "es": "Bioacústica computacional: detección de vocalizaciones de delfines con redes convolucionales, sistemas de grabación de campo, grandes conjuntos de datos longitudinales (OpenWhistle, NeurIPS 2026, spotlight).",
+   "it": "Bioacustica computazionale: rilevamento delle vocalizzazioni dei delfini con reti convoluzionali, sistemi di registrazione sul campo, grandi dataset longitudinali (OpenWhistle, NeurIPS 2026, spotlight)."
   },
   "cog": {
    "fr": "Chercheur en sciences cognitives (CogMaster, ENS-PSL) : intégration multisensorielle, modèles d'apprentissage, voix. Six stages de recherche, dont un mémoire au CERCO.",
-   "en": "Cognitive scientist (CogMaster, ENS-PSL): multisensory integration, learning models, voice. Six research internships, including a Master's thesis at CERCO."
+   "en": "Cognitive scientist (CogMaster, ENS-PSL): multisensory integration, learning models, voice. Six research internships, including a Master's thesis at CERCO.",
+   "es": "Investigador en ciencias cognitivas (CogMaster, ENS-PSL): integración multisensorial, modelos de aprendizaje, voz. Seis pasantías de investigación, incluida una tesis de maestría en el CERCO.",
+   "it": "Ricercatore in scienze cognitive (CogMaster, ENS-PSL): integrazione multisensoriale, modelli di apprendimento, voce. Sei tirocini di ricerca, tra cui una tesi magistrale al CERCO."
   },
   "maths": {
    "fr": "Licence de mathématiques fondamentales (PSL, 2e sur 47) et master de sciences cognitives ; enseigne les mathématiques du collège aux classes préparatoires.",
-   "en": "B.Sc. in fundamental mathematics (PSL, 2nd of 47) and M.Sc. in cognitive science; teaches mathematics from middle school to preparatory classes."
+   "en": "B.Sc. in fundamental mathematics (PSL, 2nd of 47) and M.Sc. in cognitive science; teaches mathematics from middle school to preparatory classes.",
+   "es": "Licenciatura en matemáticas puras (PSL, 2.º de 47) y maestría en ciencias cognitivas; enseña matemáticas desde la secundaria hasta las clases preparatorias.",
+   "it": "Laurea triennale in matematica pura (PSL, 2° su 47) e laurea magistrale in scienze cognitive; insegna matematica dalla scuola media alle classi preparatorie."
   },
   "ens": {
    "fr": "Enseignant de mathématiques et médiateur, du collège aux classes préparatoires ; conçoit des ateliers scientifiques et des outils pédagogiques en ligne.",
-   "en": "Mathematics teacher and mediator, from middle school to preparatory classes; designs hands-on science workshops and online learning tools."
+   "en": "Mathematics teacher and mediator, from middle school to preparatory classes; designs hands-on science workshops and online learning tools.",
+   "es": "Profesor de matemáticas y mediador, desde la secundaria hasta las clases preparatorias; diseña talleres de ciencias y herramientas educativas en línea.",
+   "it": "Insegnante di matematica e mediatore, dalla scuola media alle classi preparatorie; progetta laboratori scientifici e strumenti didattici online."
   },
   "scene": {
    "fr": "Comédien en formation au conservatoire W. A. Mozart (Paris), avec chant et danse ; quatre spectacles en 2026.",
-   "en": "Actor in training at the Conservatoire W. A. Mozart (Paris), with singing and dance; four stage productions in 2026."
+   "en": "Actor in training at the Conservatoire W. A. Mozart (Paris), with singing and dance; four stage productions in 2026.",
+   "es": "Actor en formación en el Conservatoire W. A. Mozart (París), con canto y danza; cuatro espectáculos en 2026.",
+   "it": "Attore in formazione al Conservatoire W. A. Mozart (Parigi), con canto e danza; quattro spettacoli nel 2026."
   }
  },
  "sections": [
   {
    "id": "pub",
    "fr": "Publications",
-   "en": "Publications"
+   "en": "Publications",
+   "es": "Publicaciones",
+   "it": "Pubblicazioni"
   },
   {
    "id": "rech",
    "fr": "Expérience de recherche",
-   "en": "Research experience"
+   "en": "Research experience",
+   "es": "Experiencia en investigación",
+   "it": "Esperienza di ricerca"
   },
   {
    "id": "proj",
    "fr": "Projets open source",
-   "en": "Open-source projects"
+   "en": "Open-source projects",
+   "es": "Proyectos de código abierto",
+   "it": "Progetti open source"
   },
   {
    "id": "scene",
    "fr": "Scène et création",
-   "en": "Performance and creation"
+   "en": "Performance and creation",
+   "es": "Escena y creación",
+   "it": "Scena e creazione"
   },
   {
    "id": "ens",
    "fr": "Enseignement et médiation",
-   "en": "Teaching and mediation"
+   "en": "Teaching and mediation",
+   "es": "Docencia y mediación",
+   "it": "Insegnamento e mediazione"
   },
   {
    "id": "form",
    "fr": "Formation",
-   "en": "Education"
+   "en": "Education",
+   "es": "Formación",
+   "it": "Formazione"
   },
   {
    "id": "comp",
    "fr": "Compétences",
-   "en": "Skills"
+   "en": "Skills",
+   "es": "Competencias",
+   "it": "Competenze"
   }
  ],
  "order": {
@@ -384,7 +652,9 @@
    "sec": "pub",
    "date": {
     "fr": "2026",
-    "en": "2026"
+    "en": "2026",
+    "es": "2026",
+    "it": "2026"
    },
    "fr": "<b>OpenWhistle: A Large-Scale Longitudinal Dataset and Benchmark of Bottlenose Dolphin Vocalizations.</b> Mustun F., Semenzin C., Dessì R., Robin Guerrero P., Orhan P., <b>Emanuelli A.</b>, Rossi E., Lakretz Y., de Polavieja G., Sumbre G. <b>NeurIPS 2026 (spotlight)</b>, Evaluations and Datasets track. arXiv:2609.34839.",
    "en": "<b>OpenWhistle: A Large-Scale Longitudinal Dataset and Benchmark of Bottlenose Dolphin Vocalizations.</b> Mustun F., Semenzin C., Dessì R., Robin Guerrero P., Orhan P., <b>Emanuelli A.</b>, Rossi E., Lakretz Y., de Polavieja G., Sumbre G. <b>NeurIPS 2026 (spotlight)</b>, Evaluations and Datasets track. arXiv:2609.34839.",
@@ -394,14 +664,22 @@
     "ia": 1,
     "cog": 0.5
    },
-   "core": true
+   "core": true,
+   "es": "<b>OpenWhistle: A Large-Scale Longitudinal Dataset and Benchmark of Bottlenose Dolphin Vocalizations.</b> Mustun F., Semenzin C., Dessì R., Robin Guerrero P., Orhan P., <b>Emanuelli A.</b>, Rossi E., Lakretz Y., de Polavieja G., Sumbre G. <b>NeurIPS 2026 (spotlight)</b>, Evaluations and Datasets track. arXiv:2609.34839.",
+   "it": "<b>OpenWhistle: A Large-Scale Longitudinal Dataset and Benchmark of Bottlenose Dolphin Vocalizations.</b> Mustun F., Semenzin C., Dessì R., Robin Guerrero P., Orhan P., <b>Emanuelli A.</b>, Rossi E., Lakretz Y., de Polavieja G., Sumbre G. <b>NeurIPS 2026 (spotlight)</b>, Evaluations and Datasets track. arXiv:2609.34839.",
+   "tx": {
+    "es": "conjunto de datos bioacústica delfines silbidos autosupervisado aprendizaje profundo",
+    "it": "dataset bioacustica delfini fischi auto-supervisionato deep learning"
+   }
   },
   {
    "id": "dolph2vec",
    "sec": "pub",
    "date": {
     "fr": "2026",
-    "en": "2026"
+    "en": "2026",
+    "es": "2026",
+    "it": "2026"
    },
    "fr": "<b>Dolph2Vec: Self-Supervised Representations of Dolphin Vocalizations.</b> Semenzin C., Mustun F., Dessì R., Orhan P., <b>Emanuelli A.</b>, Lakretz Y., de Polavieja G., Sumbre G. Preprint, arXiv:2606.12503.",
    "en": "<b>Dolph2Vec: Self-Supervised Representations of Dolphin Vocalizations.</b> Semenzin C., Mustun F., Dessì R., Orhan P., <b>Emanuelli A.</b>, Lakretz Y., de Polavieja G., Sumbre G. Preprint, arXiv:2606.12503.",
@@ -411,14 +689,22 @@
     "ia": 1,
     "cog": 0.4
    },
-   "core": true
+   "core": true,
+   "es": "<b>Dolph2Vec: Self-Supervised Representations of Dolphin Vocalizations.</b> Semenzin C., Mustun F., Dessì R., Orhan P., <b>Emanuelli A.</b>, Lakretz Y., de Polavieja G., Sumbre G. Preprint, arXiv:2606.12503.",
+   "it": "<b>Dolph2Vec: Self-Supervised Representations of Dolphin Vocalizations.</b> Semenzin C., Mustun F., Dessì R., Orhan P., <b>Emanuelli A.</b>, Lakretz Y., de Polavieja G., Sumbre G. Preprint, arXiv:2606.12503.",
+   "tx": {
+    "es": "autosupervisado representaciones delfines silbidos firma audio",
+    "it": "auto-supervisionato rappresentazioni delfini fischi firma audio"
+   }
   },
   {
    "id": "synesthesia",
    "sec": "pub",
    "date": {
     "fr": "2026",
-    "en": "2026"
+    "en": "2026",
+    "es": "2026",
+    "it": "2026"
    },
    "fr": "<b>Emergence of synesthesia in a multimodal representation learning model inspired by Global Workspace Theory.</b> Chaigne L., <b>Emanuelli A.</b>, VanRullen R. Soumis à <i>Neural Networks</i>.",
    "en": "<b>Emergence of synesthesia in a multimodal representation learning model inspired by Global Workspace Theory.</b> Chaigne L., <b>Emanuelli A.</b>, VanRullen R. Submitted to <i>Neural Networks</i>.",
@@ -427,14 +713,22 @@
     "ia": 1,
     "cog": 1
    },
-   "core": true
+   "core": true,
+   "es": "<b>Emergence of synesthesia in a multimodal representation learning model inspired by Global Workspace Theory.</b> Chaigne L., <b>Emanuelli A.</b>, VanRullen R. Enviado a <i>Neural Networks</i>.",
+   "it": "<b>Emergence of synesthesia in a multimodal representation learning model inspired by Global Workspace Theory.</b> Chaigne L., <b>Emanuelli A.</b>, VanRullen R. Inviato a <i>Neural Networks</i>.",
+   "tx": {
+    "es": "sinestesia multimodal aprendizaje de representaciones cognitivo conciencia",
+    "it": "sinestesia multimodale apprendimento di rappresentazioni cognitivo coscienza"
+   }
   },
   {
    "id": "cerco",
    "sec": "rech",
    "date": {
     "fr": "12/2024 – 06/2025",
-    "en": "12/2024 – 06/2025"
+    "en": "12/2024 – 06/2025",
+    "es": "12/2024 – 06/2025",
+    "it": "12/2024 – 06/2025"
    },
    "fr": "<b>CERCO, CNRS, Toulouse</b> · Stage (mémoire de M2) · Synesthésie artificielle dans un modèle Global Workspace (encadrant : Rufin VanRullen)",
    "en": "<b>CERCO, CNRS, Toulouse</b> · Research intern (Master's thesis) · Artificial synesthesia in a Global Workspace model (supervisor: Rufin VanRullen)",
@@ -444,6 +738,12 @@
     ],
     "en": [
      "Proposed quantitative criteria for artificial synesthesia in multimodal AI and used it to test the Global Workspace account."
+    ],
+    "es": [
+     "Criterios cuantitativos para medir una sinestesia artificial en una IA multimodal y prueba de la teoría del Global Workspace."
+    ],
+    "it": [
+     "Criteri quantitativi per misurare una sinestesia artificiale in un'IA multimodale e verifica della teoria del Global Workspace."
     ]
    },
    "tags": "global workspace multimodal multimodale deep learning conscience consciousness synesthesia synesthésie PyTorch neuroscience cognitive cognitive multisensory multisensorielle vision",
@@ -451,14 +751,22 @@
     "ia": 1,
     "cog": 1
    },
-   "core": true
+   "core": true,
+   "es": "<b>CERCO, CNRS, Toulouse</b> · Pasantía (tesis de maestría) · Sinestesia artificial en un modelo Global Workspace (director: Rufin VanRullen)",
+   "it": "<b>CERCO, CNRS, Tolosa</b> · Tirocinio (tesi magistrale) · Sinestesia artificiale in un modello Global Workspace (relatore: Rufin VanRullen)",
+   "tx": {
+    "es": "multimodal aprendizaje profundo conciencia sinestesia neurociencia cognitiva multisensorial visión",
+    "it": "multimodale deep learning coscienza sinestesia neuroscienze cognitive multisensoriale visione"
+   }
   },
   {
    "id": "cesimar",
    "sec": "rech",
    "date": {
     "fr": "10/2024 – 01/2025",
-    "en": "10/2024 – 01/2025"
+    "en": "10/2024 – 01/2025",
+    "es": "10/2024 – 01/2025",
+    "it": "10/2024 – 01/2025"
    },
    "fr": "<b>CESIMAR-CONICET, Argentine</b> · Stage · Communication acoustique du dauphin de Commerson (Dra. Gisela Giardino, Dra. Rocío Loizaga de Castro)",
    "en": "<b>CESIMAR-CONICET, Argentina</b> · Research intern · Acoustic communication of Commerson's dolphins (Dra. Gisela Giardino, Dra. Rocío Loizaga de Castro)",
@@ -470,6 +778,14 @@
     "en": [
      "Designed and built a wireless acoustic recording system (Raspberry Pi and hydrophone) for fieldwork.",
      "Collected and analyzed high-frequency recordings and video; two single-author preprints in preparation."
+    ],
+    "es": [
+     "Sistema de grabación inalámbrico (Raspberry Pi, hidrófono) diseñado para el trabajo de campo.",
+     "Grabaciones de alta frecuencia y videos; dos preprints en preparación (como único autor)."
+    ],
+    "it": [
+     "Sistema di registrazione wireless (Raspberry Pi, idrofono) progettato per il lavoro sul campo.",
+     "Registrazioni ad alta frequenza e video; due preprint in preparazione (unico autore)."
     ]
    },
    "tags": "fieldwork terrain hydrophone Raspberry Pi acoustics acoustique marine mammals mammifères marins recording enregistrement signal clicks clics whistles sifflements Spanish espagnol",
@@ -477,14 +793,22 @@
     "bio": 1,
     "ia": 0.3
    },
-   "core": true
+   "core": true,
+   "es": "<b>CESIMAR-CONICET, Argentina</b> · Pasantía · Comunicación acústica del delfín de Commerson (Dra. Gisela Giardino, Dra. Rocío Loizaga de Castro)",
+   "it": "<b>CESIMAR-CONICET, Argentina</b> · Tirocinio · Comunicazione acustica del delfino di Commerson (Dra. Gisela Giardino, Dra. Rocío Loizaga de Castro)",
+   "tx": {
+    "es": "trabajo de campo hidrófono acústica mamíferos marinos grabación señal clics silbidos español",
+    "it": "lavoro sul campo idrofono acustica mammiferi marini registrazioni segnale clic fischi spagnolo"
+   }
   },
   {
    "id": "ibens",
    "sec": "rech",
    "date": {
     "fr": "12/2023 – 06/2024",
-    "en": "12/2023 – 06/2024"
+    "en": "12/2023 – 06/2024",
+    "es": "12/2023 – 06/2024",
+    "it": "12/2023 – 06/2024"
    },
    "fr": "<b>IBENS, ENS-PSL / INSERM, Paris</b> · Stage · Analyse computationnelle des vocalisations de dauphins",
    "en": "<b>IBENS, ENS-PSL / INSERM, Paris</b> · Research intern · Computational analysis of dolphin vocalizations",
@@ -498,6 +822,16 @@
      "Trained CNNs for audio classification of dolphin vocalizations (>95% accuracy); integrated YOLO for real-time video detection.",
      "Built a web platform for expert annotation and crowdsourced video labeling.",
      "This work directly contributed to the OpenWhistle dataset and the Dolph2Vec model."
+    ],
+    "es": [
+     "CNN para clasificar vocalizaciones (más del 95 % de exactitud); YOLO para video en tiempo real.",
+     "Plataforma web de anotación experta y de etiquetado participativo de videos.",
+     "Contribución directa al conjunto de datos OpenWhistle y al modelo Dolph2Vec."
+    ],
+    "it": [
+     "CNN per la classificazione delle vocalizzazioni (accuratezza oltre il 95%); YOLO per il video in tempo reale.",
+     "Piattaforma web per l'annotazione da parte di esperti e l'etichettatura partecipativa di video.",
+     "Contributo diretto al dataset OpenWhistle e al modello Dolph2Vec."
     ]
    },
    "tags": "CNN convolutional convolutifs classification audio YOLO video vidéo computer vision annotation web platform plateforme TensorFlow deep learning dolphins dauphins",
@@ -505,14 +839,22 @@
     "bio": 1,
     "ia": 1
    },
-   "core": true
+   "core": true,
+   "es": "<b>IBENS, ENS-PSL / INSERM, París</b> · Pasantía · Análisis computacional de vocalizaciones de delfines",
+   "it": "<b>IBENS, ENS-PSL / INSERM, Parigi</b> · Tirocinio · Analisi computazionale delle vocalizzazioni dei delfini",
+   "tx": {
+    "es": "redes convolucionales clasificación audio video visión por computadora anotación plataforma web aprendizaje profundo delfines",
+    "it": "reti convoluzionali classificazione audio video visione artificiale annotazione piattaforma web deep learning delfini"
+   }
   },
   {
    "id": "lnc2",
    "sec": "rech",
    "date": {
     "fr": "01 – 06/2023",
-    "en": "01 – 06/2023"
+    "en": "01 – 06/2023",
+    "es": "01 – 06/2023",
+    "it": "01 – 06/2023"
    },
    "fr": "<b>LNC2, ENS-PSL</b> · Stage · Modèle multi-agents par renforcement du biais de confirmation dans les goûts musicaux",
    "en": "<b>LNC2, ENS-PSL</b> · Research intern · Multi-agent RL model of confirmation bias in musical taste",
@@ -522,14 +864,22 @@
     "ia": 0.6,
     "maths": 0.3
    },
-   "core": true
+   "core": true,
+   "es": "<b>LNC2, ENS-PSL</b> · Pasantía · Modelo multiagente de aprendizaje por refuerzo del sesgo de confirmación en los gustos musicales",
+   "it": "<b>LNC2, ENS-PSL</b> · Tirocinio · Modello multi-agente ad apprendimento per rinforzo del bias di conferma nei gusti musicali",
+   "tx": {
+    "es": "aprendizaje por refuerzo multiagente influencia social música decisión modelización computacional cognitiva",
+    "it": "apprendimento per rinforzo multi-agente influenza sociale musica decisione modellizzazione computazionale cognitiva"
+   }
   },
   {
    "id": "ceremade",
    "sec": "rech",
    "date": {
     "fr": "01 – 05/2022",
-    "en": "01 – 05/2022"
+    "en": "01 – 05/2022",
+    "es": "01 – 05/2022",
+    "it": "01 – 05/2022"
    },
    "fr": "<b>CEREMADE, Université Paris Dauphine-PSL</b> · Stage · Modélisation de la croissance tumorale en R (encadrant : Yannick Viossat)",
    "en": "<b>CEREMADE, Université Paris Dauphine-PSL</b> · Research intern · Tumor growth modeling in R (supervisor: Yannick Viossat)",
@@ -538,14 +888,22 @@
     "maths": 1,
     "ia": 0.2
    },
-   "core": true
+   "core": true,
+   "es": "<b>CEREMADE, Université Paris Dauphine-PSL</b> · Pasantía · Crecimiento tumoral en R (dir.: Yannick Viossat)",
+   "it": "<b>CEREMADE, Université Paris Dauphine-PSL</b> · Tirocinio · Crescita tumorale in R (supervisore: Yannick Viossat)",
+   "tx": {
+    "es": "estadística modelización ecuaciones diferenciales supervivencia cáncer biología",
+    "it": "statistica modellizzazione equazioni differenziali sopravvivenza cancro biologia"
+   }
   },
   {
    "id": "dma",
    "sec": "rech",
    "date": {
     "fr": "02 – 06/2021",
-    "en": "02 – 06/2021"
+    "en": "02 – 06/2021",
+    "es": "02 – 06/2021",
+    "it": "02 – 06/2021"
    },
    "fr": "<b>DMA, ENS-PSL</b> · Stage · Topologie algébrique",
    "en": "<b>DMA, ENS-PSL</b> · Research intern · Algebraic topology",
@@ -553,14 +911,22 @@
    "prof": {
     "maths": 1
    },
-   "core": true
+   "core": true,
+   "es": "<b>DMA, ENS-PSL</b> · Pasantía · Topología algebraica",
+   "it": "<b>DMA, ENS-PSL</b> · Tirocinio · Topologia algebrica",
+   "tx": {
+    "es": "matemáticas topología álgebra",
+    "it": "matematica topologia algebra"
+   }
   },
   {
    "id": "dwe",
    "sec": "proj",
    "date": {
     "fr": "GitHub",
-    "en": "GitHub"
+    "en": "GitHub",
+    "es": "GitHub",
+    "it": "GitHub"
    },
    "fr": "<b>DolphinWhistleExtractor</b> · Détection et extraction de sifflements de dauphins dans de longs enregistrements par réseau convolutif ; interface graphique et ligne de commande (Python, TensorFlow).",
    "en": "<b>DolphinWhistleExtractor</b> · CNN detection and extraction of dolphin whistles in long recordings; GUI and command line (Python, TensorFlow).",
@@ -568,6 +934,12 @@
    "prof": {
     "bio": 1,
     "ia": 1
+   },
+   "es": "<b>DolphinWhistleExtractor</b> · Detección y extracción de silbidos de delfines en grabaciones largas con una red convolucional; interfaz gráfica y línea de comandos (Python, TensorFlow).",
+   "it": "<b>DolphinWhistleExtractor</b> · Rilevamento ed estrazione di fischi di delfino in lunghe registrazioni con una rete convoluzionale; interfaccia grafica e riga di comando (Python, TensorFlow).",
+   "tx": {
+    "es": "espectrograma detección herramienta código abierto",
+    "it": "spettrogramma rilevamento strumento open source"
    }
   },
   {
@@ -575,7 +947,9 @@
    "sec": "proj",
    "date": {
     "fr": "GitHub",
-    "en": "GitHub"
+    "en": "GitHub",
+    "es": "GitHub",
+    "it": "GitHub"
    },
    "fr": "<b>GWT-Synesthesia</b> · Code et procédure de reproduction du mémoire de M2 ; modèles entraînés sur Zenodo.",
    "en": "<b>GWT-Synesthesia</b> · Code and reproducibility package of the Master's thesis; trained models on Zenodo.",
@@ -583,6 +957,12 @@
    "prof": {
     "ia": 1,
     "cog": 1
+   },
+   "es": "<b>GWT-Synesthesia</b> · Código y procedimiento de reproducción de la tesis de maestría; modelos entrenados en Zenodo.",
+   "it": "<b>GWT-Synesthesia</b> · Codice e procedura di riproduzione della tesi magistrale; modelli addestrati su Zenodo.",
+   "tx": {
+    "es": "reproducibilidad multimodal aprendizaje profundo",
+    "it": "riproducibilità multimodale deep learning"
    }
   },
   {
@@ -590,7 +970,9 @@
    "sec": "proj",
    "date": {
     "fr": "GitHub",
-    "en": "GitHub"
+    "en": "GitHub",
+    "es": "GitHub",
+    "it": "GitHub"
    },
    "fr": "<b>Fiches de calcul</b> · Fiches de mathématiques à imprimer avec corrigé, cours et exercices pour le collège, parcours d'entraînement adaptatif en ligne.",
    "en": "<b>Fiches de calcul</b> · Printable maths worksheets with answer keys, lessons and exercises for middle school, and an adaptive online practice path.",
@@ -599,6 +981,12 @@
     "ens": 1,
     "maths": 1,
     "ia": 0.2
+   },
+   "es": "<b>Fiches de calcul</b> · Fichas de matemáticas para imprimir con las respuestas, lecciones y ejercicios para secundaria, recorrido de práctica adaptativo en línea.",
+   "it": "<b>Fiches de calcul</b> · Schede di matematica da stampare con le soluzioni, lezioni ed esercizi per la scuola media, percorso di allenamento adattivo online.",
+   "tx": {
+    "es": "educación matemáticas ejercicios secundaria pedagogía adaptativo",
+    "it": "educazione matematica esercizi scuola media didattica adattivo"
    }
   },
   {
@@ -606,7 +994,9 @@
    "sec": "proj",
    "date": {
     "fr": "GitHub",
-    "en": "GitHub"
+    "en": "GitHub",
+    "es": "GitHub",
+    "it": "GitHub"
    },
    "fr": "<b>Ateliers scientifiques</b> · Ateliers de sciences pour collégiens, publiés en ligne avec le déroulé et le matériel de chaque séance.",
    "en": "<b>Science workshops</b> · Hands-on science workshops for middle-school pupils, published online with plans and materials.",
@@ -614,6 +1004,12 @@
    "prof": {
     "ens": 1,
     "bio": 0.2
+   },
+   "es": "<b>Talleres de ciencias</b> · Talleres de ciencias para estudiantes de secundaria, publicados en línea con el desarrollo y el material de cada sesión.",
+   "it": "<b>Laboratori scientifici</b> · Laboratori di scienze per ragazzi delle medie, pubblicati online con lo svolgimento e il materiale di ogni incontro.",
+   "tx": {
+    "es": "talleres ciencias mediación divulgación experimentos",
+    "it": "laboratori scienze mediazione divulgazione esperimenti"
    }
   },
   {
@@ -621,7 +1017,9 @@
    "sec": "proj",
    "date": {
     "fr": "GitHub",
-    "en": "GitHub"
+    "en": "GitHub",
+    "es": "GitHub",
+    "it": "GitHub"
    },
    "fr": "<b>Sites de révision</b> · Répétition espacée et exercices générés : processus stochastiques (M1, ENS) et russe (A2).",
    "en": "<b>Revision sites</b> · Spaced repetition and generated exercises: stochastic processes (M1, ENS) and Russian (A2).",
@@ -629,6 +1027,12 @@
    "prof": {
     "ens": 0.6,
     "maths": 0.7
+   },
+   "es": "<b>Sitios de repaso</b> · Repetición espaciada y ejercicios generados: procesos estocásticos (M1, ENS) y ruso (A2).",
+   "it": "<b>Siti di ripasso</b> · Ripetizione dilazionata ed esercizi generati: processi stocastici (M1, ENS) e russo (A2).",
+   "tx": {
+    "es": "probabilidades repetición espaciada idiomas ruso",
+    "it": "probabilità ripetizione dilazionata lingue russo"
    }
   },
   {
@@ -636,7 +1040,9 @@
    "sec": "scene",
    "date": {
     "fr": "2024 – auj.",
-    "en": "2024 – present"
+    "en": "2024 – present",
+    "es": "2024 – hoy",
+    "it": "2024 – oggi"
    },
    "fr": "<b>Formation théâtrale :</b> conservatoire W. A. Mozart (Paris Centre), cycle 2, depuis 2025 · Cours Florent, stage intensif d'été, 2024",
    "en": "<b>Theatre training:</b> Conservatoire W. A. Mozart (Paris Centre), cycle 2, since 2025 · Cours Florent, intensive summer course, 2024",
@@ -644,14 +1050,22 @@
    "prof": {
     "scene": 1
    },
-   "core": true
+   "core": true,
+   "es": "<b>Formación teatral:</b> Conservatoire W. A. Mozart (Paris Centre), segundo ciclo, desde 2025 · Cours Florent, curso intensivo de verano, 2024",
+   "it": "<b>Formazione teatrale:</b> Conservatoire W. A. Mozart (Paris Centre), secondo ciclo, dal 2025 · Cours Florent, corso intensivo estivo, 2024",
+   "tx": {
+    "es": "teatro conservatorio actuación actor formación",
+    "it": "teatro conservatorio recitazione attore formazione"
+   }
   },
   {
    "id": "spectacles",
    "sec": "scene",
    "date": {
     "fr": "2026",
-    "en": "2026"
+    "en": "2026",
+    "es": "2026",
+    "it": "2026"
    },
    "fr": "<b>Spectacles :</b> <i>Le long voyage de l'idéal</i>, Compagnie Meggese, Montreuil (mai, jeu et chant) · <i>Les Extradiégèses</i> et <i>ÉCHOS</i>, créations originales (juin) · <i>The Statement</i>, d'après Crystal Pite (juillet)",
    "en": "<b>Productions:</b> <i>Le long voyage de l'idéal</i>, Compagnie Meggese, Montreuil (May, acting and singing) · <i>Les Extradiégèses</i> and <i>ÉCHOS</i>, original creations (June) · <i>The Statement</i>, after Crystal Pite (July)",
@@ -659,14 +1073,22 @@
    "prof": {
     "scene": 1
    },
-   "core": true
+   "core": true,
+   "es": "<b>Espectáculos:</b> <i>Le long voyage de l'idéal</i>, Compagnie Meggese, Montreuil (mayo, actuación y canto) · <i>Les Extradiégèses</i> y <i>ÉCHOS</i>, creaciones originales (junio) · <i>The Statement</i>, a partir de Crystal Pite (julio)",
+   "it": "<b>Spettacoli:</b> <i>Le long voyage de l'idéal</i>, Compagnie Meggese, Montreuil (maggio, recitazione e canto) · <i>Les Extradiégèses</i> e <i>ÉCHOS</i>, creazioni originali (giugno) · <i>The Statement</i>, da Crystal Pite (luglio)",
+   "tx": {
+    "es": "espectáculo escena creación canto compañía",
+    "it": "spettacolo scena creazione canto compagnia"
+   }
   },
   {
    "id": "chanteurs",
    "sec": "scene",
    "date": {
     "fr": "2009 – 2016",
-    "en": "2009 – 2016"
+    "en": "2009 – 2016",
+    "es": "2009 – 2016",
+    "it": "2009 – 2016"
    },
    "fr": "<b>Petits Chanteurs de Saint-Louis</b>, formation chorale et vocale",
    "en": "<b>Petits Chanteurs de Saint-Louis</b>, choral and vocal training",
@@ -675,14 +1097,22 @@
     "scene": 1,
     "cog": 0.2
    },
-   "core": true
+   "core": true,
+   "es": "<b>Petits Chanteurs de Saint-Louis</b>, formación coral y vocal",
+   "it": "<b>Petits Chanteurs de Saint-Louis</b>, formazione corale e vocale",
+   "tx": {
+    "es": "canto coro voz música",
+    "it": "canto coro voce musica"
+   }
   },
   {
    "id": "pratiques",
    "sec": "scene",
    "date": {
     "fr": "Autres pratiques",
-    "en": "Other practices"
+    "en": "Other practices",
+    "es": "Otras prácticas",
+    "it": "Altre attività"
    },
    "fr": "Boxe et salsa (actuellement) · danse contemporaine et tango (récemment)",
    "en": "Boxing and salsa (current) · contemporary dance and tango (recent)",
@@ -690,14 +1120,22 @@
    "prof": {
     "scene": 1
    },
-   "core": true
+   "core": true,
+   "es": "Boxeo y salsa (actualmente) · danza contemporánea y tango (recientemente)",
+   "it": "Boxe e salsa (attualmente) · danza contemporanea e tango (di recente)",
+   "tx": {
+    "es": "danza boxeo deporte salsa tango",
+    "it": "danza boxe sport salsa tango"
+   }
   },
   {
    "id": "traitdunion",
    "sec": "ens",
    "date": {
     "fr": "2026 – auj.",
-    "en": "2026 – present"
+    "en": "2026 – present",
+    "es": "2026 – hoy",
+    "it": "2026 – oggi"
    },
    "fr": "<b>Enseignant médiateur</b>, Trait d'Union, hôpital de jour de l'Institut Montsouris : accompagnement scolaire de collégiens en souffrance psychique ; ateliers scientifiques.",
    "en": "<b>Mediation teacher</b>, Trait d'Union, day hospital of the Institut Montsouris: supporting middle-school pupils with psychological distress; hands-on science workshops.",
@@ -705,14 +1143,22 @@
    "prof": {
     "ens": 1
    },
-   "core": true
+   "core": true,
+   "es": "<b>Docente mediador</b>, Trait d'Union, hospital de día del Institut Montsouris: acompañamiento escolar de estudiantes de secundaria con sufrimiento psíquico; talleres de ciencias.",
+   "it": "<b>Docente mediatore</b>, Trait d'Union, day hospital dell'Institut Montsouris: accompagnamento scolastico di ragazzi delle medie in sofferenza psichica; laboratori scientifici.",
+   "tx": {
+    "es": "mediación secundaria talleres salud mental acompañamiento apoyo jóvenes adolescentes",
+    "it": "mediazione scuola media laboratori salute mentale accompagnamento sostegno giovani adolescenti"
+   }
   },
   {
    "id": "tutorat",
    "sec": "ens",
    "date": {
     "fr": "2023 – auj.",
-    "en": "2023 – present"
+    "en": "2023 – present",
+    "es": "2023 – hoy",
+    "it": "2023 – oggi"
    },
    "fr": "<b>Tuteur en mathématiques</b>, IPESUP ; <b>colleur</b> en classes préparatoires, IPESUP et lycée Jacques-Decour (2025-2026) ; cours particuliers, lycée et prépa",
    "en": "<b>Mathematics tutor</b>, IPESUP; <b>oral examiner (colleur)</b> in preparatory classes, IPESUP and Lycée Jacques Decour (2025–2026); private tutoring, high-school and preparatory level",
@@ -721,14 +1167,22 @@
     "ens": 1,
     "maths": 1
    },
-   "core": true
+   "core": true,
+   "es": "<b>Tutor de matemáticas</b>, IPESUP; <b>examinador oral (colleur)</b> en clases preparatorias, IPESUP y liceo Jacques-Decour (2025-2026); clases particulares, bachillerato y clases preparatorias",
+   "it": "<b>Tutor di matematica</b>, IPESUP; <b>esaminatore orale (colleur)</b> nelle classi preparatorie, IPESUP e liceo Jacques-Decour (2025-2026); lezioni private, liceo e classi preparatorie",
+   "tx": {
+    "es": "matemáticas tutoría clases preparatorias bachillerato clases particulares docencia",
+    "it": "matematica tutoraggio classi preparatorie liceo lezioni private insegnamento"
+   }
   },
   {
    "id": "cogmaster",
    "sec": "form",
    "date": {
     "fr": "2022 – 2025",
-    "en": "2022 – 2025"
+    "en": "2022 – 2025",
+    "es": "2022 – 2025",
+    "it": "2022 – 2025"
    },
    "fr": "<b>Master de sciences cognitives (CogMaster)</b>, ENS-PSL / EHESS / Université Paris Cité · mention Très bien. Neurosciences computationnelles, apprentissage automatique, TAL, sûreté de l'IA, philosophie de l'esprit.",
    "en": "<b>M.Sc. Cognitive Science (CogMaster)</b>, ENS-PSL / EHESS / Université Paris Cité · Highest honors. Computational neuroscience, advanced machine learning, speech and NLP, AI safety, philosophy of mind.",
@@ -737,14 +1191,22 @@
     "cog": 1,
     "ia": 0.6
    },
-   "core": true
+   "core": true,
+   "es": "<b>Maestría en ciencias cognitivas (CogMaster)</b>, ENS-PSL / EHESS / Université Paris Cité · mención Très bien (la más alta). Neurociencia computacional, machine learning, PLN, seguridad de la IA, filosofía de la mente.",
+   "it": "<b>Laurea magistrale in scienze cognitive (CogMaster)</b>, ENS-PSL / EHESS / Université Paris Cité · menzione Très bien (la più alta). Neuroscienze computazionali, machine learning, NLP, sicurezza dell'IA, filosofia della mente.",
+   "tx": {
+    "es": "maestría ciencias cognitivas neurociencia aprendizaje automático PLN filosofía",
+    "it": "laurea magistrale scienze cognitive neuroscienze machine learning NLP filosofia"
+   }
   },
   {
    "id": "cpes",
    "sec": "form",
    "date": {
     "fr": "2019 – 2022",
-    "en": "2019 – 2022"
+    "en": "2019 – 2022",
+    "es": "2019 – 2022",
+    "it": "2019 – 2022"
    },
    "fr": "<b>Licence de mathématiques fondamentales (CPES)</b>, Université PSL · mention Bien, 2e sur 47",
    "en": "<b>B.Sc. Fundamental Mathematics (CPES)</b>, PSL University · High honors, ranked 2nd of 47",
@@ -752,20 +1214,34 @@
    "prof": {
     "maths": 1
    },
-   "core": true
+   "core": true,
+   "es": "<b>Licenciatura en matemáticas puras (CPES)</b>, Université PSL · mención Bien, 2.º de 47",
+   "it": "<b>Laurea triennale in matematica pura (CPES)</b>, Université PSL · menzione Bien, 2° su 47",
+   "tx": {
+    "es": "licenciatura matemáticas",
+    "it": "laurea triennale matematica"
+   }
   },
   {
    "id": "bac",
    "sec": "form",
    "date": {
     "fr": "2019",
-    "en": "2019"
+    "en": "2019",
+    "es": "2019",
+    "it": "2019"
    },
    "fr": "<b>Baccalauréat scientifique</b>, lycée Louis-le-Grand, Paris · mention Très bien",
    "en": "<b>Baccalauréat</b>, scientific track, Lycée Louis-le-Grand, Paris · Highest honors",
    "tags": "baccalauréat",
    "prof": {},
-   "core": true
+   "core": true,
+   "es": "<b>Bachillerato científico (Baccalauréat)</b>, liceo Louis-le-Grand, París · mención Très bien (la más alta)",
+   "it": "<b>Maturità scientifica (Baccalauréat)</b>, liceo Louis-le-Grand, Parigi · menzione Très bien (la più alta)",
+   "tx": {
+    "es": "bachillerato",
+    "it": "maturità"
+   }
   }
  ],
  "skills": {
@@ -860,14 +1336,110 @@
     "Raspberry Pi",
     "raspberry electronics"
    ]
+  ],
+  "es": [
+   [
+    "Python (PyTorch, TensorFlow)",
+    "python pytorch tensorflow"
+   ],
+   [
+    "R",
+    "r estadística"
+   ],
+   [
+    "deep learning (CNN, transformers)",
+    "deep learning aprendizaje profundo cnn transformers"
+   ],
+   [
+    "aprendizaje por refuerzo",
+    "reinforcement refuerzo"
+   ],
+   [
+    "IA multimodal",
+    "multimodal"
+   ],
+   [
+    "PLN",
+    "nlp pln"
+   ],
+   [
+    "visión artificial (YOLO)",
+    "vision yolo"
+   ],
+   [
+    "procesamiento de audio",
+    "audio señal sonido acústica"
+   ],
+   [
+    "Git, Linux, GPU",
+    "git linux gpu"
+   ],
+   [
+    "W&B",
+    "wandb"
+   ],
+   [
+    "Raspberry Pi",
+    "raspberry electrónica"
+   ]
+  ],
+  "it": [
+   [
+    "Python (PyTorch, TensorFlow)",
+    "python pytorch tensorflow"
+   ],
+   [
+    "R",
+    "r statistica"
+   ],
+   [
+    "deep learning (CNN, transformer)",
+    "deep learning apprendimento profondo cnn transformer"
+   ],
+   [
+    "apprendimento per rinforzo",
+    "reinforcement rinforzo"
+   ],
+   [
+    "IA multimodale",
+    "multimodal multimodale"
+   ],
+   [
+    "NLP",
+    "nlp"
+   ],
+   [
+    "computer vision (YOLO)",
+    "vision visione yolo"
+   ],
+   [
+    "elaborazione audio",
+    "audio segnale suono acustica"
+   ],
+   [
+    "Git, Linux, GPU",
+    "git linux gpu"
+   ],
+   [
+    "W&B",
+    "wandb"
+   ],
+   [
+    "Raspberry Pi",
+    "raspberry elettronica"
+   ]
   ]
  },
  "languages": {
   "fr": "Français et italien (langues maternelles) · anglais et espagnol (courant) · russe (A2)",
-  "en": "French and Italian (native) · English and Spanish (fluent) · Russian (A2)"
+  "en": "French and Italian (native) · English and Spanish (fluent) · Russian (A2)",
+  "es": "Francés e italiano (lenguas maternas) · inglés y español (fluidos) · ruso (A2)",
+  "it": "Francese e italiano (madrelingua) · inglese e spagnolo (fluenti) · russo (A2)"
  },
  "openLine": {
   "fr": "DolphinWhistleExtractor · GWT-Synesthesia · Fiches de calcul · sites de révision et d'ateliers",
-  "en": "DolphinWhistleExtractor · GWT-Synesthesia · Fiches de calcul · revision and workshop sites"
+  "en": "DolphinWhistleExtractor · GWT-Synesthesia · Fiches de calcul · revision and workshop sites",
+  "es": "DolphinWhistleExtractor · GWT-Synesthesia · Fiches de calcul · sitios de repaso y de talleres",
+  "it": "DolphinWhistleExtractor · GWT-Synesthesia · Fiches de calcul · siti di ripasso e di laboratori"
  }
 }
