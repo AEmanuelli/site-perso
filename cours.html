@@ -4,18 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cours de maths et d'anglais · Alexis Emanuelli</title>
-<meta name="description" content="Cours particuliers de maths et d'anglais, du primaire au supérieur, à Paris et en visio : tarifs, crédit d'impôt, ressources gratuites.">
+<meta name="description" content="Cours particuliers de maths et d'anglais, du primaire au supérieur, à Paris et en visio : apprendre avec quelqu'un, et apprendre à se servir de l'IA. Tarifs, crédit d'impôt, ressources gratuites.">
+<link rel="alternate" hreflang="fr" href="https://aemanuelli.github.io/site-perso/cours.html?lang=fr">
+<link rel="alternate" hreflang="en" href="https://aemanuelli.github.io/site-perso/cours.html?lang=en">
+<link rel="alternate" hreflang="es" href="https://aemanuelli.github.io/site-perso/cours.html?lang=es">
+<link rel="alternate" hreflang="it" href="https://aemanuelli.github.io/site-perso/cours.html?lang=it">
+<link rel="alternate" hreflang="x-default" href="https://aemanuelli.github.io/site-perso/cours.html">
 <meta property="og:title" content="Cours de maths et d'anglais · Alexis Emanuelli">
 <meta property="og:description" content="Du primaire au supérieur, à Paris et en visio.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://aemanuelli.github.io/site-perso/cours">
+<meta property="og:url" content="https://aemanuelli.github.io/site-perso/cours.html">
 <meta property="og:image" content="https://aemanuelli.github.io/site-perso/img/sites/fiches.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b5d7b'/%3E%3Cpath d='M5 22c5 0 6-10 11-10s6 7 11 4' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1316);--ink:light-dark(#141a1d,#e7ecee);--mute:light-dark(#5b686e,#9aa9af);--faint:light-dark(#8c989d,#6f7e84);--line:light-dark(#e3e8ea,#232e34);--soft:light-dark(#f4f7f8,#141c20);--acc:light-dark(#1b5d7b,#80c1dd);--accs:light-dark(#e7f0f4,#17303b);--warm:light-dark(#b94f2c,#f08a66);--serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1316);--ink:light-dark(#141a1d,#e7ecee);--mute:light-dark(#5b686e,#9aa9af);--faint:light-dark(#657278,#808f95);--line:light-dark(#e3e8ea,#232e34);--soft:light-dark(#f4f7f8,#141c20);--acc:light-dark(#1b5d7b,#80c1dd);--accs:light-dark(#e7f0f4,#17303b);--warm:light-dark(#b94f2c,#f08a66);--serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip;font-variant-numeric:lining-nums}
@@ -48,8 +53,9 @@ header .tag::before{content:"·";margin-right:10px;color:var(--faint)}
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:center;padding-block:clamp(32px,5vw,64px)}
 .kick{font-size:14px;font-weight:600;color:var(--acc);margin:0 0 10px;letter-spacing:.02em}
 .hero h1{font-size:clamp(40px,5.4vw,60px)}
-.hero .sub{font-family:var(--serif);font-size:clamp(20px,2.2vw,24px);line-height:1.35;margin:14px 0 12px}
-.hero .intro{color:var(--mute);max-width:58ch;margin:0 0 20px}
+.hero .sub{font:600 16.5px/1.4 var(--sans);margin:14px 0 18px}
+.hero .open{font-family:var(--serif);font-size:clamp(19px,1.8vw,21.5px);line-height:1.5;margin:0 0 14px;max-width:34em;text-wrap:pretty}
+.hero .intro{color:var(--mute);max-width:58ch;margin:0 0 20px;text-wrap:pretty}
 .shot{margin:0}
 .shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(10,30,40,.35)}
 .shot figcaption,.res figcaption{font-size:14px;color:var(--mute);margin-top:10px}
@@ -75,6 +81,9 @@ header .tag::before{content:"·";margin-right:10px;color:var(--faint)}
 .tax h3{font-size:21px;margin-bottom:6px}
 .tax p{margin:6px 0 0;font-size:16px}
 .tax .lg-m{font-size:14px;color:var(--mute)}
+.ai{margin-top:22px;padding:20px 22px;border-radius:14px;border:1px solid var(--line);border-left:3px solid var(--acc)}
+.ai h3{font-size:21px;margin-bottom:6px}
+.ai p{margin:0;color:var(--mute);font-size:16.5px;max-width:72ch;text-wrap:pretty}
 .steps{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;counter-reset:s}
 .steps li{counter-increment:s;padding:18px;border-radius:14px;background:var(--soft)}
 .steps li::before{content:counter(s);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--bg);font-weight:700;font-size:15px;margin-bottom:10px}
@@ -101,6 +110,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
 footer .r{margin-left:auto}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:30}
 .toast.on{opacity:1;transform:translateX(-50%)}
+@media print{header,.skip,.toast,.links,.shot,footer{display:none}.band{border-top:0;padding-block:14px}.hero{display:block;padding-block:0 10px}body{font-size:11.5pt}a{color:inherit;text-decoration:none}.steps li,.cards div,.tax,.ai{break-inside:avoid}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -117,10 +127,17 @@ footer .r{margin-left:auto}
 <p class="kick" data-t="kick">Cours particuliers</p>
 <h1 data-t="h1">Cours de maths et d'anglais</h1>
 <p class="sub" data-t="sub">Du primaire au supérieur, à Paris et en visio.</p>
-<p class="intro" data-t="intro">J'enseigne les mathématiques depuis 2023 : tutorat et colles en classes préparatoires, cours particuliers, et accompagnement scolaire de collégiens à l'hôpital de jour de l'Institut Montsouris. Je pars de là où en est l'élève, puis on avance par petites étapes, avec des exercices corrigés qu'il peut refaire seul.</p>
+<p class="open" data-t="open_p">Dans un monde où l'IA donne à chaque élève, en quelques secondes, une explication, un exercice ou une solution, l'information n'est plus ce qui manque. Ce qu'il faut, c'est de l'humain : quelqu'un pour voir où l'élève bloque, pour trouver la question qui le fera avancer, pour lui donner envie de chercher par lui-même. Et pour lui apprendre à se servir de ces outils : pour comprendre, pas pour recopier.</p>
+<p class="intro" data-t="intro">J'enseigne les mathématiques depuis 2023 : tutorat et colles en classes préparatoires, cours particuliers, et accompagnement scolaire de collégiens à l'hôpital de jour de l'Institut Montsouris.</p>
 <div class="links"><a class="pill go mailto" href="mailto:alexis.emanuelli@psl.eu" data-t="write">Écrire</a><a class="pill" href="#tarifs" data-t="see">Voir les tarifs</a></div>
 </div>
 <figure class="shot"><img src="img/sites/fiches.jpg" alt="" width="640" height="400"><figcaption data-t="shotcap">Une feuille d'entraînement de Fiches de calcul, mon site d'exercices de maths : le corrigé est au dos.</figcaption></figure>
+</section>
+
+<section class="wrap band" aria-labelledby="h-method">
+<h2 id="h-method" data-t="h_method">Ma façon de travailler</h2>
+<div class="ai"><h3 data-t="ai_h">Apprendre à se servir de l'IA</h3><p data-t="ai_p">Pendant les séances, je travaille directement avec l'élève sur sa façon d'utiliser l'IA : se faire interroger par elle plutôt que lui demander la réponse, vérifier ce qu'elle affirme, s'en servir pour s'entraîner. Le but est qu'il sache ensuite le faire seul.</p></div>
+<ol class="steps" id="steps"></ol>
 </section>
 
 <section class="wrap band" aria-labelledby="h-offer">
@@ -134,15 +151,10 @@ footer .r{margin-left:auto}
 <table class="rates" id="rates"></table>
 <div class="tax">
 <h3 data-t="tax_h">Cours à domicile : 50 % de crédit d'impôt</h3>
-<p data-t="tax_p"></p>
-<p data-t="tax_v"></p>
+<p data-t="tax_p">Grâce à ma déclaration de services à la personne, la moitié du prix des cours à domicile vous revient sous forme de crédit d'impôt, dans la limite du plafond annuel. Une heure de collège à 35 € vous coûte ainsi 17,50 €.</p>
+<p data-t="tax_v">Les cours en visio n'ouvrent pas droit au crédit d'impôt.</p>
 <p class="lg-m" data-t="tax_m">Organisme déclaré Services à la personne.</p>
 </div>
-</section>
-
-<section class="wrap band" aria-labelledby="h-method">
-<h2 id="h-method" data-t="h_method">Ma façon de travailler</h2>
-<ol class="steps" id="steps"></ol>
 </section>
 
 <section class="wrap band" aria-labelledby="h-res">
@@ -181,59 +193,71 @@ const PG = 'https://aemanuelli.github.io/', MAIL = 'alexis.emanuelli@psl.eu';
 const T = {
 fr: {
  skip:'Aller au contenu', tag:'Cours', kick:'Cours particuliers', h1:"Cours de maths et d'anglais", sub:'Du primaire au supérieur, à Paris et en visio.',
- intro:"J'enseigne les mathématiques depuis 2023 : tutorat et colles en classes préparatoires, cours particuliers, et accompagnement scolaire de collégiens à l'hôpital de jour de l'Institut Montsouris. Je pars de là où en est l'élève, puis on avance par petites étapes, avec des exercices corrigés qu'il peut refaire seul.",
+ open_p:"Dans un monde où l'IA donne à chaque élève, en quelques secondes, une explication, un exercice ou une solution, l'information n'est plus ce qui manque. Ce qu'il faut, c'est de l'humain : quelqu'un pour voir où l'élève bloque, pour trouver la question qui le fera avancer, pour lui donner envie de chercher par lui-même. Et pour lui apprendre à se servir de ces outils : pour comprendre, pas pour recopier.",
+ intro:"J'enseigne les mathématiques depuis 2023 : tutorat et colles en classes préparatoires, cours particuliers, et accompagnement scolaire de collégiens à l'hôpital de jour de l'Institut Montsouris.", ai_h:"Apprendre à se servir de l'IA",
+ ai_p:"Pendant les séances, je travaille directement avec l'élève sur sa façon d'utiliser l'IA : se faire interroger par elle plutôt que lui demander la réponse, vérifier ce qu'elle affirme, s'en servir pour s'entraîner. Le but est qu'il sache ensuite le faire seul.",
  write:'Écrire', see:'Voir les tarifs', shotcap:"Une feuille d'entraînement de Fiches de calcul, mon site d'exercices de maths : le corrigé est au dos.",
  h_offer:'Ce que je propose', where:'À domicile à Paris, ou en visio.',
  h_rates:'Tarifs', th_lvl:'Niveau', th_price:"Prix de l'heure", th_net:"À domicile, après crédit d'impôt",
  tax_h:"Cours à domicile : 50 % de crédit d'impôt",
- tax_p:"Grâce à ma déclaration de services à la personne, la moitié du prix des cours à domicile vous revient sous forme de crédit d'impôt, dans la limite du plafond annuel. Une heure de collège à 30 € vous coûte ainsi 15 €.",
+ tax_p:"Grâce à ma déclaration de services à la personne, la moitié du prix des cours à domicile vous revient sous forme de crédit d'impôt, dans la limite du plafond annuel. Une heure de collège à 35 € vous coûte ainsi 17,50 €.",
  tax_v:"Les cours en visio n'ouvrent pas droit au crédit d'impôt.", tax_m:'Organisme déclaré Services à la personne.',
  h_method:'Ma façon de travailler', h_res:"Ressources que j'ai créées", res_lede:"Gratuites et en ligne : les élèves peuvent s'en servir entre les cours.",
  h_cv:'Parcours', h_contact:'Prendre contact', contact:'Écrivez-moi en quelques lignes : la matière, le niveau, vos disponibilités et le lieu (domicile ou visio).',
  copy:'Copier', copied:'Adresse copiée', copyno:'Copie refusée par le navigateur', back:'Retour au site', open:'Ouvrir', subj:'Cours particuliers',
- title:"Cours de maths et d'anglais · Alexis Emanuelli"
+ title:"Cours de maths et d'anglais · Alexis Emanuelli",
+ desc:"Cours particuliers de maths et d'anglais, du primaire au supérieur, à Paris et en visio : apprendre avec quelqu'un, et apprendre à se servir de l'IA. Tarifs, crédit d'impôt, ressources gratuites."
 },
 en: {
  skip:'Skip to content', tag:'Lessons', kick:'Private lessons', h1:'Maths and English lessons', sub:'From primary school to university, in Paris and online.',
- intro:'I have taught mathematics since 2023: tutoring and oral examinations in preparatory classes, private lessons, and school support for middle-school pupils at the day hospital of the Institut Montsouris. I start from where the student is, then we move forward in small steps, with corrected exercises they can redo on their own.',
+ open_p:"In a world where AI gives every student an explanation, an exercise or a solution in a few seconds, information is no longer what is missing. What they need is a person: someone to see where they are stuck, to find the question that will move them forward, to make them want to search for themselves. And to teach them to use these tools: to understand, not to copy.",
+ intro:"I have taught mathematics since 2023: tutoring and oral examinations in preparatory classes, private lessons, and school support for middle-school pupils at the day hospital of the Institut Montsouris.", ai_h:"Learning to use AI",
+ ai_p:"During lessons, I work directly with the student on how they use AI: getting it to quiz them rather than asking it for the answer, checking what it claims, using it to practise. The goal is for them to then do it on their own.",
  write:'Write to me', see:'See rates', shotcap:'A practice sheet from Fiches de calcul, my maths exercise site: the answers are on the back.',
  h_offer:'What I offer', where:'At your home in Paris, or online.',
  h_rates:'Rates', th_lvl:'Level', th_price:'Per hour', th_net:'At home, after tax credit',
  tax_h:'Lessons at home: 50% tax credit (France)',
- tax_p:'Because I am a registered personal-services provider, families who pay tax in France get half the price of lessons at home back as a tax credit, within the annual ceiling. An hour of middle-school maths at €30 thus costs €15.',
+ tax_p:'Because I am a registered personal-services provider, families who pay tax in France get half the price of lessons at home back as a tax credit, within the annual ceiling. An hour of middle-school maths at €35 thus costs €17.50.',
  tax_v:'Online lessons do not qualify for the tax credit.', tax_m:'Organisme déclaré Services à la personne (registered personal-services provider).',
  h_method:'How I work', h_res:'Resources I have made', res_lede:'Free and online: students can use them between lessons.',
  h_cv:'Background', h_contact:'Get in touch', contact:'Write me a few lines: the subject, the level, your availability and the place (at home or online).',
  copy:'Copy', copied:'Address copied', copyno:'The browser refused to copy', back:'Back to the site', open:'Open', subj:'Private lessons',
- title:'Maths and English lessons · Alexis Emanuelli'
+ title:'Maths and English lessons · Alexis Emanuelli',
+ desc:"Private maths and English lessons, from primary school to university, in Paris and online: learning with a person, and learning to use AI. Rates, tax credit, free resources."
 },
 es: {
  skip:'Ir al contenido', tag:'Clases', kick:'Clases particulares', h1:'Clases de matemáticas e inglés', sub:'De primaria a la universidad, en París y en línea.',
- intro:'Enseño matemáticas desde 2023: tutorías y exámenes orales en clases preparatorias, clases particulares y acompañamiento escolar de estudiantes de secundaria en el hospital de día del Institut Montsouris. Parto de donde está el estudiante y avanzamos paso a paso, con ejercicios corregidos que puede volver a hacer solo.',
+ open_p:"En un mundo donde la IA le da a cada estudiante, en pocos segundos, una explicación, un ejercicio o una solución, la información ya no es lo que falta. Lo que hace falta es lo humano: alguien que vea dónde se bloquea el estudiante, que encuentre la pregunta que lo hará avanzar, que le dé ganas de buscar por sí mismo. Y que le enseñe a usar estas herramientas: para entender, no para copiar.",
+ intro:"Enseño matemáticas desde 2023: tutorías y exámenes orales en clases preparatorias, clases particulares y acompañamiento escolar de estudiantes de secundaria en el hospital de día del Institut Montsouris.", ai_h:"Aprender a usar la IA",
+ ai_p:"Durante las clases, trabajo directamente con el estudiante en su manera de usar la IA: pedirle que lo interrogue en lugar de pedirle la respuesta, verificar lo que afirma, usarla para practicar. El objetivo es que después sepa hacerlo solo.",
  write:'Escríbeme', see:'Ver las tarifas', shotcap:'Una hoja de práctica de Fiches de calcul, mi sitio de ejercicios de matemáticas: las respuestas están al dorso.',
  h_offer:'Lo que ofrezco', where:'A domicilio en París, o en línea.',
  h_rates:'Tarifas', th_lvl:'Nivel', th_price:'Por hora', th_net:'A domicilio, tras el crédito fiscal',
  tax_h:'Clases a domicilio: 50 % de crédito fiscal (Francia)',
- tax_p:'Como estoy declarado como proveedor de servicios a la persona, las familias que pagan impuestos en Francia recuperan la mitad del precio de las clases a domicilio como crédito fiscal, dentro del límite anual. Una hora de secundaria a 30 € cuesta así 15 €.',
+ tax_p:'Como estoy declarado como proveedor de servicios a la persona, las familias que pagan impuestos en Francia recuperan la mitad del precio de las clases a domicilio como crédito fiscal, dentro del límite anual. Una hora de secundaria a 35 € cuesta así 17,50 €.',
  tax_v:'Las clases en línea no dan derecho al crédito fiscal.', tax_m:'Organisme déclaré Services à la personne (proveedor declarado de servicios a la persona).',
  h_method:'Cómo trabajo', h_res:'Recursos que creé', res_lede:'Gratuitos y en línea: los estudiantes pueden usarlos entre clases.',
  h_cv:'Trayectoria', h_contact:'Contacto', contact:'Escríbeme unas líneas: la materia, el nivel, tu disponibilidad y el lugar (a domicilio o en línea).',
  copy:'Copiar', copied:'Dirección copiada', copyno:'El navegador no permitió copiar', back:'Volver al sitio', open:'Abrir', subj:'Clases particulares',
- title:'Clases de matemáticas e inglés · Alexis Emanuelli'
+ title:'Clases de matemáticas e inglés · Alexis Emanuelli',
+ desc:"Clases particulares de matemáticas e inglés, de primaria a la universidad, en París y en línea: aprender con una persona y aprender a usar la IA. Tarifas, crédito fiscal, recursos gratuitos."
 },
 it: {
  skip:'Vai al contenuto', tag:'Lezioni', kick:'Lezioni private', h1:"Lezioni di matematica e d'inglese", sub:"Dalle elementari all'università, a Parigi e online.",
- intro:"Insegno matematica dal 2023: tutoraggio e interrogazioni orali nelle classi preparatorie, lezioni private e sostegno scolastico a ragazzi delle medie nel day hospital dell'Institut Montsouris. Parto da dove si trova lo studente, poi andiamo avanti a piccoli passi, con esercizi corretti che può rifare da solo.",
+ open_p:"In un mondo in cui l'IA dà a ogni studente, in pochi secondi, una spiegazione, un esercizio o una soluzione, l'informazione non è più ciò che manca. Quello che serve è una persona: qualcuno che veda dove lo studente si blocca, che trovi la domanda che lo farà andare avanti, che gli faccia venire voglia di cercare da solo. E che gli insegni a usare questi strumenti: per capire, non per copiare.",
+ intro:"Insegno matematica dal 2023: tutoraggio e interrogazioni orali nelle classi preparatorie, lezioni private e sostegno scolastico a ragazzi delle medie nel day hospital dell'Institut Montsouris.", ai_h:"Imparare a usare l'IA",
+ ai_p:"Durante le lezioni lavoro direttamente con lo studente sul suo modo di usare l'IA: farsi interrogare invece di chiederle la risposta, verificare ciò che afferma, usarla per esercitarsi. L'obiettivo è che poi sappia farlo da solo.",
  write:'Scrivimi', see:'Vedi le tariffe', shotcap:'Una scheda di esercizi di Fiches de calcul, il mio sito di matematica: le soluzioni sono sul retro.',
  h_offer:'Cosa propongo', where:'A domicilio a Parigi, oppure online.',
  h_rates:'Tariffe', th_lvl:'Livello', th_price:"All'ora", th_net:"A domicilio, dopo il credito d'imposta",
  tax_h:"Lezioni a domicilio: 50% di credito d'imposta (Francia)",
- tax_p:"Poiché sono un fornitore dichiarato di servizi alla persona, le famiglie che pagano le tasse in Francia recuperano metà del prezzo delle lezioni a domicilio come credito d'imposta, entro il tetto annuale. Un'ora di scuola media a 30 € costa quindi 15 €.",
+ tax_p:"Poiché sono un fornitore dichiarato di servizi alla persona, le famiglie che pagano le tasse in Francia recuperano metà del prezzo delle lezioni a domicilio come credito d'imposta, entro il tetto annuale. Un'ora di scuola media a 35 € costa quindi 17,50 €.",
  tax_v:"Le lezioni online non danno diritto al credito d'imposta.", tax_m:'Organisme déclaré Services à la personne (fornitore dichiarato di servizi alla persona).',
  h_method:'Come lavoro', h_res:'Risorse che ho creato', res_lede:"Gratuite e online: gli studenti possono usarle tra una lezione e l'altra.",
  h_cv:'Percorso', h_contact:'Contatti', contact:'Scrivimi due righe: la materia, il livello, le tue disponibilità e il luogo (a domicilio o online).',
  copy:'Copia', copied:'Indirizzo copiato', copyno:'Il browser non ha permesso la copia', back:'Torna al sito', open:'Apri', subj:'Lezioni private',
- title:"Lezioni di matematica e d'inglese · Alexis Emanuelli"
+ title:"Lezioni di matematica e d'inglese · Alexis Emanuelli",
+ desc:"Lezioni private di matematica e d'inglese, dalle elementari all'università, a Parigi e online: imparare con una persona e imparare a usare l'IA. Tariffe, credito d'imposta, risorse gratuite."
 }};
 
 const LANGS = ['fr', 'en', 'es', 'it'];
@@ -253,9 +277,9 @@ const offer = [
 ];
 /* Tarifs provisoires : modifier ici (prix et prix après crédit d'impôt). */
 const rates = [
- [{fr:'Primaire et collège', en:'Primary and middle school', es:'Primaria y secundaria', it:'Elementari e medie'}, {fr:'30 €', en:'€30', es:'30 €', it:'30 €'}, {fr:'15 €', en:'€15', es:'15 €', it:'15 €'}],
- [{fr:'Lycée', en:'High school', es:'Bachillerato', it:'Liceo'}, {fr:'35 €', en:'€35', es:'35 €', it:'35 €'}, {fr:'17,50 €', en:'€17.50', es:'17,50 €', it:'17,50 €'}],
- [{fr:'Prépa et supérieur', en:'Preparatory classes and university', es:'Clases preparatorias y universidad', it:'Classi preparatorie e università'}, {fr:'45 €', en:'€45', es:'45 €', it:'45 €'}, {fr:'22,50 €', en:'€22.50', es:'22,50 €', it:'22,50 €'}],
+ [{fr:'Primaire et collège', en:'Primary and middle school', es:'Primaria y secundaria', it:'Elementari e medie'}, {fr:'35 €', en:'€35', es:'35 €', it:'35 €'}, {fr:'17,50 €', en:'€17.50', es:'17,50 €', it:'17,50 €'}],
+ [{fr:'Lycée', en:'High school', es:'Bachillerato', it:'Liceo'}, {fr:'40 €', en:'€40', es:'40 €', it:'40 €'}, {fr:'20 €', en:'€20', es:'20 €', it:'20 €'}],
+ [{fr:'Prépa et supérieur', en:'Preparatory classes and university', es:'Clases preparatorias y universidad', it:'Classi preparatorie e università'}, {fr:'50 €', en:'€50', es:'50 €', it:'50 €'}, {fr:'25 €', en:'€25', es:'25 €', it:'25 €'}],
  [{fr:'Anglais', en:'English', es:'Inglés', it:'Inglese'}, {fr:'Mêmes tarifs, selon le niveau', en:'Same rates, by level', es:'Mismas tarifas, según el nivel', it:'Stesse tariffe, secondo il livello'}],
  [{fr:'Stages intensifs', en:'Intensive courses', es:'Cursos intensivos', it:'Corsi intensivi'}, {fr:'Sur devis', en:'On request', es:'A consultar', it:'Su richiesta'}],
  [{fr:'Petits groupes en visio', en:'Small online groups', es:'Grupos pequeños en línea', it:'Piccoli gruppi online'}, {fr:'Sur devis', en:'On request', es:'A consultar', it:'Su richiesta'}]
@@ -297,6 +321,7 @@ function render(){
 function applyLang(){
  document.documentElement.lang = LG;
  document.title = t('title');
+ { const md = document.querySelector('meta[name="description"]'); if (md) md.content = t('desc'); }
  $$('[data-t]').forEach(el => { const v = t(el.dataset.t); if (typeof v === 'string') el.textContent = v; });
  $$('.lg button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === LG)));
  $$('a.mailto').forEach(a => a.href = `mailto:${MAIL}?subject=${encodeURIComponent(t('subj'))}`);

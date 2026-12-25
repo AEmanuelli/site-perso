@@ -7,7 +7,8 @@ Pages statiques, sans serveur ni dépendance à installer. Dans `index.html`, le
 ## Contenu
 
 - `index.html` : le site. Les listes (articles, projets, chantiers) sont des tableaux au début du script.
-- `cours.html` : la page des cours (offre, tarifs, crédit d'impôt, ressources), hors du menu. Lien à donner aux familles : `https://aemanuelli.github.io/site-perso/cours.html`.
+- `cours.html` : la page des cours (ouverture sur l'IA, méthode, offre, tarifs, crédit d'impôt, ressources), hors du menu. Lien à donner aux familles : `https://aemanuelli.github.io/site-perso/cours.html`.
+- `404.html` : la page affichée pour une adresse qui n'existe pas.
 - `data/cv.json` : le CV dans les quatre langues. Source unique des CV PDF et du « CV sur mesure ».
 - `cv/` : CV d'une page en PDF (français, anglais, espagnol, italien), sans numéro de téléphone.
 - `img/` : photos (page Théâtre, photo du CV) ; `img/sig/` : spectrogrammes du jeu de test de DolphinWhistleExtractor ; `img/syn/` : formes et couleurs tirées des figures de GWT-Synesthesia ; `img/sites/` : aperçus des sites ; `img/cours/` : aperçus des fiches de cours ; `img/toninas.mp4` et `img/toninas.jpg` : vidéo (boucle muette, format 4:5) et image du compte rendu de Patagonie, à remplacer par d'autres fichiers du même nom ; `img/og.png` : image d'aperçu pour les liens partagés.
@@ -50,4 +51,4 @@ On colle une annonce, la page choisit le profil et les lignes du CV, puis produi
 
 ## Page des cours
 
-Les tarifs sont dans le tableau `rates` au début du script de `cours.html` (prix de l'heure et prix après crédit d'impôt). À côté du crédit d'impôt, la loi demande le logo Services à la personne, la mention « Organisme déclaré », le numéro de déclaration NOVA et sa date de validité.
+Les tarifs sont dans le tableau `rates` au début du script de `cours.html` (prix de l'heure et prix après crédit d'impôt) ; l'exemple chiffré du crédit d'impôt est dans le texte `tax_p`, à changer en même temps. À côté du crédit d'impôt, la loi demande le logo Services à la personne, la mention « Organisme déclaré », le numéro de déclaration NOVA et sa date de validité.

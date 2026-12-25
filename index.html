@@ -6,6 +6,14 @@
 <title>Alexis Emanuelli</title>
 <meta name="claude:search" content="Site personnel sobre et bilingue d'un chercheur en sciences cognitives qui enseigne les mathématiques et fait du théâtre : articles avec résumé, contribution, PDF et BibTeX, spectrogrammes de sifflements de dauphins, projets GitHub, page théâtre avec photos, CV téléchargeable et générateur de CV adapté à une annonce. Fond blanc, titres à empattements, bleu océan. Portfolio, CV en ligne.">
 <meta name="description" content="Alexis Emanuelli : sciences cognitives, bioacoustique, enseignement des mathématiques et théâtre, à Paris. Articles, projets, CV.">
+<link rel="alternate" hreflang="fr" href="https://aemanuelli.github.io/site-perso/?lang=fr">
+<link rel="alternate" hreflang="en" href="https://aemanuelli.github.io/site-perso/?lang=en">
+<link rel="alternate" hreflang="es" href="https://aemanuelli.github.io/site-perso/?lang=es">
+<link rel="alternate" hreflang="it" href="https://aemanuelli.github.io/site-perso/?lang=it">
+<link rel="alternate" hreflang="x-default" href="https://aemanuelli.github.io/site-perso/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Alexis Emanuelli","url":"https://aemanuelli.github.io/site-perso/","email":"mailto:alexis.emanuelli@psl.eu","sameAs":["https://github.com/AEmanuelli"],"knowsLanguage":["fr","it","en","es"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Université PSL"},{"@type":"CollegeOrUniversity","name":"École normale supérieure – PSL"}],"homeLocation":{"@type":"Place","name":"Paris"}}
+</script>
 <meta property="og:title" content="Alexis Emanuelli">
 <meta property="og:description" content="Sciences cognitives, bioacoustique, enseignement des mathématiques et théâtre, à Paris.">
 <meta property="og:type" content="profile">
@@ -18,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1316);--ink:light-dark(#141a1d,#e7ecee);--mute:light-dark(#5b686e,#9aa9af);--faint:light-dark(#8c989d,#6f7e84);--line:light-dark(#e3e8ea,#232e34);--soft:light-dark(#f4f7f8,#141c20);--acc:light-dark(#1b5d7b,#80c1dd);--accs:light-dark(#e7f0f4,#17303b);--warm:light-dark(#b94f2c,#f08a66);--serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1316);--ink:light-dark(#141a1d,#e7ecee);--mute:light-dark(#5b686e,#9aa9af);--faint:light-dark(#657278,#808f95);--line:light-dark(#e3e8ea,#232e34);--soft:light-dark(#f4f7f8,#141c20);--acc:light-dark(#1b5d7b,#80c1dd);--accs:light-dark(#e7f0f4,#17303b);--warm:light-dark(#b94f2c,#f08a66);--serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px;-webkit-text-size-adjust:100%}
@@ -26,6 +34,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);ov
 h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0;letter-spacing:-.005em}
 h2{font-size:clamp(34px,4.2vw,46px)}
 h3{font-size:20px;line-height:1.25}
+h1.vt{font-size:clamp(34px,4.2vw,46px)}
 a{color:var(--acc);text-underline-offset:3px;text-decoration-thickness:1px}
 a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
@@ -121,9 +130,9 @@ nav .ind{position:absolute;left:0;bottom:6px;height:2px;width:0;background:var(-
 @media(max-width:720px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .brief{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
 .brief a{display:block;text-decoration:none;color:var(--ink);padding-top:14px;border-top:1px solid var(--ink)}
-.brief h3{display:flex;justify-content:space-between;gap:8px}
-.brief h3::after{content:"→";font-family:var(--sans);color:var(--faint);transition:transform .2s,color .2s}
-.brief a:hover h3::after{transform:translateX(3px);color:var(--acc)}
+.brief h2{display:flex;justify-content:space-between;gap:8px;font-size:20px;line-height:1.25}
+.brief h2::after{content:"→";font-family:var(--sans);color:var(--faint);transition:transform .2s,color .2s}
+.brief a:hover h2::after{transform:translateX(3px);color:var(--acc)}
 .brief p{margin:8px 0 0;color:var(--mute);font-size:16px}
 @media(max-width:900px){.brief{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.brief{grid-template-columns:1fr}}
@@ -157,7 +166,7 @@ nav .ind{position:absolute;left:0;bottom:6px;height:2px;width:0;background:var(-
 
 <section data-view="recherche" hidden>
 <style>
-.sub2{font-size:14px;font-weight:600;color:var(--mute);margin:clamp(44px,5vw,64px) 0 4px}
+.sub2{font-family:var(--sans);font-size:14px;font-weight:600;line-height:1.4;letter-spacing:0;color:var(--mute);margin:clamp(44px,5vw,64px) 0 4px}
 .pub{display:grid;grid-template-columns:88px minmax(0,1fr);gap:20px;padding:26px 0;border-top:1px solid var(--line)}
 .pub .y{font-family:var(--serif);font-size:20px;color:var(--faint)}
 .pub h3{font-size:22px;max-width:44ch}
@@ -195,15 +204,15 @@ nav .ind{position:absolute;left:0;bottom:6px;height:2px;width:0;background:var(-
 .toast.on{opacity:1;transform:translateX(-50%)}
 </style>
 <div class="wrap band">
-<h2 data-t="n_rech">Recherche</h2>
+<h1 class="vt" data-t="n_rech">Recherche</h1>
 <p class="lede" data-t="rlede">Bioacoustique computationnelle, modèles multimodaux, apprentissage par renforcement. Chaque article avec son PDF, son code quand il existe et sa référence BibTeX.</p>
-<p class="sub2" data-t="papers">Articles</p>
+<h2 class="sub2" data-t="papers">Articles</h2>
 <div id="pubs"></div>
-<p class="sub2" data-t="drafts">Brouillons</p>
+<h2 class="sub2" data-t="drafts">Brouillons</h2>
 <div id="drafts"></div>
-<p class="sub2" data-t="reports">Mémoires et rapports</p>
+<h2 class="sub2" data-t="reports">Mémoires et rapports</h2>
 <div id="reports"></div>
-<p class="sub2" data-t="intern">Stages de recherche</p>
+<h2 class="sub2" data-t="intern">Stages de recherche</h2>
 <div class="tl" id="tl"></div>
 </div>
 </section>
@@ -211,7 +220,7 @@ nav .ind{position:absolute;left:0;bottom:6px;height:2px;width:0;background:var(-
 <section data-view="projets" hidden>
 <style>
 .grp{margin-top:clamp(32px,4vw,48px)}
-.grp h3{font-family:var(--sans);font-size:14px;color:var(--mute);font-weight:600;margin-bottom:2px}
+.grp h2{font-family:var(--sans);font-size:14px;line-height:1.4;letter-spacing:0;color:var(--mute);font-weight:600;margin-bottom:2px}
 .prj{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr) auto;gap:8px 24px;align-items:start;padding:18px 0;border-top:1px solid var(--line)}
 .prj b{font-family:var(--serif);font-weight:500;font-size:19px}
 .prj .tc{display:block;font-size:13px;color:var(--faint);margin-top:2px}
@@ -222,7 +231,7 @@ nav .ind{position:absolute;left:0;bottom:6px;height:2px;width:0;background:var(-
 @media(max-width:820px){.prj,.prj.wi{grid-template-columns:minmax(0,1fr)}.prj .links{justify-content:flex-start}.prj .th img{width:min(100%,320px)}}
 </style>
 <div class="wrap band">
-<h2 data-t="n_proj">Projets</h2>
+<h1 class="vt" data-t="n_proj">Projets</h1>
 <p class="lede" data-t="plede">Dépôts de github.com/AEmanuelli, classés par domaine. Les sites en ligne d'abord.</p>
 <div id="prj"></div>
 </div>
@@ -236,6 +245,7 @@ nav .ind{position:absolute;left:0;bottom:6px;height:2px;width:0;background:var(-
 .stage button.ph:hover img{transform:scale(1.025)}
 @media(min-width:901px){.stage button.ph{position:sticky;top:88px}}
 .stage .info{display:grid;gap:30px}
+.stage .info h2,.panel h2{font-size:20px;line-height:1.25}
 .rows div{display:grid;grid-template-columns:90px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:16px}
 .rows span{color:var(--mute);font-size:15px}
 .rows p{margin:0}
@@ -247,7 +257,7 @@ dialog.lb img{display:block;max-width:100%;max-height:86vh;border-radius:6px}
 dialog.lb button{position:absolute;top:8px;right:8px;font:600 14px var(--sans);min-height:40px;padding:0 14px;border-radius:999px;border:0;background:#fff;color:#111;cursor:pointer}
 </style>
 <div class="wrap band">
-<h2 data-t="n_th">Théâtre</h2>
+<h1 class="vt" data-t="n_th">Théâtre</h1>
 <p class="lede"><span data-t="tlede">En formation au conservatoire W. A. Mozart (Paris Centre). Autres photos :</span> <a href="https://drive.google.com/drive/folders/11zCjpW-LXD3UYaIyHmd2EFKgmcW9Y9VG" data-t="portfolio">portfolio artistique</a>.</p>
 <div class="stage">
 <button type="button" class="ph" data-src="img/scene-2.jpg"><img src="img/scene-2.jpg" alt="" data-t-alt="alt2" width="900" height="887" loading="lazy"></button>
@@ -302,7 +312,7 @@ select{font:16px var(--sans);min-height:42px;padding:0 10px;border-radius:999px;
 .sheet .ct a{color:#1f5f7a}
 .sheet .sm{font-style:italic;margin-top:6px}
 .sheet .ph{width:64px;height:80px;object-fit:cover;border-radius:2px}
-.sheet h4{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.02em;color:#1f5f7a;margin:14px 0 4px;padding-bottom:3px;border-bottom:1px solid #1f5f7a}
+.sheet h3{font-family:var(--sans);font-size:12px;line-height:1.3;font-weight:700;letter-spacing:.02em;color:#1f5f7a;margin:14px 0 4px;padding-bottom:3px;border-bottom:1px solid #1f5f7a}
 .sheet .e{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;padding:3px 6px;margin-inline:-6px;border-radius:4px}
 .sheet .e[data-id]{cursor:pointer;transition:background .15s,opacity .15s}
 .sheet .e[data-id]:hover{background:#f1f5f7}
@@ -315,7 +325,7 @@ select{font:16px var(--sans);min-height:42px;padding:0 10px;border-radius:999px;
 </style>
 <div class="wrap band">
 <div class="cvtop">
-<div><h2>CV</h2><p class="lede" data-t="cvlede">Une page, en français ou en anglais. Ou adapté à une annonce, ci-dessous.</p></div>
+<div><h1 class="vt">CV</h1><p class="lede" data-t="cvlede">Une page, en français, anglais, espagnol ou italien. Ou adapté à une annonce, ci-dessous.</p></div>
 <div class="links" id="pdfs">
 <a class="pill" href="cv/CV-Alexis-Emanuelli-FR.pdf" download data-file="CV-Alexis-Emanuelli-FR.pdf" data-lang="fr" data-t="pdffr">PDF français</a>
 <a class="pill" href="cv/CV-Alexis-Emanuelli-EN.pdf" download data-file="CV-Alexis-Emanuelli-EN.pdf" data-lang="en" data-t="pdfen">PDF anglais</a>
@@ -325,7 +335,7 @@ select{font:16px var(--sans);min-height:42px;padding:0 10px;border-radius:999px;
 </div>
 <div class="tool">
 <div class="panel">
-<h3 data-t="tailor">CV sur mesure</h3>
+<h2 data-t="tailor">CV sur mesure</h2>
 <label for="ad" data-t="adl">Annonce</label>
 <textarea id="ad"></textarea>
 <div class="ex" id="ex"><span data-t="exl">Exemples fictifs :</span></div>
@@ -363,11 +373,11 @@ select{font:16px var(--sans);min-height:42px;padding:0 10px;border-radius:999px;
 @media(max-width:820px){.ch{grid-template-columns:1fr}}
 </style>
 <div class="wrap band">
-<h2 data-t="chh">Chantiers et idées</h2>
+<h1 class="vt" data-t="chh">Chantiers et idées</h1>
 <p class="lede" data-t="chlede">Ce qui n'est pas encore publié ou pas encore commencé.</p>
 <div class="ch">
-<div><p class="sub2" style="margin-top:32px" data-t="wip">En cours</p><ul id="wip"></ul></div>
-<div><p class="sub2" style="margin-top:32px" data-t="ideas">Idées</p><ul id="ideas"></ul></div>
+<div><h2 class="sub2" style="margin-top:32px" data-t="wip">En cours</h2><ul id="wip"></ul></div>
+<div><h2 class="sub2" style="margin-top:32px" data-t="ideas">Idées</h2><ul id="ideas"></ul></div>
 </div>
 </div>
 </section>
@@ -406,6 +416,7 @@ const T = {
 fr: {
  skip:'Aller au contenu', n_rech:'Recherche', n_proj:'Projets', n_th:'Théâtre', n_ch:'Chantiers',
  sub:'Sciences cognitives, bioacoustique, enseignement des mathématiques et théâtre, à Paris.',
+ desc:"Alexis Emanuelli : sciences cognitives, bioacoustique, enseignement des mathématiques et théâtre, à Paris. Articles, projets, CV.",
  bio:"Après une licence de mathématiques (CPES, PSL) et le CogMaster (ENS-PSL), j'ai travaillé sur les vocalisations de dauphins à l'IBENS et en Argentine, puis sur un modèle Global Workspace au CERCO. J'enseigne les mathématiques et je me forme au théâtre au conservatoire W. A. Mozart.",
  b_papers:'Articles', copy:'Copier', copied:'Adresse copiée', copyno:'Copie refusée par le navigateur',
  open:'Ouvert à des missions en analyse de données et en bioacoustique, à la recherche en communication animale, et aux cours de mathématiques.',
@@ -431,6 +442,7 @@ fr: {
 en: {
  skip:'Skip to content', n_rech:'Research', n_proj:'Projects', n_th:'Theatre', n_ch:'In progress',
  sub:'Cognitive science, bioacoustics, mathematics teaching and theatre, in Paris.',
+ desc:"Alexis Emanuelli: cognitive science, bioacoustics, mathematics teaching and theatre, in Paris. Papers, projects, CV.",
  bio:'After a B.Sc. in mathematics (CPES, PSL) and the CogMaster (ENS-PSL), I worked on dolphin vocalizations at IBENS and in Argentina, then on a Global Workspace model at CERCO. I teach mathematics and train as an actor at the Conservatoire W. A. Mozart.',
  b_papers:'Papers', copy:'Copy', copied:'Address copied', copyno:'The browser refused to copy',
  open:'Open to data analysis and bioacoustics projects, research in animal communication, and mathematics tutoring.',
@@ -456,6 +468,7 @@ en: {
 es: {
  skip:'Ir al contenido', n_rech:'Investigación', n_proj:'Proyectos', n_th:'Teatro', n_ch:'En curso',
  sub:'Ciencias cognitivas, bioacústica, enseñanza de las matemáticas y teatro, en París.',
+ desc:"Alexis Emanuelli: ciencias cognitivas, bioacústica, enseñanza de las matemáticas y teatro, en París. Artículos, proyectos, CV.",
  bio:'Después de una licenciatura en matemáticas (CPES, PSL) y del CogMaster (ENS-PSL), trabajé en las vocalizaciones de delfines en el IBENS y en Argentina, y luego en un modelo de Global Workspace en el CERCO. Enseño matemáticas y me formo como actor en el Conservatoire W. A. Mozart.',
  b_papers:'Artículos', copy:'Copiar', copied:'Dirección copiada', copyno:'El navegador no permitió copiar',
  open:'Abierto a proyectos de análisis de datos y de bioacústica, a la investigación en comunicación animal y a dar clases de matemáticas.',
@@ -481,6 +494,7 @@ es: {
 it: {
  skip:'Vai al contenuto', n_rech:'Ricerca', n_proj:'Progetti', n_th:'Teatro', n_ch:'In corso',
  sub:'Scienze cognitive, bioacustica, insegnamento della matematica e teatro, a Parigi.',
+ desc:"Alexis Emanuelli: scienze cognitive, bioacustica, insegnamento della matematica e teatro, a Parigi. Articoli, progetti, CV.",
  bio:"Dopo una laurea triennale in matematica (CPES, PSL) e il CogMaster (ENS-PSL), ho lavorato sulle vocalizzazioni dei delfini all'IBENS e in Argentina, poi su un modello di Global Workspace al CERCO. Insegno matematica e studio recitazione al Conservatoire W. A. Mozart.",
  b_papers:'Articoli', copy:'Copia', copied:'Indirizzo copiato', copyno:'Il browser non ha permesso la copia',
  open:'Disponibile per progetti di analisi dei dati e di bioacustica, per la ricerca sulla comunicazione animale e per lezioni di matematica.',
@@ -532,7 +546,7 @@ const brief = [
  ['#recherche', {fr:'Recherche', en:'Research', es:'Investigación', it:'Ricerca'}, {fr:'Vocalisations de dauphins (IBENS, CESIMAR) et synesthésie artificielle dans un modèle Global Workspace (CERCO).', en:'Dolphin vocalizations (IBENS, CESIMAR) and artificial synesthesia in a Global Workspace model (CERCO).', es:'Vocalizaciones de delfines (IBENS, CESIMAR) y sinestesia artificial en un modelo de Global Workspace (CERCO).', it:'Vocalizzazioni dei delfini (IBENS, CESIMAR) e sinestesia artificiale in un modello di Global Workspace (CERCO).'}],
  ['#projets', {fr:'Code', en:'Code', es:'Código', it:'Codice'}, {fr:"Détection de sifflements, code de mémoire reproductible, outils d'entraînement en mathématiques.", en:'Whistle detection, a reproducible thesis codebase, maths practice tools.', es:'Detección de silbidos, el código reproducible de una tesis, herramientas para practicar matemáticas.', it:'Rilevamento di fischi, il codice riproducibile di una tesi, strumenti per esercitarsi in matematica.'}],
  ['#theatre', {fr:'Théâtre', en:'Theatre', es:'Teatro', it:'Teatro'}, {fr:'Conservatoire W. A. Mozart, chant, danse. Quatre spectacles en 2026.', en:'Conservatoire W. A. Mozart, singing, dance. Four productions in 2026.', es:'Conservatoire W. A. Mozart, canto, danza. Cuatro espectáculos en 2026.', it:'Conservatoire W. A. Mozart, canto, danza. Quattro spettacoli nel 2026.'}],
- ['cours.html', {fr:'Enseignement', en:'Teaching', es:'Docencia', it:'Insegnamento'}, {fr:"Cours de maths et d'anglais, du primaire au supérieur. Tarifs et ressources.", en:'Maths and English lessons, from primary school to university. Rates and resources.', es:'Clases de matemáticas e inglés, de primaria a la universidad. Tarifas y recursos.', it:"Lezioni di matematica e d'inglese, dalle elementari all'università. Tariffe e risorse."}]
+ ['cours.html', {fr:'Enseignement', en:'Teaching', es:'Docencia', it:'Insegnamento'}, {fr:"Cours de maths et d'anglais, du primaire au supérieur, et apprendre à se servir de l'IA.", en:'Maths and English lessons, from primary school to university, and learning to use AI.', es:'Clases de matemáticas e inglés, de primaria a la universidad, y aprender a usar la IA.', it:"Lezioni di matematica e d'inglese, dalle elementari all'università, e imparare a usare l'IA."}]
 ];
 const BIB = {
  ow:`@inproceedings{mustun2026openwhistle,
@@ -685,7 +699,7 @@ function renderHome(){
  $('#tiles').innerHTML = tiles.map(([f, k, c]) => `<div class="t ${c || ''}"><img src="img/sig/${f}.png" alt="" width="132" height="131" loading="lazy"><span>${t(k)}</span></div>`).join('');
  $('#sites').innerHTML = sites.map(([n, d, p]) => `<a href="${PG}${p}/">${SHOT[p] ? `<img src="img/sites/${SHOT[p]}.jpg" alt="" width="640" height="400" loading="lazy">` : ''}<b>${esc(pick(n))}</b><span>${esc(pick(d))}</span><small>/${p} ↗</small></a>`).join('');
  $('#figs').innerHTML = figs.map(([n, d]) => `<div><b>${esc(pick(n))}</b><span>${esc(pick(d))}</span></div>`).join('');
- $('#brief').innerHTML = brief.map(([h, n, d]) => `<a href="${h}"><h3>${esc(pick(n))}</h3><p>${esc(pick(d))}</p></a>`).join('');
+ $('#brief').innerHTML = brief.map(([h, n, d]) => `<a href="${h}"><h2>${esc(pick(n))}</h2><p>${esc(pick(d))}</p></a>`).join('');
 }
 const bibBtn = k => `<button type="button" class="pill" data-bib="${k}">${t('cite')}</button>`;
 function pubRow(p){
@@ -710,10 +724,10 @@ function renderResearch(){
   tl.map(r => `<div class="r"><div><b>${r[0]}</b><span>${esc(pick(r[1]))}</span></div><div class="track"><div class="bar" style="left:${pos(r[2], r[3]).toFixed(1)}%;width:${(pos(r[4], r[5] + 1) - pos(r[2], r[3])).toFixed(1)}%;background:${COL[r[6]]}"></div></div></div>`).join('');
 }
 function renderProjects(){
- $('#prj').innerHTML = groups.map(g => `<div class="grp"><h3>${esc(pick(g[0]))}</h3>${g[1].map(p => { const op = p[3].find(x => x[0] === OPEN), sh = op && SHOT[op[1].replace(PG, '').replace(/\/$/, '')]; return `<div class="prj${sh ? ' wi' : ''}">${sh ? `<a class="th" href="${op[1]}" tabindex="-1" aria-hidden="true"><img src="img/sites/${sh}.jpg" alt="" width="640" height="400" loading="lazy"></a>` : ''}<div><b>${esc(pick(p[0]))}</b><span class="tc">${p[1]}</span></div><p>${esc(pick(p[2]))}</p><div class="links">${p[3].map(x => L(x[0], x[1], x[0] === OPEN ? 'go' : '')).join('')}</div></div>`; }).join('')}</div>`).join('');
+ $('#prj').innerHTML = groups.map(g => `<div class="grp"><h2>${esc(pick(g[0]))}</h2>${g[1].map(p => { const op = p[3].find(x => x[0] === OPEN), sh = op && SHOT[op[1].replace(PG, '').replace(/\/$/, '')]; return `<div class="prj${sh ? ' wi' : ''}">${sh ? `<a class="th" href="${op[1]}" tabindex="-1" aria-hidden="true"><img src="img/sites/${sh}.jpg" alt="" width="640" height="400" loading="lazy"></a>` : ''}<div><b>${esc(pick(p[0]))}</b><span class="tc">${p[1]}</span></div><p>${esc(pick(p[2]))}</p><div class="links">${p[3].map(x => L(x[0], x[1], x[0] === OPEN ? 'go' : '')).join('')}</div></div>`; }).join('')}</div>`).join('');
 }
 function renderStage(){
- $('#stageinfo').innerHTML = stage.map(([h, rows]) => `<div><h3>${esc(pick(h))}</h3><div class="rows">${rows.map(([d, x]) => `<div><span>${esc(pick(d))}</span><p>${pick(x)}</p></div>`).join('')}</div></div>`).join('');
+ $('#stageinfo').innerHTML = stage.map(([h, rows]) => `<div><h2>${esc(pick(h))}</h2><div class="rows">${rows.map(([d, x]) => `<div><span>${esc(pick(d))}</span><p>${pick(x)}</p></div>`).join('')}</div></div>`).join('');
 }
 function renderChantiers(){
  $('#wip').innerHTML = wip.map(w => `<li><b>${esc(pick(w[0]))}</b><p>${esc(pick(w[1]))}</p><span class="st">${esc(pick(w[2]))}</span>${w[3] ? ` · <a href="${w[3]}">${t('read')}</a>` : ''}</li>`).join('');
@@ -723,6 +737,7 @@ function applyLang(){
  document.documentElement.lang = LG;
  $$('[data-t]').forEach(el => { const v = t(el.dataset.t); if (typeof v === 'string') el.textContent = v; });
  $$('[data-t-alt]').forEach(el => el.alt = t(el.dataset.tAlt));
+ { const md = document.querySelector('meta[name="description"]'); if (md && t('desc')) md.content = t('desc'); }
  $('#ad').placeholder = t('ph');
  $('#lang').setAttribute('aria-label', t('lal'));
  $$('#pdfs a').forEach(a => a.classList.toggle('go', a.dataset.lang === LG));
@@ -867,7 +882,7 @@ function renderSheet(m){
  const P = D.person, Lb = D.labels[m.lang];
  let h = `<div class="hd"><div><div class="nm">${P.name}</div><div class="ct">${P.city} · ${P.email} · <a href="${P.github}">${Lb.github}</a> · <a href="${P.site}">${Lb.site}</a> · <a href="${P.portfolio}">${Lb.portfolio}</a></div><div class="sm">${esc(m.summary)}</div></div>${m.photo ? '<img class="ph" src="img/portrait.jpg" alt="">' : ''}</div>`;
  for (const s of m.secs) {
-  h += `<h4>${secTitle(s.id, m.lang).toUpperCase()}</h4>`;
+  h += `<h3>${secTitle(s.id, m.lang).toUpperCase()}</h3>`;
   if (s.id === 'comp') {
    if (m.top !== 'scene') {
     h += `<div class="e"><div class="d">${Lb.tech}</div><div>${skillsOf(m).map(x => x.hit ? `<mark>${esc(x.t)}</mark>` : esc(x.t)).join(' · ')}</div></div>`;
